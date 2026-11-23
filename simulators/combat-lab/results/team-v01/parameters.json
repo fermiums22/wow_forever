@@ -1,0 +1,19 @@
+{
+  "damage": {
+    "WARRIOR": 0.7000000000000001,
+    "PALADIN": 1,
+    "HUNTER": 0.8,
+    "ROGUE": 1,
+    "PRIEST": 1,
+    "SHAMAN": 1.2,
+    "MAGE": 0.8,
+    "WARLOCK": 0.9,
+    "DRUID": 0.8
+  },
+  "healing": 1,
+  "petDamage": 1,
+  "control": 1,
+  "manaRegen": 1,
+  "gearSpread": 0.12,
+  "skillSpread": 0.12
+}

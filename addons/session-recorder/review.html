@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Журнал игровых сессий</title>
+<style>body{font:16px system-ui;background:#12181e;color:#edf2f6;max-width:1150px;margin:28px auto;padding:0 16px}label{display:block;margin:12px 0}select,input,button{font:inherit;max-width:100%}pre{background:#202932;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}small{color:#bcc9d1}</style>
+<h1>Журнал игровых сессий</h1><label>1. Запись аддона (BGRecorder.lua из SavedVariables) <input type=file id=db></label>
+<label>2. Файлы WoWCombatLog (по желанию) <input type=file multiple id=logs></label>
+<label>Сессия <select id=session></select></label><label>Эпизод <select id=episode></select></label>
+<label>Фильтр по тексту <input id=query placeholder="Seduction, PRESS, имя…"></label>
+<label>Сдвиг журнала боя, сек. <input id=offset type=number value=0 step=0.1></label>
+<button id=prev>Назад</button> <button id=next>Дальше</button> <small id=status></small><pre id=out></pre>
+<script src="review.js"></script></html>

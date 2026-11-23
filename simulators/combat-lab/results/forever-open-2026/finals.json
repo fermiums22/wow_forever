@@ -1,0 +1,1379 @@
+[
+  {
+    "bracket": "u",
+    "round": 1,
+    "number": 2,
+    "a": "Disruptive",
+    "b": "Snupy",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T17:34:52Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 1,
+    "number": 15,
+    "a": "Kyroo",
+    "b": "Bcw",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T17:41:45Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 1,
+    "number": 18,
+    "a": "Mag",
+    "b": "Teleporter",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T17:49:49Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 1,
+    "number": 31,
+    "a": "Oddwaffletv",
+    "b": "Fracc",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T17:55:47Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 1,
+    "a": "Korleone",
+    "b": "Snupy",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T18:05:02Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 2,
+    "a": "Justwoo",
+    "b": "Reed",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T18:13:08Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 3,
+    "a": "Fvp",
+    "b": "Minpojke",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T18:26:05Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 4,
+    "a": "Yonezka",
+    "b": "Luuxiå",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T18:41:51Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 5,
+    "a": "Jázggz",
+    "b": "Danmark",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      1,
+      0
+    ],
+    "score": [
+      2,
+      1
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T18:53:20Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 6,
+    "a": "Venruk",
+    "b": "Dakkroth",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T19:08:43Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 7,
+    "a": "Skeelz",
+    "b": "Warlockguy",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T19:14:47Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 8,
+    "a": "Bcw",
+    "b": "Lamelol",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T19:21:18Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 9,
+    "a": "Gomzy",
+    "b": "Teleporter",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      1,
+      0
+    ],
+    "score": [
+      2,
+      1
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T19:43:35Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 10,
+    "a": "Chopmaster",
+    "b": "Nieze",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T19:47:51Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 11,
+    "a": "Ryhaz",
+    "b": "Sodapoppin",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      0,
+      1,
+      1
+    ],
+    "score": [
+      1,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T19:56:35Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 12,
+    "a": "Neepzen",
+    "b": "Allyana",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T20:03:46Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 13,
+    "a": "Desmondhume",
+    "b": "Hardfight",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T20:11:12Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 14,
+    "a": "Lash",
+    "b": "Cdewx",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T20:21:24Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 15,
+    "a": "Pshero",
+    "b": "Azzu",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      0,
+      1,
+      1
+    ],
+    "score": [
+      1,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T20:46:29Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 2,
+    "number": 16,
+    "a": "Oddwaffletv",
+    "b": "Psychapeute",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T20:54:19Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 1,
+    "a": "Korleone",
+    "b": "Justwoo",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T21:02:44Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 2,
+    "a": "Minpojke",
+    "b": "Luuxiå",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T21:14:52Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 3,
+    "a": "Jázggz",
+    "b": "Dakkroth",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      1,
+      0,
+      0
+    ],
+    "score": [
+      2,
+      1
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T21:36:13Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 4,
+    "a": "Warlockguy",
+    "b": "Lamelol",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T21:45:45Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 5,
+    "a": "Gomzy",
+    "b": "Nieze",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T22:01:27Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 6,
+    "a": "Sodapoppin",
+    "b": "Neepzen",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T22:18:09Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 7,
+    "a": "Hardfight",
+    "b": "Cdewx",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T22:24:25Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 3,
+    "number": 8,
+    "a": "Azzu",
+    "b": "Oddwaffletv",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T22:33:54Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 4,
+    "number": 1,
+    "a": "Korleone",
+    "b": "Minpojke",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      0,
+      1
+    ],
+    "score": [
+      1,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T23:11:54Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 4,
+    "number": 2,
+    "a": "Jázggz",
+    "b": "Warlockguy",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T23:18:42Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 4,
+    "number": 3,
+    "a": "Gomzy",
+    "b": "Neepzen",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T23:28:03Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 4,
+    "number": 4,
+    "a": "Cdewx",
+    "b": "Azzu",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-18T23:33:11Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 5,
+    "number": 1,
+    "a": "Minpojke",
+    "b": "Warlockguy",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1,
+      1
+    ],
+    "score": [
+      0,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-19T01:16:03Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 5,
+    "number": 2,
+    "a": "Neepzen",
+    "b": "Azzu",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      1,
+      0,
+      0
+    ],
+    "score": [
+      2,
+      1
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-19T01:27:30Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 6,
+    "number": 1,
+    "a": "Warlockguy",
+    "b": "Neepzen",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      0,
+      1,
+      1
+    ],
+    "score": [
+      1,
+      2
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-19T01:55:15Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "u",
+    "round": 7,
+    "number": 1,
+    "a": "Neepzen",
+    "b": "Warlockguy",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "score": [
+      1,
+      3
+    ],
+    "best_of": 5,
+    "updated_at": "2026-10-19T02:35:50Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 2,
+    "number": 1,
+    "a": "Psychapeute",
+    "b": "Disruptive",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-18T23:38:07Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 2,
+    "number": 8,
+    "a": "Teleporter",
+    "b": "Kyroo",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-18T23:42:15Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 2,
+    "number": 9,
+    "a": "Bcw",
+    "b": "Mag",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-18T23:45:59Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 2,
+    "number": 16,
+    "a": "Snupy",
+    "b": "Fracc",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-18T23:47:58Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 1,
+    "a": "Disruptive",
+    "b": "Pshero",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-18T23:50:22Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 2,
+    "a": "Lash",
+    "b": "Desmondhume",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:29:20Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 3,
+    "a": "Allyana",
+    "b": "Ryhaz",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:10:31Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 4,
+    "a": "Chopmaster",
+    "b": "Teleporter",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:14:37Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 5,
+    "a": "Mag",
+    "b": "Skeelz",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:19:29Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 6,
+    "a": "Venruk",
+    "b": "Danmark",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:21:27Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 7,
+    "a": "Yonezka",
+    "b": "Fvp",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:24:04Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 3,
+    "number": 8,
+    "a": "Reed",
+    "b": "Snupy",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:26:35Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 1,
+    "a": "Justwoo",
+    "b": "Pshero",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:30:44Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 2,
+    "a": "Luuxiå",
+    "b": "Lash",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:40:27Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 3,
+    "a": "Dakkroth",
+    "b": "Ryhaz",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:31:11Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 4,
+    "a": "Lamelol",
+    "b": "Chopmaster",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:32:58Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 5,
+    "a": "Nieze",
+    "b": "Mag",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:33:39Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 6,
+    "a": "Sodapoppin",
+    "b": "Danmark",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:37:36Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 7,
+    "a": "Hardfight",
+    "b": "Fvp",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:39:04Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 4,
+    "number": 8,
+    "a": "Oddwaffletv",
+    "b": "Reed",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:38:13Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 5,
+    "number": 1,
+    "a": "Justwoo",
+    "b": "Luuxiå",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:46:59Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 5,
+    "number": 2,
+    "a": "Dakkroth",
+    "b": "Lamelol",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:42:30Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 5,
+    "number": 3,
+    "a": "Nieze",
+    "b": "Sodapoppin",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:05:33Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 5,
+    "number": 4,
+    "a": "Fvp",
+    "b": "Oddwaffletv",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:51:27Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 6,
+    "number": 1,
+    "a": "Cdewx",
+    "b": "Luuxiå",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:57:32Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 6,
+    "number": 2,
+    "a": "Gomzy",
+    "b": "Lamelol",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T00:54:38Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 6,
+    "number": 3,
+    "a": "Jázggz",
+    "b": "Nieze",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:13:41Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 6,
+    "number": 4,
+    "a": "Korleone",
+    "b": "Oddwaffletv",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:00:07Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 7,
+    "number": 1,
+    "a": "Cdewx",
+    "b": "Lamelol",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:03:12Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 7,
+    "number": 2,
+    "a": "Jázggz",
+    "b": "Oddwaffletv",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:18:51Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 8,
+    "number": 1,
+    "a": "Minpojke",
+    "b": "Cdewx",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:21:30Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 8,
+    "number": 2,
+    "a": "Azzu",
+    "b": "Oddwaffletv",
+    "status_code": "d",
+    "winner_side": 1,
+    "duel_winner_sides": [
+      1
+    ],
+    "score": [
+      0,
+      1
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:35:51Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 9,
+    "number": 1,
+    "a": "Cdewx",
+    "b": "Oddwaffletv",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0
+    ],
+    "score": [
+      1,
+      0
+    ],
+    "best_of": 1,
+    "updated_at": "2026-10-19T01:41:27Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  },
+  {
+    "bracket": "l",
+    "round": 10,
+    "number": 1,
+    "a": "Warlockguy",
+    "b": "Cdewx",
+    "status_code": "d",
+    "winner_side": 0,
+    "duel_winner_sides": [
+      0,
+      0
+    ],
+    "score": [
+      2,
+      0
+    ],
+    "best_of": 3,
+    "updated_at": "2026-10-19T02:05:43Z",
+    "source": "Life on Azeroth beta data-open.js fin"
+  }
+]

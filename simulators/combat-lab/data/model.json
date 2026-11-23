@@ -1,0 +1,249 @@
+{
+  "version": "research-0.1-2026-11-13",
+  "status": "Conditional stress model, not a validated arena simulator",
+  "spell_source": "gunba 8a956cdd4edb51560c02c3a330f93e4b9b2459f7 sim/warlock/*.go; beta 1.60.1.70425; coefficients provisional for live",
+  "patch_source": "https://us.forums.blizzard.com/en/wow/t/2403040",
+  "spells": {
+    "Shadow Bolt": {
+      "school": "shadow",
+      "tree": "destruction",
+      "base": 251,
+      "coefficient": 0.857,
+      "mana": 370,
+      "cast": 3,
+      "cooldown": 0
+    },
+    "Immolate": {
+      "school": "fire",
+      "tree": "destruction",
+      "base": 146,
+      "coefficient": 0.2,
+      "mana": 370,
+      "cast": 2,
+      "cooldown": 0,
+      "tick_base": 52,
+      "tick_coefficient": 0.13,
+      "interval": 3,
+      "duration": 15
+    },
+    "Corruption": {
+      "school": "shadow",
+      "tree": "affliction",
+      "base": 0,
+      "coefficient": 0,
+      "mana": 290,
+      "cast": 2,
+      "cooldown": 0,
+      "tick_base": 57,
+      "tick_coefficient": 0.2,
+      "interval": 3,
+      "duration": 18
+    },
+    "Bane of Agony": {
+      "school": "shadow",
+      "tree": "affliction",
+      "base": 0,
+      "coefficient": 0,
+      "mana": 215,
+      "cast": 0,
+      "cooldown": 0,
+      "tick_base": 46,
+      "tick_coefficient": 0.133,
+      "interval": 2,
+      "duration": 24
+    },
+    "Siphon Life": {
+      "school": "shadow",
+      "tree": "affliction",
+      "base": 0,
+      "coefficient": 0,
+      "mana": 365,
+      "cast": 0,
+      "cooldown": 0,
+      "tick_base": 41,
+      "tick_coefficient": 0.05,
+      "interval": 3,
+      "duration": 30,
+      "requires": "Siphon Life",
+      "heal": true
+    },
+    "Conflagrate": {
+      "school": "fire",
+      "tree": "destruction",
+      "base": 282,
+      "coefficient": 0.429,
+      "mana": 255,
+      "cast": 0,
+      "cooldown": 10,
+      "requires": "Conflagrate"
+    },
+    "Shadowburn": {
+      "school": "shadow",
+      "tree": "destruction",
+      "base": 273.5,
+      "coefficient": 0.429,
+      "mana": 365,
+      "cast": 0,
+      "cooldown": 15,
+      "requires": "Shadowburn"
+    },
+    "Drain Life": {
+      "school": "shadow",
+      "tree": "affliction",
+      "base": 0,
+      "coefficient": 0,
+      "mana": 300,
+      "cast": 0,
+      "channel": 5,
+      "cooldown": 0,
+      "tick_base": 51,
+      "tick_coefficient": 0.1,
+      "interval": 1,
+      "duration": 5,
+      "heal": true
+    },
+    "Wrack": {
+      "school": "shadow",
+      "tree": "affliction",
+      "base": 0,
+      "coefficient": 0,
+      "mana": 200,
+      "cast": 0,
+      "channel": 6,
+      "cooldown": 0,
+      "tick_base": 60.2,
+      "tick_coefficient": 0.2002,
+      "interval": 1,
+      "duration": 6,
+      "requires": "Wrack",
+      "evidence": "Inferred 0.7*(86+0.286*SP), Nov 2 notes + Nov 10 hotfix; vary multiplier"
+    },
+    "Incinerate": {
+      "school": "fire",
+      "tree": "destruction",
+      "base": 217,
+      "coefficient": 0.714,
+      "mana": 325,
+      "cast": 2.5,
+      "cooldown": 0,
+      "requires": "Incinerate",
+      "evidence": "gunba sim/warlock/incinerate.go; full 25% modifier is provisional, source applies base only"
+    },
+    "Searing Pain": {
+      "school": "fire",
+      "tree": "destruction",
+      "base": 116.5,
+      "coefficient": 0.429,
+      "mana": 168,
+      "cast": 1.5,
+      "cooldown": 0
+    }
+  },
+  "assumptions": {
+    "health": 5500,
+    "mana": 5000,
+    "stamina": 300,
+    "spirit": 120,
+    "spell_power": 400,
+    "crit": 0.15,
+    "hit": 0.96,
+    "pet_health": 3000,
+    "pet_dps": 90,
+    "gcd": 1.5,
+    "healthstone": 1200,
+    "resistance_fraction": 0.06,
+    "fear_duration": 8,
+    "fear_cast": 1.5,
+    "fear_mana": 100,
+    "seduction_duration": 8,
+    "seduction_cast": 1.5,
+    "dr_reset": 15,
+    "base_mana": 1373,
+    "distance": 20,
+    "spell_range": 30,
+    "shadowburn_range": 20,
+    "summon_time": 10,
+    "summon_mana": 800,
+    "spell_queue_ms": 100,
+    "latency_ms": 80,
+    "wrack_multiplier": 1,
+    "sacrifice_gcd": 0,
+    "note": "ALL values in this assumptions object are scenario inputs, not verified current-client facts. Never present them as measured player stats or DR rules."
+  },
+  "execution": {
+    "ideal": {
+      "delay": 0,
+      "error": 0,
+      "missed_proc": 0,
+      "pet_error": 0
+    },
+    "ordinary": {
+      "delay": 0.18,
+      "error": 0.06,
+      "missed_proc": 0.15,
+      "pet_error": 0.1
+    },
+    "overloaded": {
+      "delay": 0.45,
+      "error": 0.16,
+      "missed_proc": 0.35,
+      "pet_error": 0.3
+    }
+  },
+  "scenarios": {
+    "free_cast": {
+      "incoming_dps": 0,
+      "move": 0,
+      "interrupt": 0,
+      "dispel": 0,
+      "pet_focus": 0,
+      "los": 0,
+      "targets": 1
+    },
+    "melee_focus": {
+      "incoming_dps": 300,
+      "move": 0.3,
+      "interrupt": 0.35,
+      "dispel": 0,
+      "pet_focus": 0.05,
+      "los": 0.03,
+      "targets": 1
+    },
+    "caster_interrupt": {
+      "incoming_dps": 220,
+      "move": 0.2,
+      "interrupt": 0.55,
+      "dispel": 0.05,
+      "pet_focus": 0.05,
+      "los": 0.15,
+      "targets": 1
+    },
+    "healer_dispel": {
+      "incoming_dps": 160,
+      "move": 0.15,
+      "interrupt": 0.25,
+      "dispel": 0.18,
+      "pet_focus": 0.05,
+      "los": 0.1,
+      "targets": 2
+    },
+    "pet_focus": {
+      "incoming_dps": 200,
+      "move": 0.15,
+      "interrupt": 0.2,
+      "dispel": 0.04,
+      "pet_focus": 0.6,
+      "los": 0.05,
+      "targets": 1
+    },
+    "bg_three_targets": {
+      "incoming_dps": 240,
+      "move": 0.25,
+      "interrupt": 0.3,
+      "dispel": 0.08,
+      "pet_focus": 0.1,
+      "los": 0.12,
+      "targets": 3
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "research/team-engine.cjs": "c228fd6bdeeff6ed069825ca22c1954a5bc91ad30bf16b69b14863c1ab8bab08",
+  "research/talent-evaluator.cjs": "1980b99671be9eb48408e610457c54857a406b9db395ea2b8dfa4573826d705c",
+  "data/arena-training.json": "12c754ea0be590e443a7feb3f0898f6b1de8b47e2e69bd5e98aa5129ae2bd785",
+  "tools/calibrate_team.cjs": "f9ebf81663da7008f3c2fd53e00267ce3b4306a2efaf30f5e09a26452cfc60b5",
+  "tools/run_talent_study.cjs": "4943574a9cb189253364db076480909ef0705ca9c0f5a0fab2f3e5251986a46d",
+  "results/team-v01/parameters.json": "81e0834d2af928e036e2f99e9d2ea33b8cbebe84a0bd226e52acff18f376c7b9",
+  "results/team-v01/talent-study.json": "600f0330ae10aa6e3a14636855b9dde74270001e6d7cd47eeee02773233136f0"
+}

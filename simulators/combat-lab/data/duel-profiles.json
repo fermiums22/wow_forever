@@ -1,0 +1,19 @@
+{
+ "version":"duel-scenarios-0.1",
+ "status":"Unvalidated scenario model. HP, DPS, mana, damage, decision policy, cooldown schedules and skill are assumptions, not measured player data.",
+ "sources":{
+  "paladin":{"url":"https://forevercraft.ru/abilities/paladin/","clientReported":"1.60.1.70888","confidence":"secondary client-derived source","used":"Divine Shield 12 seconds, damage dealt -50%; removal of existing dots is provisional"},
+  "rogue":{"url":"https://forevercraft.ru/abilities/rogue/","clientReported":"1.60.1.70888","confidence":"secondary client-derived source","used":"Kidney Shot at 5 combo points lasts 6 seconds; combo point generation is abstracted into assumed cooldown schedule"},
+  "bear":{"url":"https://forevercraft.ru/abilities/druid/","clientReported":"1.60.1.70790","confidence":"secondary client-derived source","used":"Frenzied Regeneration 10 seconds; up to 10 rage/second; 1% maximum health per rage. Rage supply assumed"},
+  "warrior":{"url":"https://forevercraft.ru/abilities/warrior/","clientReported":"1.60.1.70790","confidence":"secondary client-derived source","used":"Whirlwind is a weapon attack, not assumed to be a multi-second Bladestorm. Retreat models a general melee burst window"},
+  "shaman":{"url":"https://forevercraft.ru/abilities/shaman/","clientReported":"1.60.1.70888","confidence":"secondary client-derived source","used":"Lesser Healing Wave base heal 775-865; chosen effective heal 1200 and cast/mana/timing are assumptions"}
+ },
+ "profiles":{
+  "warrior":{"hp":6500,"dps":240,"move":0.2,"los":0.03,"interrupt":0.45,"dispel":0,"pet_focus":0.08,"burstAt":6,"burstCooldown":25,"burstDuration":4,"burstMultiplier":1.8,"retreatDuration":3,"retreatDamageFraction":0.35,"executeMultiplier":1.3},
+  "rogue":{"hp":5200,"dps":245,"move":0.18,"los":0.04,"interrupt":0.55,"dispel":0,"pet_focus":0.04,"stunAt":4,"stunCooldown":25,"stunDuration":6,"trinketReaction":0.3,"executeMultiplier":1.1},
+  "shaman":{"hp":6000,"dps":210,"move":0.12,"los":0.04,"interrupt":0.45,"dispel":0,"pet_focus":0.05,"mana":5000,"healAmount":1200,"healCost":450,"healCast":1.5,"healThreshold":0.55,"healPause":1.5},
+  "paladin":{"hp":6500,"dps":205,"move":0.14,"los":0.03,"interrupt":0.08,"dispel":0.18,"pet_focus":0.05,"mana":4000,"healAmount":1500,"healCost":600,"healCast":2.5,"healThreshold":0.55,"healPause":1.5,"shieldDuration":12,"shieldThreshold":0.3},
+  "bear":{"hp":8500,"dps":210,"move":0.18,"los":0.02,"interrupt":0.15,"dispel":0,"pet_focus":0.04,"regenDuration":10,"rageCap":100,"ragePerSecond":4}
+ },
+ "limitations":["No complete enemy spell rotation or equipment model","No player Fear, Death Coil, Felhunter Spell Lock, engineering or detailed race abilities","Succubus control breaks on damage against the duel target","No rogue stealth reset, full opener or combo point simulation","Interrupt probabilities and 4-second school lock remain shared scenario assumptions","No true arena geometry, chase or enemy trinket model","Paladin Lay on Hands, warrior healing reduction and shaman totems omitted","Damage coefficients inherited from provisional browser model","TTK conditional on winning; defeats and timeouts reported separately"]
+}

@@ -1,0 +1,24 @@
+import csv,hashlib,json,pathlib
+ROOT=pathlib.Path(__file__).resolve().parents[1];OUT=ROOT/'results/pair-sweep-v01'
+read=lambda p:json.loads(p.read_text(encoding='utf-8'))
+s=read(OUT/'summary.json');b=read(OUT/'builds.json');rows=read(OUT/'per-build.json')
+names={'aff_destro':'Аффли + дестро','demo_destro':'Демо + дестро','aff_demo':'Аффли + демо','pure_aff':'Полная аффли: 46 + 5','pure_demo':'Полная демо: 50 + 1','pure_destro':'Полная дестро: 50 + 1'}
+enemies={'warrior':'Воин','rogue':'Рога','shaman':'Шаман','paladin':'Паладин','bear':'Медведь','mage':'Маг','priest':'Жрец','hunter':'Охотник','warlock':'Лок'}
+summary={(x['group'],x['opponent']):x for x in s['summary']}
+lines=['# Массовый синтетический тест двухветочных и полных сборок','',f"Проверено {s['builds']} распределение талантов; {s['runs']} боёв. В каждом бою максимум 120 секунд. Начальные параметры чернокнижника: 5500 HP до талантов, 400 SP, 3000 HP демона. Девять условных профилей противника; это не полноценные реализации классов.",'','В ячейке: **среднее время до победы, секунды / доля побед модели**. Время считается только по победам. Если побед меньше 10%, вместо ненадёжного условного времени указано «редко». Проценты не являются шансами победы в игре.','', '| Направление | '+' | '.join(enemies.values())+' |','|---|'+'---:|'*len(enemies)]
+for g in names:
+ cells=[]
+ for e in enemies:
+  x=summary[g,e];assert abs(x['weightedVictory']+x['weightedDefeat']+x['weightedTimeout']-1)<1e-8
+  mean='редко' if x['weightedVictory']<.1 else str(round(x['meanWinSeconds']))
+  cells.append(f"{mean} / {x['weightedVictory']:.0%}")
+ lines.append('| '+names[g]+' | '+' | '.join(cells)+' |')
+lines+=['','## Охват','',f"Точно подсчитано {sum(int(g['legalBuilds']) for g in b['groups'] if not g['group'].startswith('pure')):,} двухветочных распределений. Боевой перебор этого множества не проводился. Проверены все 142 допустимые суммы очков для трёх пар веток; внутри каждой суммы выбрано до 12 разных допустимых наборов равновероятно, без отбора по эффективности.",'','В текущем дереве всего 46 очков в колдовстве и по 50 в демонологии и разрушении. Поэтому 51/0/0, 0/51/0 и 0/0/51 невозможны. «Полная ветка» означает все её таланты плюс остаток в других ветках; проверены все 399 / 6 / 7 таких распределений.','', 'Сравнение усреднено с одинаковым весом каждой суммы очков, затем каждого набора внутри суммы, двух приоритетов (давление/бурст) и доступных подготовок (живой демон; жертва суккубы при наличии DS; жертва охотника Скверны и суккуба при Pact). Приоритеты не выбираются по результату. Это сравнение заданной выборки, а не равномерное среднее по квадриллионам комбинаций.','', 'Использованы независимые от прошлого эксперимента seed 951000–951007. Восемь seed на каждое сочетание билда, противника, приоритета и подготовки: недостаточно для точного рейтинга отдельного билда.','', '## Ограничения','', 'Часть талантов присутствует в допустимых сборках, но их эффекты пока не реализованы. В том числе Decimation/Soul Fire, Pyroclasm, Intensity, Fel Concentration, Curse of Exhaustion и улучшения отдельных демонов. Нет полного Fear/Death Coil/Spell Lock, инженерии, геометрии, расовых способностей и полноценных ротаций противников. Суммы здоровья, урона, исцеления и решения врагов — явные сценарные допущения. Не использовать таблицу как игровой тир-лист.','', '## Файлы и запуск','', '- `builds.json` — все проверенные таланты и ссылки на калькулятор.','- `per-build.csv` — каждый билд против каждого класса: исходы и среднее время побед.','- `runs.csv` — каждый бой отдельно.','- `summary.json` — агрегаты, медианы, P10/P90, доли поражений и таймаутов.','- `manifest.json` — контрольные суммы исходных данных и кода.','', 'Запуск из корня проекта:','```text','python tools/sample_pair_builds.py','node tools/run_pair_sweep.cjs','python tools/report_pair_sweep.py','```','', 'Профили и ссылки на источники: `data/duel-profiles.json`, `data/duel-extra-profiles.json`.']
+(OUT/'report.md').write_text('\n'.join(lines),encoding='utf-8')
+byid={x['id']:x for x in b['builds']}
+with (OUT/'per-build.csv').open('w',encoding='utf-8-sig',newline='') as f:
+ writer=csv.DictWriter(f,fieldnames=['id','group','split','opponent','victory','defeat','timeout','runs','meanWinSeconds','url']);writer.writeheader()
+ for row in rows:writer.writerow({**row,'url':byid[row['id']]['url']})
+files=['tools/sample_pair_builds.py','tools/run_pair_sweep.cjs','calculator/engine.js','research/duel-opponent.cjs','data/talents.json','data/duel-profiles.json','data/duel-extra-profiles.json','calculator/data.json']
+(OUT/'manifest.json').write_text(json.dumps({'files':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in files},'builds':s['builds'],'runs':s['runs'],'generationSeed':b['seed'],'combatSeedStart':s['seedStart']},indent=2),encoding='utf-8')
+print('\n'.join(lines[:15]))

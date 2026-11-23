@@ -1,0 +1,460 @@
+{
+  "damage": 6500,
+  "healing": 1416.7999999999984,
+  "petDamage": 1891.0799999999997,
+  "control": 0.6,
+  "manaSpent": 3341,
+  "survival": 21.800000000000004,
+  "windows": {
+    "3": 486.608,
+    "5": 1659.5282250000002,
+    "10": 2615.1554682000005,
+    "20": 6001.375878600002,
+    "60": 6500
+  },
+  "failures": 3,
+  "castSeconds": 13,
+  "log": [
+    {
+      "t": 0,
+      "event": "Seduction: дуэльная цель",
+      "duration": 8
+    },
+    {
+      "t": 0,
+      "event": "Начало",
+      "spell": "Corruption",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 1.7,
+      "event": "Начало",
+      "spell": "Bane of Agony",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 3,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 175,
+      "target": 1
+    },
+    {
+      "t": 3.4,
+      "event": "Начало",
+      "spell": "Shadowburn",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 3.4,
+      "event": "Урон",
+      "spell": "Shadowburn",
+      "amount": 752,
+      "target": 1
+    },
+    {
+      "t": 3.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 57,
+      "target": 1
+    },
+    {
+      "t": 5.1,
+      "event": "Начало",
+      "spell": "Shadow Bolt",
+      "target": 1,
+      "duration": 2.5
+    },
+    {
+      "t": 5.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 57,
+      "target": 1
+    },
+    {
+      "t": 6,
+      "event": "Отход от бурста"
+    },
+    {
+      "t": 6,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 175,
+      "target": 1
+    },
+    {
+      "t": 7.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 57,
+      "target": 1
+    },
+    {
+      "t": 9,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 175,
+      "target": 1
+    },
+    {
+      "t": 9,
+      "event": "Начало",
+      "spell": "Shadow Bolt",
+      "target": 1,
+      "duration": 2.5
+    },
+    {
+      "t": 9.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 114,
+      "target": 1
+    },
+    {
+      "t": 11.5,
+      "event": "Не попало / LoS",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 11.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 114,
+      "target": 1
+    },
+    {
+      "t": 11.7,
+      "event": "Ошибка решения"
+    },
+    {
+      "t": 12,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 175,
+      "target": 1
+    },
+    {
+      "t": 13.2,
+      "event": "Начало",
+      "spell": "Shadow Bolt",
+      "target": 1,
+      "duration": 2.5
+    },
+    {
+      "t": 13.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 114,
+      "target": 1
+    },
+    {
+      "t": 14,
+      "event": "Прерывание",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 14.7,
+      "event": "Начало",
+      "spell": "Searing Pain",
+      "target": 1,
+      "duration": 1.5
+    },
+    {
+      "t": 15,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 175,
+      "target": 1
+    },
+    {
+      "t": 15.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 114,
+      "target": 1
+    },
+    {
+      "t": 16.2,
+      "event": "Урон",
+      "spell": "Searing Pain",
+      "amount": 304,
+      "target": 1
+    },
+    {
+      "t": 16.4,
+      "event": "Начало",
+      "spell": "Searing Pain",
+      "target": 1,
+      "duration": 1.5
+    },
+    {
+      "t": 17.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 171,
+      "target": 1
+    },
+    {
+      "t": 17.9,
+      "event": "Урон",
+      "spell": "Searing Pain",
+      "amount": 304,
+      "target": 1
+    },
+    {
+      "t": 18.1,
+      "event": "Начало",
+      "spell": "Corruption",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 19.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 171,
+      "target": 1
+    },
+    {
+      "t": 19.8,
+      "event": "Начало",
+      "spell": "Shadowburn",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 19.8,
+      "event": "Урон",
+      "spell": "Shadowburn",
+      "amount": 501,
+      "target": 1
+    },
+    {
+      "t": 20,
+      "event": "Seduction: дуэльная цель",
+      "duration": 4
+    },
+    {
+      "t": 21.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 175,
+      "target": 1
+    },
+    {
+      "t": 21.5,
+      "event": "Начало",
+      "spell": "Shadow Bolt",
+      "target": 1,
+      "duration": 2.5
+    },
+    {
+      "t": 21.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 135,
+      "target": 1
+    }
+  ],
+  "by": {
+    "Touch of the Grave": 595,
+    "Corruption": 1047.3406680000003,
+    "Shadowburn": 1253.6350420000003,
+    "Bane of Agony": 1105.224513999998,
+    "Searing Pain": 607.719776
+  },
+  "hpCurve": [
+    [
+      0,
+      5934.88
+    ],
+    [
+      1,
+      5783.680000000001
+    ],
+    [
+      2,
+      5904.64
+    ],
+    [
+      3,
+      5753.440000000001
+    ],
+    [
+      4,
+      5780.7400000000025
+    ],
+    [
+      5,
+      5629.540000000004
+    ],
+    [
+      6,
+      5483.934400000005
+    ],
+    [
+      7,
+      5388.678400000005
+    ],
+    [
+      8,
+      5471.922400000006
+    ],
+    [
+      9,
+      5358.976000000006
+    ],
+    [
+      10,
+      5098.912000000003
+    ],
+    [
+      11,
+      4947.712000000004
+    ],
+    [
+      12,
+      4975.012000000005
+    ],
+    [
+      13,
+      4823.812000000006
+    ],
+    [
+      14,
+      4672.612000000007
+    ],
+    [
+      15,
+      4521.412000000008
+    ],
+    [
+      16,
+      4548.7120000000095
+    ],
+    [
+      17,
+      4397.512000000011
+    ],
+    [
+      18,
+      4543.812000000012
+    ],
+    [
+      19,
+      4392.612000000013
+    ],
+    [
+      20,
+      4419.912000000014
+    ],
+    [
+      21,
+      4268.712000000015
+    ]
+  ],
+  "dmgCurve": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      486.608
+    ],
+    [
+      3,
+      661.1647780000001
+    ],
+    [
+      4,
+      1659.5282250000002
+    ],
+    [
+      5,
+      1659.5282250000002
+    ],
+    [
+      6,
+      2080.2674248000003
+    ],
+    [
+      7,
+      2080.2674248000003
+    ],
+    [
+      8,
+      2326.4498466000005
+    ],
+    [
+      9,
+      2501.0066246000006
+    ],
+    [
+      10,
+      2804.2634682000007
+    ],
+    [
+      11,
+      2804.2634682000007
+    ],
+    [
+      12,
+      3282.077089800001
+    ],
+    [
+      13,
+      3282.077089800001
+    ],
+    [
+      14,
+      3585.333933400001
+    ],
+    [
+      15,
+      3759.8907114000012
+    ],
+    [
+      16,
+      4063.1475550000014
+    ],
+    [
+      17,
+      4367.007443000001
+    ],
+    [
+      18,
+      5328.698596400001
+    ],
+    [
+      19,
+      5328.698596400001
+    ],
+    [
+      20,
+      6190.483878600002
+    ],
+    [
+      21,
+      6190.483878600002
+    ]
+  ],
+  "outcome": "victory",
+  "enemyHealth": 0,
+  "enemyHealing": 0,
+  "enemyEvents": [
+    {
+      "t": 6,
+      "event": "melee_burst_and_retreat"
+    }
+  ]
+}

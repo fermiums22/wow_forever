@@ -1,0 +1,418 @@
+[
+  {
+    "file": "loa-beta.html",
+    "url": "https://lifeonazeroth.com/beta/",
+    "sha256": "a3b8f5c74db6a6e4b02ea4215aba9fa42019b9ec225c55f2e82d6f115cc02ec6",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "data-open.js",
+    "url": "https://lifeonazeroth.com/beta/data-open.js",
+    "sha256": "15c90e90c63f199a9ffdda0a5c3e299320aecc09edefb4b516b97eee86ca2775",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "data-multi.js",
+    "url": "https://lifeonazeroth.com/beta/data-multi.js",
+    "sha256": "e100b97960d78cc4b9449c55cf8c9446b01a81e7e7ab4e889ac62903111a969c",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "data-summary.js",
+    "url": "https://lifeonazeroth.com/beta/data-summary.js",
+    "sha256": "33af4061b95f37f4f2c47b6b911b6569836319f9a3b656ef9afcea5cec1efba3",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "data-gear.js",
+    "url": "https://lifeonazeroth.com/beta/data-gear.js",
+    "sha256": "fde25e27087b2d1781eb467decbb63579ab479db3d7a03f910b8ee84d2ca4c15",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "data-open.js.json",
+    "url": null,
+    "sha256": "6e6db95af0336390a0e53b850d1d16d37373ddf4657231bc7e42d6ddf5e110d1",
+    "kind": "derived_or_support",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "data-summary.js.json",
+    "url": null,
+    "sha256": "c60704d692d8b120320559d070ad1ae692aa14ebe3e9e2ee52ea2f8e6c1c47f2",
+    "kind": "derived_or_support",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-chunk-7.js",
+    "url": null,
+    "sha256": "f29b589831af39b6a2d4e86c7f27156ec9081c7c688b9cb2e343624a2273437d",
+    "kind": "derived_or_support",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-chunk-8.js",
+    "url": null,
+    "sha256": "9de8d4a1ecc74fc433140e3d031c2a9da6fb69c4744df09c9cc7928c25f5b2d5",
+    "kind": "derived_or_support",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-finals.json",
+    "url": "https://www.foreveropen.dev/api/finals",
+    "sha256": "fe75ccf37e419efef708c4b9edaabed3b46b5002bcae6b258dfb1882ac601af3",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-1.json",
+    "url": "https://www.foreveropen.dev/api/pods/1",
+    "sha256": "41ab3f5e263f2a6e83f1ab41adfdbad25ee63d37f0035f57314789e294604c34",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-10.json",
+    "url": "https://www.foreveropen.dev/api/pods/10",
+    "sha256": "0d3b06703bac9ecc272174ae43a503653088ff9b2370b91d568cb2b74da805bc",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-11.json",
+    "url": "https://www.foreveropen.dev/api/pods/11",
+    "sha256": "5bce1b13bf568589a6f8d62c061c834ea23ef8707915b44ad7bd3be7201e723c",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-12.json",
+    "url": "https://www.foreveropen.dev/api/pods/12",
+    "sha256": "cd3153bd53e147d6fe1a67dce494e03c8c0b45d6c724b657bc3ba7dc1d4fcb23",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-13.json",
+    "url": "https://www.foreveropen.dev/api/pods/13",
+    "sha256": "691e5bdf0d026c78bd0ed9c04ae80bba4619b3ffc11996b401ef00b1f325ea10",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-14.json",
+    "url": "https://www.foreveropen.dev/api/pods/14",
+    "sha256": "a3b1919756ac04a5943b3d2c106f592a1dd11ee3c849331c937499463b4fdba8",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-15.json",
+    "url": "https://www.foreveropen.dev/api/pods/15",
+    "sha256": "37c700a168f24bc88c4653dd7663aef099fffffa891f7f408a317888e5ddfd76",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-16.json",
+    "url": "https://www.foreveropen.dev/api/pods/16",
+    "sha256": "d6c1cb0993eaa87f40220385d33876c2f0a674367c0d51e176d56e5301285b16",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-17.json",
+    "url": "https://www.foreveropen.dev/api/pods/17",
+    "sha256": "31b486e340bd9cde83132339a801e35517d067404ffc32f89322e0ac0dd58bd9",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-18.json",
+    "url": "https://www.foreveropen.dev/api/pods/18",
+    "sha256": "36ee758a1ddc70af0f70817d1ea8177e2aed650cd3adc992e6c603f18009f208",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-19.json",
+    "url": "https://www.foreveropen.dev/api/pods/19",
+    "sha256": "2b56941bbcbfe06a3a0455f66e108e11821b68a137f743605a99452c479e5d0c",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-2.json",
+    "url": "https://www.foreveropen.dev/api/pods/2",
+    "sha256": "633ad1db7cdba389a5b10b632974ce9d021c5a1a70d69d9cf0675eabc281d18d",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-20.json",
+    "url": "https://www.foreveropen.dev/api/pods/20",
+    "sha256": "a67e288fc84b5d4d50550e2ce561a073e09b4ce396e24eb20a6d0ceb08a4df96",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-21.json",
+    "url": "https://www.foreveropen.dev/api/pods/21",
+    "sha256": "5f8dccc2525599542e03813c9eba90a0e412da5468b90050261aaba465844bcb",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-22.json",
+    "url": "https://www.foreveropen.dev/api/pods/22",
+    "sha256": "03bdcaa29b5b384da70591bbe4b460ac132858f28270547e3564db3ea5a5696d",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-23.json",
+    "url": "https://www.foreveropen.dev/api/pods/23",
+    "sha256": "d78f9121af11980c776389f8b4ab6b8427b5635a3c23678e7f3f7832d97bcf33",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-24.json",
+    "url": "https://www.foreveropen.dev/api/pods/24",
+    "sha256": "0def64a1097632a822f8aef8ea20e4b55aefe2f1d634742cfb691653c446dc43",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-25.json",
+    "url": "https://www.foreveropen.dev/api/pods/25",
+    "sha256": "2c8cf64e66f2bf0a2b93b68a2359c0f3fbcbf8701a6dff5571576e8bbab3df17",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-26.json",
+    "url": "https://www.foreveropen.dev/api/pods/26",
+    "sha256": "7f8743362b5eac55376c1a5ea091b1d9e5ac6629d2f9d185f3b1b62f61d868b9",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-27.json",
+    "url": "https://www.foreveropen.dev/api/pods/27",
+    "sha256": "17754a33d7374edac99186862a1495e59ab662b1de042d90f7178ef741d4b353",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-28.json",
+    "url": "https://www.foreveropen.dev/api/pods/28",
+    "sha256": "7c0b9223cbf8ea5052075edec14cdb674ade87c6d41d71ea5d77a18e27304ae6",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-29.json",
+    "url": "https://www.foreveropen.dev/api/pods/29",
+    "sha256": "40f3b8c12203597ec4fbdb3ef13e3e42818da160a028891b79d1effea4389ec5",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-3.json",
+    "url": "https://www.foreveropen.dev/api/pods/3",
+    "sha256": "4cd68368fbc0e476216a67ded167084272db0d8812117f176a46771b68841b2f",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-30.json",
+    "url": "https://www.foreveropen.dev/api/pods/30",
+    "sha256": "bb03bd57a2e2a8d833a60e7f3289c67d6f6f0e784b7fb37974ae61ca4a36a25e",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-31.json",
+    "url": "https://www.foreveropen.dev/api/pods/31",
+    "sha256": "1900078a07e6ca6d9f7e7817ad53d0ef752870200381e721ba56bcbd786360d2",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-32.json",
+    "url": "https://www.foreveropen.dev/api/pods/32",
+    "sha256": "32526a003d6e3c7acd5adb934a1a691bf2027c29fd2b35962dc1fe1d86b41a60",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-33.json",
+    "url": "https://www.foreveropen.dev/api/pods/33",
+    "sha256": "575617ff6924b19d91410165da03b0a6f36f45c33f2ed58bbe2b356a45ed190e",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-34.json",
+    "url": "https://www.foreveropen.dev/api/pods/34",
+    "sha256": "bd3bb2c292a91195997d14e57a3c6555ffc542606463ee4f38c8ac4e626d9f21",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-35.json",
+    "url": "https://www.foreveropen.dev/api/pods/35",
+    "sha256": "d139ae847fbc21d30c32b6907e59398e1b7f06ad20ac0454ffff3db6cabbb6d9",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-36.json",
+    "url": "https://www.foreveropen.dev/api/pods/36",
+    "sha256": "b103d3c47d3162fb55e3d34f9b54c05f2d35b194cdfc8e693d02df06edf6471c",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-37.json",
+    "url": "https://www.foreveropen.dev/api/pods/37",
+    "sha256": "24348c2a30b59cdc22929283425e026631b13d978f656323868396fbd4a232bd",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-38.json",
+    "url": "https://www.foreveropen.dev/api/pods/38",
+    "sha256": "90f11a0d292c5b13f3ebd416dc783c883eed8036b7357546dd8c0ca65c4e2cff",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-39.json",
+    "url": "https://www.foreveropen.dev/api/pods/39",
+    "sha256": "d06215653035592053c6f5be4f44c7dd92d37e1a6b0bf41ae4eabbea77cde3c4",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-4.json",
+    "url": "https://www.foreveropen.dev/api/pods/4",
+    "sha256": "9a47b1532d6d444f219adad13e1467e6bdd4a76bb059f6c3a827d1c46fd6bed1",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-40.json",
+    "url": "https://www.foreveropen.dev/api/pods/40",
+    "sha256": "96a8a9c072de13a7e152e9f63cea0be014f049608a03456d5664ce8550bbaeb0",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-41.json",
+    "url": "https://www.foreveropen.dev/api/pods/41",
+    "sha256": "54e266533b3a999ccc80cfa7df4102e5818b12b873b154e32dde628ca17ce648",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-42.json",
+    "url": "https://www.foreveropen.dev/api/pods/42",
+    "sha256": "56ebd1839c8f0a0f75d365d1eb212fb0a4497ebc2d662a3edcbfdab40fb4b24a",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-43.json",
+    "url": "https://www.foreveropen.dev/api/pods/43",
+    "sha256": "2e2c1e1c592a66473550b1cca78f6ee8be84e36e5e0388df8c6e61afbeeae7f1",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-44.json",
+    "url": "https://www.foreveropen.dev/api/pods/44",
+    "sha256": "cf22a94a30c0ca4c2217f491721509e9fab6fad58829fe021e1970223298ecf2",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-45.json",
+    "url": "https://www.foreveropen.dev/api/pods/45",
+    "sha256": "2c148496fd3a46e980e1f732f120b799a88bb8019920aff5cde99275bb2cc053",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-46.json",
+    "url": "https://www.foreveropen.dev/api/pods/46",
+    "sha256": "1788a738a1cd9d1372e2ce73d404bd6b85a0d907dcf558a73171f16d7d5acf33",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-47.json",
+    "url": "https://www.foreveropen.dev/api/pods/47",
+    "sha256": "6f47039c3cbf5f4ea8112f519cc2e5c9ed866c775f71c4ed721723da8557b221",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-48.json",
+    "url": "https://www.foreveropen.dev/api/pods/48",
+    "sha256": "84b18a4fbea4bbb6dafd0efd1ee2ee0b38fd7f4836c751bd1215a5563f5497e2",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-5.json",
+    "url": "https://www.foreveropen.dev/api/pods/5",
+    "sha256": "30810356472b284afa467fe7be2a2aa1a66f1f19f85cb93ee3ad4eeea2654e89",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-6.json",
+    "url": "https://www.foreveropen.dev/api/pods/6",
+    "sha256": "02be076dbfa4979848b52ac37d63e70a55281e397d05ad5d77006e52c660c4bf",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-7.json",
+    "url": "https://www.foreveropen.dev/api/pods/7",
+    "sha256": "ea5d1efdc2c02209f4ac098c787e66ebd390b647082396de959dd65e8634bac9",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-8.json",
+    "url": "https://www.foreveropen.dev/api/pods/8",
+    "sha256": "69dde35cc7709f8a11a8c90e8d96dc40609c23d90d6dee90ca6ef13b667bfff6",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-pod-9.json",
+    "url": "https://www.foreveropen.dev/api/pods/9",
+    "sha256": "29ec18b3a0261f529f99c7472d8b279463d0ebea7e274d9aa1e64182b3ce6e2e",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker-standings.json",
+    "url": "https://www.foreveropen.dev/api/standings",
+    "sha256": "5217dc336c180b13a421da87b9176eb7d46d8878da2c2d1d0b5086e39772c8de",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  },
+  {
+    "file": "tracker.html",
+    "url": "https://www.foreveropen.dev/",
+    "sha256": "fb0804a40907955471c0e69a25b900df773d50ffba8c6a352dd9e43911d34365",
+    "kind": "download",
+    "retrieved_date": "2026-11-16"
+  }
+]

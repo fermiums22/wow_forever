@@ -1,0 +1,3 @@
+[submodule "combat-reference"]
+	path = simulators/combat-lab/vendor/wow-forever-sim
+	url = https://github.com/gunba/wow-forever-sim.git

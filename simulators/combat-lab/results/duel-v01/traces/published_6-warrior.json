@@ -1,0 +1,466 @@
+{
+  "damage": 6499.999999999998,
+  "healing": 802.092,
+  "petDamage": 1580.7615423999996,
+  "control": 0.30000000000000004,
+  "manaSpent": 1470,
+  "survival": 18.1,
+  "windows": {
+    "3": 477.5,
+    "5": 921.02524,
+    "10": 1934.2237200000004,
+    "20": 6499.999999999998,
+    "60": 6499.999999999998
+  },
+  "failures": 1,
+  "castSeconds": 18,
+  "log": [
+    {
+      "t": 0,
+      "event": "Seduction: дуэльная цель",
+      "duration": 8
+    },
+    {
+      "t": 0,
+      "event": "Начало",
+      "spell": "Corruption",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 1.7,
+      "event": "Начало",
+      "spell": "Bane of Agony",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 3,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 3.4,
+      "event": "Начало",
+      "spell": "Siphon Life",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 3.7,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 5.1,
+      "event": "Начало",
+      "spell": "Wrack",
+      "target": 1,
+      "duration": 6
+    },
+    {
+      "t": 5.4,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 54,
+      "target": 1
+    },
+    {
+      "t": 5.6,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 5.8,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 63,
+      "target": 1
+    },
+    {
+      "t": 6,
+      "event": "Прерывание",
+      "spell": "Wrack"
+    },
+    {
+      "t": 6.9,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 54,
+      "target": 1
+    },
+    {
+      "t": 8.2,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 8.6,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 63,
+      "target": 1
+    },
+    {
+      "t": 8.9,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 10,
+      "event": "Начало",
+      "spell": "Wrack",
+      "target": 1,
+      "duration": 6
+    },
+    {
+      "t": 10.5,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 10.6,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 10.8,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 63,
+      "target": 1
+    },
+    {
+      "t": 11,
+      "event": "Урон",
+      "spell": "Wrack",
+      "amount": 197,
+      "target": 1
+    },
+    {
+      "t": 11.5,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 12,
+      "event": "Урон",
+      "spell": "Wrack",
+      "amount": 395,
+      "target": 1
+    },
+    {
+      "t": 12.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 12.3,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 63,
+      "target": 1
+    },
+    {
+      "t": 12.5,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 13,
+      "event": "Урон",
+      "spell": "Wrack",
+      "amount": 197,
+      "target": 1
+    },
+    {
+      "t": 13.5,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 215,
+      "target": 1
+    },
+    {
+      "t": 13.6,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 13.8,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 63,
+      "target": 1
+    },
+    {
+      "t": 14,
+      "event": "Урон",
+      "spell": "Wrack",
+      "amount": 197,
+      "target": 1
+    },
+    {
+      "t": 14.5,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 15,
+      "event": "Урон",
+      "spell": "Wrack",
+      "amount": 395,
+      "target": 1
+    },
+    {
+      "t": 15.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 15.3,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 126,
+      "target": 1
+    },
+    {
+      "t": 15.5,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 16.2,
+      "event": "Начало",
+      "spell": "Wrack",
+      "target": 1,
+      "duration": 6
+    },
+    {
+      "t": 16.6,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    },
+    {
+      "t": 16.8,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 156,
+      "target": 1
+    },
+    {
+      "t": 17,
+      "event": "Урон",
+      "spell": "Siphon Life",
+      "amount": 63,
+      "target": 1
+    },
+    {
+      "t": 17.2,
+      "event": "Урон",
+      "spell": "Wrack",
+      "amount": 197,
+      "target": 1
+    },
+    {
+      "t": 17.6,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 108,
+      "target": 1
+    }
+  ],
+  "by": {
+    "Touch of the Grave": 297.5,
+    "Corruption": 1246.5904000000003,
+    "Bane of Agony": 1292.4172800000003,
+    "Siphon Life": 504.59200000000004,
+    "Wrack": 1578.1387776
+  },
+  "hpCurve": [
+    [
+      0,
+      5926
+    ],
+    [
+      1,
+      5686
+    ],
+    [
+      2,
+      5815.5
+    ],
+    [
+      3,
+      5575.5
+    ],
+    [
+      4,
+      5335.5
+    ],
+    [
+      5,
+      5095.5
+    ],
+    [
+      6,
+      4927.454
+    ],
+    [
+      7,
+      4776.254000000001
+    ],
+    [
+      8,
+      4625.054000000002
+    ],
+    [
+      9,
+      4508.848000000003
+    ],
+    [
+      10,
+      4096.048000000004
+    ],
+    [
+      11,
+      3919.1220000000044
+    ],
+    [
+      12,
+      3679.1220000000044
+    ],
+    [
+      13,
+      3502.1960000000045
+    ],
+    [
+      14,
+      3325.2700000000045
+    ],
+    [
+      15,
+      3085.2700000000045
+    ],
+    [
+      16,
+      2971.4180000000047
+    ],
+    [
+      17,
+      2794.4920000000047
+    ]
+  ],
+  "dmgCurve": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      477.5
+    ],
+    [
+      3,
+      633.3238
+    ],
+    [
+      4,
+      921.02524
+    ],
+    [
+      5,
+      921.02524
+    ],
+    [
+      6,
+      1373.7737600000003
+    ],
+    [
+      7,
+      1427.6244800000002
+    ],
+    [
+      8,
+      1607.6244800000002
+    ],
+    [
+      9,
+      1934.2237200000004
+    ],
+    [
+      10,
+      2114.2237200000004
+    ],
+    [
+      11,
+      2638.0903072000006
+    ],
+    [
+      12,
+      3320.3264416
+    ],
+    [
+      13,
+      3844.1930288000003
+    ],
+    [
+      14,
+      4655.761055999999
+    ],
+    [
+      15,
+      5157.997190399999
+    ],
+    [
+      16,
+      5727.6704303999995
+    ],
+    [
+      17,
+      6054.269670399999
+    ]
+  ],
+  "outcome": "victory",
+  "enemyHealth": 0,
+  "enemyHealing": 0,
+  "enemyEvents": [
+    {
+      "t": 6,
+      "event": "melee_burst_and_retreat"
+    }
+  ]
+}

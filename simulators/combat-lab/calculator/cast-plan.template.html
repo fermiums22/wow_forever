@@ -1,0 +1,64 @@
+<div id="wl-cast-plan">
+ <h2>Твой 0/21/30: атака и контроль</h2>
+ <div class="text-small">Без ускорения, задержки и сбитых кастов · отсчёт от первой кнопки · общий откат 1,5 с</div>
+ <div class="viz-controls">
+  <label class="form-label">Проклятие на цель атаки<select id="cp-curse" class="form-select"><option value="elements">Стихий — усиливаем магический урон</option><option value="tongues">Косноязычия — мешаем кастовать</option><option value="weakness">Слабости — снижаем физическое давление</option></select></label>
+ </div>
+ <h3>Если дали спокойно атаковать</h3>
+ <div id="cp-route" class="cp-route" aria-label="Последовательность заклинаний с временем начала и каста"></div>
+ <div class="cp-link" aria-hidden="true">↓</div>
+ <div class="viz-row"><img class="cp-icon" src="ICON_IMMOLATE" alt=""><span>Жертвенный огонь ещё висит → не обновляй после каждого Поджигания.</span></div>
+ <div class="text-small">«Тьма и пламя» 5/5 сохраняет огонь. Обновление: эффект сняли или заканчиваются его 15 секунд. В этой линии наложен в 3,0 с → истекает около 18,0 с.</div>
+ <hr>
+ <h3>Контроль вставляется в любой момент</h3>
+ <div class="viz-row"><img class="cp-icon" src="ICON_FEAR" alt="Страх"><span>Страх в хилера / второго врага · каст 1,5 с → проверка реакции</span></div>
+ <label class="form-check"><input id="cp-trinket" class="form-check-input" type="checkbox"><span class="form-check-label">Противник снял страх тринкетом</span><img class="cp-icon" src="ICON_TRINKET" alt="PvP-тринкет"></label>
+ <div class="cp-branch" aria-live="polite" id="cp-answer"></div>
+ <div class="text-small">Не жди трёх стрел, если нужно остановить лечение. Один вставленный Страх сдвигает линию минимум на 1,5 с. Тринкет здесь — действие врага, не твоя следующая кнопка.</div>
+ <hr>
+ <h3>Проклятия и периодический урон</h3>
+ <div class="cp-curses">
+  <div><img class="cp-icon" src="ICON_ELEMENTS" alt=""><span>Цель добивания<br><strong>Проклятие стихий</strong><br><span class="text-small">Мгновенно · общий откат 1,5 с</span></span></div>
+  <div><img class="cp-icon" src="ICON_TONGUES" alt=""><span>Хилер / заклинатель<br><strong>Проклятие косноязычия</strong><br><span class="text-small">Мгновенно · общий откат 1,5 с</span></span></div>
+  <div><img class="cp-icon" src="ICON_AGONY" alt=""><span>Долгое давление<br><strong>Бич агонии</strong><br><span class="text-small">Мгновенно · общий откат 1,5 с</span></span></div>
+ </div>
+ <div class="text-small">Одно проклятие на цель + один бич одновременно. Агония — по цели, которую бьёте; не по цели для соблазнения. Метку переноса урона также не ставь на удерживаемого соблазнением врага.</div>
+</div>
+<style>
+ #wl-cast-plan{display:grid;gap:calc(var(--font-size-base)*1);color:var(--foreground)}
+ #wl-cast-plan .cp-route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--font-size-base)*1.25)}
+ #wl-cast-plan .cp-step{display:grid;gap:calc(var(--font-size-base)*.35);align-content:start;min-width:0}
+ #wl-cast-plan .cp-icon{width:44px;height:44px;object-fit:cover;flex:none}
+ #wl-cast-plan .cp-top{display:flex;gap:8px;align-items:center}
+ #wl-cast-plan .cp-cast{height:6px;background:var(--orange)}
+ #wl-cast-plan .cp-instant{height:6px;background:var(--purple)}
+ #wl-cast-plan .cp-link{color:var(--muted-foreground)}
+ #wl-cast-plan .cp-curses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--font-size-base)*1)}
+ #wl-cast-plan .cp-curses>div{display:flex;align-items:flex-start;gap:10px}
+ #wl-cast-plan .cp-branch{display:flex;align-items:center;gap:12px}
+ #wl-cast-plan strong{font-weight:500}
+ @media(max-width:560px){#wl-cast-plan .cp-route{grid-template-columns:repeat(2,minmax(0,1fr))}#wl-cast-plan .cp-curses{grid-template-columns:1fr}}
+</style>
+<script>
+(()=>{
+ const root=document.getElementById('wl-cast-plan'),select=root.querySelector('#cp-curse'),trinket=root.querySelector('#cp-trinket');
+ const images={elements:'ICON_ELEMENTS',tongues:'ICON_TONGUES',weakness:'ICON_WEAKNESS',immolate:'ICON_IMMOLATE',conflag:'ICON_CONFLAG',bolt:'ICON_BOLT',burn:'ICON_BURN',fear:'ICON_FEAR'};
+ const curses={elements:'Проклятие стихий',tongues:'Косноязычие',weakness:'Проклятие слабости'};
+ function draw(){
+  const steps=[{time:'0,0 → 1,5 с',name:curses[select.value],icon:select.value,cast:0,note:'На цель атаки'},
+   {time:'1,5 → 3,0 с',name:'Жертвенный огонь',icon:'immolate',cast:1.5,note:'Подготавливает Поджигание'},
+   {time:'3,0 → 4,5 с',name:'Поджигание',icon:'conflag',cast:0,note:'Усиливает последующий урон тьмой'},
+   {time:'4,5 → 7,0 с',name:'Стрела Тьмы №1',icon:'bolt',cast:2.5,note:'Если можно стоять и кастовать'},
+   {time:'7,0 → 9,5 с',name:'Стрела Тьмы №2',icon:'bolt',cast:2.5,note:'Или прервись на контроль'},
+   {time:'9,5 → 12,0 с',name:'Стрела Тьмы №3',icon:'bolt',cast:2.5,note:'Не обязательна: добивай раньше'},
+   {time:'12,0 → 13,5 с',name:'Ожог Тьмы',icon:'burn',cast:0,note:'Можно раньше, если цель добивается'},
+   {time:'13,5 → 15,0 с',name:'Поджигание снова',icon:'conflag',cast:0,note:'Если огонь остался; откат 10 с уже прошёл'}];
+  root.querySelector('#cp-route').innerHTML=steps.map((s,i)=>`<div class="cp-step"><div class="cp-top"><img class="cp-icon" src="${images[s.icon]}" alt=""><span class="text-small tabular-nums">${i+1} →<br>${s.time}</span></div><strong>${s.name}</strong><div class="${s.cast?'cp-cast':'cp-instant'}" aria-hidden="true"></div><span>${s.cast?'Каст '+String(s.cast).replace('.',',')+' с':'Мгновенно · откат 1,5 с'}</span><span class="text-small">${s.note}</span></div>`).join('');
+  root.querySelector('#cp-answer').innerHTML=`<img class="cp-icon" src="${images.fear}" alt=""><span>${trinket.checked?'Тринкет потрачен → если нет иммунитета, снова Страх: каст 1,5 с. Повторный контроль короче из-за DR.':'Страх держится → атакуй другую цель. Не наноси урон удерживаемому врагу без необходимости.'}</span>`;
+ }
+ function restore(state){const s=state?.modelContent;if(s?.version!==1)return;if(s.curse in curses)select.value=s.curse;trinket.checked=!!s.trinket;draw();}
+ function change(){draw();window.openai?.setWidgetState?.({modelContent:{version:1,curse:select.value,trinket:trinket.checked}})?.catch(()=>{});}
+ select.addEventListener('change',change);trinket.addEventListener('change',change);draw();restore(window.openai?.widgetState);
+ window.addEventListener('openai:set_globals',e=>restore(e.detail?.globals?.widgetState));
+})();
+</script>

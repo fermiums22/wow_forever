@@ -1,0 +1,590 @@
+{
+  "source": "Kragar Duels YouTube broadcast, original frames extracted with ffmpeg",
+  "video_duration_seconds": 38228,
+  "review_method": "Storyboard sampling at approximately 30 seconds; selected full-resolution frames inspected. Not an exhaustive frame-by-frame review.",
+  "unique_players_with_visual_tree_totals": 24,
+  "complete_rank_transcriptions": 3,
+  "observations": [
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 6058,
+      "timestamp": "01:40:58",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=6058s",
+      "frame": "data/sources/forever-open-2026/frames/frame-6058.png",
+      "sha256": "ec4587a775caf1e9f294563cb9564f599d7f95f306362fba87b7be0f7c8e62de",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Oddwaffletv",
+          "tree_points": [
+            0,
+            11,
+            15
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": true,
+          "selected_talent_ranks": {
+            "Thundering Strikes": 5,
+            "Mental Dexterity": 3,
+            "Improved Ghost Wolf": 2,
+            "Shamanistic Focus": 1,
+            "Tidal Focus": 5,
+            "Mindfulness": 3,
+            "Totemic Focus": 3,
+            "Healing Focus": 3,
+            "Water Shield": 1
+          },
+          "rank_name_mapping": "Names matched by tree/row/column to archived talent-trees.json; ranks read from video.",
+          "archive_differences": []
+        },
+        {
+          "name": "Fracc",
+          "tree_points": [
+            0,
+            26,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 6958,
+      "timestamp": "01:55:58",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=6958s",
+      "frame": "data/sources/forever-open-2026/frames/frame-6958.png",
+      "sha256": "9d20a8f5e62fe4deafcfc92f7c2cf4c029331c9ba3ae90a4a79e2d73ebe7afe8",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Justwoo",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Reed",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 7290,
+      "timestamp": "02:01:30",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=7290s",
+      "frame": "data/sources/forever-open-2026/frames/frame-7290.png",
+      "sha256": "87603a3a1cdcc83d79e124b9076d3358891883bd7a29354239868375a9ba6164",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Minpojke",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Fvp",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 9267,
+      "timestamp": "02:34:27",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=9267s",
+      "frame": "data/sources/forever-open-2026/frames/frame-9267.png",
+      "sha256": "384859f9841b6842b640285709810fb1e44d19aa124c051b095af03772d1e64f",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "J?zggz",
+          "tree_points": [
+            5,
+            21,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Danmark",
+          "tree_points": [
+            26,
+            0,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 10827,
+      "timestamp": "03:00:27",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=10827s",
+      "frame": "data/sources/forever-open-2026/frames/frame-10827.png",
+      "sha256": "f21b6fca96d1a701bdacc9a00c6a2d286148cd7628e41a417525ef938ddb441c",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Skeelz",
+          "tree_points": [
+            0,
+            23,
+            3
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Warlockguy",
+          "tree_points": [
+            5,
+            21,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": true,
+          "selected_talent_ranks": {
+            "Improved Corruption": 5,
+            "Demonic Embrace": 5,
+            "Demonic Aegis": 2,
+            "Fel Vitality": 3,
+            "Demonic Energies": 1,
+            "Improved Sayaad": 3,
+            "Demonic Sacrifice": 1,
+            "Master Summoner": 2,
+            "Fel Domination": 1,
+            "Demonic Brand": 2,
+            "Soul Link": 1
+          },
+          "rank_name_mapping": "Names matched by tree/row/column to archived talent-trees.json; ranks read from video.",
+          "archive_differences": []
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 10977,
+      "timestamp": "03:02:57",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=10977s",
+      "frame": "data/sources/forever-open-2026/frames/frame-10977.png",
+      "sha256": "fbb48886ff6d861d9ce743d69ac69291b15b3e836fc079f1bf65a7dbf010fe8c",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Lamelol",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Bcw",
+          "tree_points": [
+            26,
+            0,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 12956,
+      "timestamp": "03:35:56",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=12956s",
+      "frame": "data/sources/forever-open-2026/frames/frame-12956.png",
+      "sha256": "04b786eb68cfbd37844a276ee836b7a9ebe40cc7dec7093d5b9f59b4c3b505e0",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Sodapoppin",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Ryhaz",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 13946,
+      "timestamp": "03:52:26",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=13946s",
+      "frame": "data/sources/forever-open-2026/frames/frame-13946.png",
+      "sha256": "c51c72c70a646564d81e571879bcb15db34904da7a353436557e296d5d2b2708",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Desmondhume",
+          "tree_points": [
+            3,
+            0,
+            23
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Hardfight",
+          "tree_points": [
+            26,
+            0,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 16735,
+      "timestamp": "04:38:55",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=16735s",
+      "frame": "data/sources/forever-open-2026/frames/frame-16735.png",
+      "sha256": "4d59bae7a0b6b4bc40682790646b5525d21d1f1762924dc4814a2b0d9c4274bf",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Oddwaffletv",
+          "tree_points": [
+            0,
+            11,
+            15
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Psychapeute",
+          "tree_points": [
+            23,
+            3,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 17245,
+      "timestamp": "04:47:25",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=17245s",
+      "frame": "data/sources/forever-open-2026/frames/frame-17245.png",
+      "sha256": "16b19663f99aad057af1b4700f7fbf3339a6ca9292cc8c1fa009a7199353bf2b",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Justwoo",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Korleone",
+          "tree_points": [
+            5,
+            21,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 17455,
+      "timestamp": "04:50:55",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=17455s",
+      "frame": "data/sources/forever-open-2026/frames/frame-17455.png",
+      "sha256": "5230122791f4f92d61efa2403026b4c1682959d8be063f64a0021bf810c2ed8a",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Minpojke",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Luuxi?",
+          "tree_points": [
+            0,
+            12,
+            14
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 18174,
+      "timestamp": "05:02:54",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=18174s",
+      "frame": "data/sources/forever-open-2026/frames/frame-18174.png",
+      "sha256": "0a47727994d62a363b82c78bbb1c8b539d8723bcc98524f304ac32c1329f47af",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "J?zggz",
+          "tree_points": [
+            5,
+            21,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Dakkroth",
+          "tree_points": [
+            23,
+            3,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 20274,
+      "timestamp": "05:37:54",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=20274s",
+      "frame": "data/sources/forever-open-2026/frames/frame-20274.png",
+      "sha256": "9ede65c77cbdd549eea5507a44e600b384b6f9c6cc82ae35f9573cd9ac8c7864",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Gomzy",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Nieze",
+          "tree_points": [
+            23,
+            3,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 21983,
+      "timestamp": "06:06:23",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=21983s",
+      "frame": "data/sources/forever-open-2026/frames/frame-21983.png",
+      "sha256": "100314bffc4c3b093d9222e976f408c343a740d3cf68d847aff8f358000770c8",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Hardfight",
+          "tree_points": [
+            26,
+            0,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Cdewx",
+          "tree_points": [
+            0,
+            24,
+            2
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 22733,
+      "timestamp": "06:18:53",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=22733s",
+      "frame": "data/sources/forever-open-2026/frames/frame-22733.png",
+      "sha256": "1d25ffb1d697c97cc250b2c35019c34fc78dc40bd79c6402464b0d10a5d4a663",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Oddwaffletv",
+          "tree_points": [
+            0,
+            11,
+            15
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Azzu",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 23813,
+      "timestamp": "06:36:53",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=23813s",
+      "frame": "data/sources/forever-open-2026/frames/frame-23813.png",
+      "sha256": "20478054058c6786d97b5778ab4694dbd2090a0e2d3b987bb801e90fae576273",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Korleone",
+          "tree_points": [
+            5,
+            21,
+            0
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Minpojke",
+          "tree_points": [
+            0,
+            0,
+            26
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        }
+      ]
+    },
+    {
+      "video_id": "7yF5xPmHgYE",
+      "seconds": 33949,
+      "timestamp": "09:25:49",
+      "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=33949s",
+      "frame": "data/sources/forever-open-2026/frames/frame-33949.png",
+      "sha256": "14ec83ba2bb055b56fb955195df4585d66b16837b983f02588101b273571d88e",
+      "stage": "finals",
+      "players": [
+        {
+          "name": "Oddwaffletv",
+          "tree_points": [
+            0,
+            11,
+            15
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": false
+        },
+        {
+          "name": "Cdewx",
+          "tree_points": [
+            0,
+            24,
+            2
+          ],
+          "tree_totals_visually_verified": true,
+          "all_node_ranks_verified": true,
+          "selected_talent_ranks": {
+            "Thundering Strikes": 5,
+            "Mental Dexterity": 3,
+            "Improved Ghost Wolf": 2,
+            "Shamanistic Focus": 1,
+            "Anticipation": 3,
+            "Toughness": 5,
+            "Stormstrike": 1,
+            "Spirit Weapons": 1,
+            "Improved Stormstrike": 2,
+            "Tidal Focus": 2,
+            "Guardian Totems": 1
+          },
+          "rank_name_mapping": "Names matched by tree/row/column to archived talent-trees.json; ranks read from video.",
+          "archive_differences": [
+            {
+              "talent": "Ancestral Knowledge",
+              "archive": 1,
+              "video": 0
+            },
+            {
+              "talent": "Guardian Totems",
+              "archive": 0,
+              "video": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

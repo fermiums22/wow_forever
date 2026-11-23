@@ -1,0 +1,34 @@
+{
+  "level": 60,
+  "seeds": 6,
+  "team": [
+    {
+      "class": "WARLOCK",
+      "spec": 1,
+      "level": 60,
+      "role": "damage",
+      "ranks": {}
+    },
+    {
+      "class": "PRIEST",
+      "spec": 0,
+      "level": 60,
+      "role": "healer",
+      "ranks": {}
+    }
+  ],
+  "candidates": [
+    "Soul Link",
+    "Demonic Embrace",
+    "Improved Corruption",
+    "Demonic Energies",
+    "Improved Fear"
+  ],
+  "weights": {
+    "outcome": 40,
+    "survival": 20,
+    "health": 15,
+    "windows": 15,
+    "resources": 10
+  }
+}

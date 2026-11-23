@@ -1,0 +1,1573 @@
+[
+  {
+    "name": "Affliction",
+    "backgroundUrl": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/302.jpg",
+    "talents": [
+      {
+        "fieldName": "improvedLifeTap",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18182,
+          18183
+        ],
+        "maxPoints": 2,
+        "name": "Improved Life Tap",
+        "icon": "spell_shadow_burningspirit",
+        "description": "Increases the amount of Mana awarded by your Life Tap spell by {0}%.",
+        "ranks": [
+          [
+            10
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "fieldName": "suppression",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18174,
+          18175,
+          18176,
+          18177,
+          18178
+        ],
+        "maxPoints": 5,
+        "name": "Suppression",
+        "icon": "spell_shadow_unsummonbuilding",
+        "description": "Improves your chance to hit by {0}% and reduces all threat you generate by {1}%.",
+        "ranks": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            20
+          ]
+        ]
+      },
+      {
+        "fieldName": "improvedCorruption",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 2
+        },
+        "spellIds": [
+          17810,
+          17811,
+          17812,
+          17813,
+          17814
+        ],
+        "maxPoints": 5,
+        "name": "Improved Corruption",
+        "icon": "spell_shadow_abominationexplosion",
+        "description": "Reduces the casting time of your Corruption spell by {0} sec and increases the damage it deals by {1}%.",
+        "ranks": [
+          [
+            0.4,
+            2
+          ],
+          [
+            0.8,
+            4
+          ],
+          [
+            1.2,
+            6
+          ],
+          [
+            1.6,
+            8
+          ],
+          [
+            2,
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "grimReach",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18218,
+          18219
+        ],
+        "maxPoints": 2,
+        "name": "Grim Reach",
+        "icon": "spell_shadow_callofbone",
+        "description": "Increases the range of your Affliction spells by {0}%.",
+        "ranks": [
+          [
+            10
+          ],
+          [
+            20
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "soulHarvesting",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 1
+        },
+        "spellIds": [
+          437032
+        ],
+        "maxPoints": 2,
+        "name": "Soul Harvest",
+        "icon": "inv_elemental_primal_shadow",
+        "description": "Killing a non-trivial target afflicted by Drain Soul grants {0}% increased Mana regeneration for 10 sec and permits {1}% of normal regeneration while casting.",
+        "ranks": [
+          [
+            50,
+            50
+          ],
+          [
+            100,
+            100
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "improvedDrains",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 2
+        },
+        "spellIds": [
+          17804,
+          17805,
+          17806
+        ],
+        "maxPoints": 3,
+        "name": "Improved Drains",
+        "icon": "spell_shadow_haunting",
+        "description": "Increases health drained or damage done by your Drain Life, Drain Soul, and Wrack spells by {0}%.",
+        "ranks": [
+          [
+            7
+          ],
+          [
+            13
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "fieldName": "improvedBaneOfAgony",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18827,
+          18829
+        ],
+        "maxPoints": 2,
+        "name": "Improved Bane of Agony",
+        "icon": "spell_shadow_curseofsargeras",
+        "description": "Increases the damage done by your Bane of Agony by {0}%.",
+        "ranks": [
+          [
+            5
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "felConcentration",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 1
+        },
+        "spellIds": [
+          17783,
+          17784,
+          17785
+        ],
+        "maxPoints": 3,
+        "name": "Fel Concentration",
+        "icon": "spell_shadow_fingerofdeath",
+        "description": "Gives you a {0}% chance to avoid interruption caused by damage while channeling or casting your Drain Life, Drain Mana, Drain Soul, or Wrack spells.",
+        "ranks": [
+          [
+            23
+          ],
+          [
+            47
+          ],
+          [
+            70
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "amplifyCurse",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18288
+        ],
+        "maxPoints": 1,
+        "name": "Amplify Curse",
+        "icon": "spell_shadow_contagion",
+        "description": "Increases the effect of your next Curse of Weakness or Bane of Agony by {0}%. Lasts 30 sec.",
+        "ranks": [
+          [
+            50
+          ]
+        ]
+      },
+      {
+        "fieldName": "pandemic",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 3
+        },
+        "spellIds": [
+          58435,
+          58436,
+          58437
+        ],
+        "maxPoints": 3,
+        "name": "Pandemic",
+        "icon": "spell_shadow_unstableaffliction_1",
+        "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by {0}%.",
+        "ranks": [
+          [
+            33
+          ],
+          [
+            67
+          ],
+          [
+            100
+          ]
+        ]
+      },
+      {
+        "fieldName": "malevolence",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 0
+        },
+        "spellIds": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "maxPoints": 5,
+        "name": "Malevolence",
+        "icon": "spell_shadow_focusedpower",
+        "description": "Increases the critical effect chance of your Shadow spells by {0}%.",
+        "ranks": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "fieldName": "nightfall",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18094,
+          18095
+        ],
+        "maxPoints": 2,
+        "name": "Nightfall",
+        "icon": "spell_shadow_twilight",
+        "description": "Gives your Corruption, Drain Soul, Drain Life, and Wrack spells a {0}% chance to cause you to enter a Shadow Trance after damaging the opponent. The Shadow Trance reduces the casting time of your next Shadow Bolt spell by 100%.",
+        "ranks": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "fieldName": "curseOfExhaustion",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 2
+        },
+        "prereqLocation": {
+          "rowIdx": 2,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18223
+        ],
+        "maxPoints": 1,
+        "name": "Curse of Exhaustion",
+        "icon": "spell_shadow_grimward",
+        "description": "Reduces the target's movement speed by {0}% for {1} sec. Only one Curse per Warlock can be active on any one target.",
+        "ranks": [
+          [
+            30,
+            12
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "siphonLife",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18265
+        ],
+        "maxPoints": 1,
+        "name": "Siphon Life",
+        "icon": "spell_shadow_requiem",
+        "description": "Transfers {0} health from the target to the caster every {1} sec. Lasts {2} sec.",
+        "ranks": [
+          [
+            15,
+            3,
+            30
+          ]
+        ]
+      },
+      {
+        "fieldName": "soulSiphon",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 2
+        },
+        "spellIds": [
+          17864,
+          18393,
+          18394
+        ],
+        "maxPoints": 3,
+        "name": "Soul Siphon",
+        "icon": "spell_shadow_lifedrain02",
+        "description": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by {0}% per each of your other Affliction effects active on the target, up to a maximum increase of {1}%.",
+        "ranks": [
+          [
+            4,
+            12
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            12,
+            36
+          ]
+        ]
+      },
+      {
+        "fieldName": "shadowMastery",
+        "location": {
+          "rowIdx": 5,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18271,
+          18272,
+          18273,
+          18274,
+          18275
+        ],
+        "maxPoints": 5,
+        "name": "Shadow Mastery",
+        "icon": "spell_shadow_shadetruesight",
+        "description": "Increases the damage dealt or life drained by your Shadow spells by {0}%.",
+        "ranks": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "wrack",
+        "location": {
+          "rowIdx": 6,
+          "colIdx": 1
+        },
+        "prereqLocation": {
+          "rowIdx": 4,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18220
+        ],
+        "maxPoints": 1,
+        "name": "Wrack",
+        "icon": "ability_deathknight_hemorrhagicfever",
+        "description": "Tears the target apart from within, dealing {0} Shadow damage every {1} sec and increasing the damage they take from your other Shadow damage over time effects by {2}%. Lasts {3} sec.",
+        "ranks": [
+          [
+            36,
+            1,
+            10,
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Demonology",
+    "backgroundUrl": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/303.jpg",
+    "talents": [
+      {
+        "fieldName": "improvedHealthFunnel",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18703,
+          18704
+        ],
+        "maxPoints": 2,
+        "name": "Improved Health Funnel",
+        "icon": "spell_shadow_lifedrain",
+        "description": "Increases the amount of health transferred by your Health Funnel spell by {0}%, reduces its health cost by {1}%, and reduces all threat your Health Funnel generates by {2}%. Allows Health Funnel to be used regardless of your demon's health.",
+        "ranks": [
+          [
+            20,
+            15,
+            50
+          ],
+          [
+            40,
+            30,
+            100
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "improvedImp",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18694,
+          18695,
+          18696
+        ],
+        "maxPoints": 3,
+        "name": "Improved Imp",
+        "icon": "spell_shadow_summonimp",
+        "description": "Increases the damage of your Imp's Firebolt spell by {0}% and the effect of its Fire Shield spell by {1}%.",
+        "ranks": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            30,
+            30
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicEmbrace",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18697,
+          18698,
+          18699,
+          18700,
+          18701
+        ],
+        "maxPoints": 5,
+        "name": "Demonic Embrace",
+        "icon": "spell_shadow_metamorphosis",
+        "description": "Increases your total Stamina by {0}%.",
+        "ranks": [
+          [
+            3
+          ],
+          [
+            6
+          ],
+          [
+            9
+          ],
+          [
+            12
+          ],
+          [
+            15
+          ]
+        ]
+      },
+      {
+        "fieldName": "unholyPower",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 3
+        },
+        "spellIds": [
+          18769,
+          18770,
+          18771,
+          18772,
+          18773
+        ],
+        "maxPoints": 5,
+        "name": "Unholy Power",
+        "icon": "spell_shadow_shadowworddominate",
+        "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by {0}%.",
+        "ranks": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicAegis",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 0
+        },
+        "spellIds": [
+          30143,
+          30144
+        ],
+        "maxPoints": 2,
+        "name": "Demonic Aegis",
+        "description": "Increases the effectiveness of your Demon Skin and Demon Armor spells by {0}%.",
+        "ranks": [
+          [
+            15
+          ],
+          [
+            30
+          ]
+        ],
+        "iconUrl": "assets/img/talents/warlock/demonic-aegis.png"
+      },
+      {
+        "fieldName": "improvedVoidwalker",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18705,
+          18706,
+          18707
+        ],
+        "maxPoints": 3,
+        "name": "Improved Voidwalker",
+        "icon": "spell_shadow_summonvoidwalker",
+        "description": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by {0}%.",
+        "ranks": [
+          [
+            10
+          ],
+          [
+            20
+          ],
+          [
+            30
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "felVitality",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18731,
+          18743,
+          18744
+        ],
+        "maxPoints": 3,
+        "name": "Fel Vitality",
+        "icon": "spell_shadow_demonictactics",
+        "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by {0}%, and increases your maximum Mana by {1}%.",
+        "ranks": [
+          [
+            5,
+            5
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            15,
+            15
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicEnergies",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 3
+        },
+        "spellIds": [
+          18748,
+          18749
+        ],
+        "maxPoints": 2,
+        "name": "Demonic Energies",
+        "icon": "spell_shadow_antishadow",
+        "description": "You heal your pet for {0}% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains {1}% of the Mana you gain.",
+        "ranks": [
+          [
+            8,
+            50
+          ],
+          [
+            15,
+            100
+          ]
+        ]
+      },
+      {
+        "fieldName": "improvedSayaad",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18754,
+          18755,
+          18756
+        ],
+        "maxPoints": 3,
+        "name": "Improved Sayaad",
+        "icon": "ability_warlock_randomizesuccubusincubus",
+        "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by {0}%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by {1}%.",
+        "ranks": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            30,
+            30
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicSacrifice",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 1
+        },
+        "spellIds": [
+          18788
+        ],
+        "maxPoints": 1,
+        "name": "Demonic Sacrifice",
+        "icon": "spell_shadow_psychicscream",
+        "description": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts {0} hrs. The effect is canceled if any Demon is summoned. Imp: Increases your Shadow damage by {1}%. Voidwalker: Restores {2}% of your total Mana every {3} sec. Succubus/Incubus: Increases your Fire damage by {4}%. Felhunter: Restores {5}% of your total Health every {6} sec.",
+        "ranks": [
+          [
+            2,
+            15,
+            2,
+            4,
+            15,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "fieldName": "masterSummoner",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18709,
+          18710
+        ],
+        "maxPoints": 2,
+        "name": "Master Summoner",
+        "icon": "spell_shadow_impphaseshift",
+        "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by {0} sec and the Mana cost by {1}%.",
+        "ranks": [
+          [
+            2,
+            20
+          ],
+          [
+            4,
+            40
+          ]
+        ]
+      },
+      {
+        "fieldName": "decimation",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 0
+        },
+        "spellIds": [
+          63156,
+          63158
+        ],
+        "maxPoints": 2,
+        "name": "Decimation",
+        "description": "Reduces the cooldown of your Soul Fire spell by {0}%. When you cast Shadow Bolt or Searing Pain on an enemy below {1}% health, they deal {2}% increased damage, and for the next {3} sec your Soul Fire spell has its cast time reduced by {4}% and costs no Soul Shards.",
+        "ranks": [
+          [
+            45,
+            35,
+            3,
+            10,
+            20
+          ],
+          [
+            90,
+            35,
+            6,
+            10,
+            40
+          ]
+        ],
+        "iconUrl": "assets/img/talents/warlock/decimation.png"
+      },
+      {
+        "fieldName": "felDomination",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 2
+        },
+        "prereqLocation": {
+          "rowIdx": 2,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18708
+        ],
+        "maxPoints": 1,
+        "name": "Fel Domination",
+        "icon": "spell_nature_removecurse",
+        "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by {0} sec and its Mana cost reduced by {1}%.",
+        "ranks": [
+          [
+            5.5,
+            50
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicBrand",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 3
+        },
+        "spellIds": [
+          18821,
+          18822,
+          18823
+        ],
+        "maxPoints": 3,
+        "name": "Demonic Brand",
+        "icon": "spell_shadow_enslavedemon",
+        "description": "Your Searing Pain generates {0}% less threat and brands the target for {1} sec. Your pet's next {2} attacks against the target generate high threat and deal {3} to {4} Fire or Shadow damage based on the pet.",
+        "ranks": [
+          [
+            17,
+            10,
+            2,
+            39,
+            42
+          ],
+          [
+            33,
+            10,
+            4,
+            39,
+            42
+          ],
+          [
+            50,
+            10,
+            6,
+            39,
+            42
+          ]
+        ]
+      },
+      {
+        "fieldName": "improvedFelhunter",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 0
+        },
+        "spellIds": [
+          54037,
+          54038,
+          54039
+        ],
+        "maxPoints": 3,
+        "name": "Improved Felhunter",
+        "icon": "spell_shadow_summonfelhunter",
+        "description": "Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by {0}%, and reduces the cooldown of its Spell Lock by {1} sec.",
+        "ranks": [
+          [
+            10,
+            2
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            30,
+            6
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "soulLink",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 1
+        },
+        "prereqLocation": {
+          "rowIdx": 2,
+          "colIdx": 1
+        },
+        "spellIds": [
+          19028
+        ],
+        "maxPoints": 1,
+        "name": "Soul Link",
+        "icon": "spell_shadow_gathershadows",
+        "description": "When active, {0}% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter Demon instead. In addition, both the Demon and the master will inflict {1}% more damage. Lasts as long as the Demon is active.",
+        "ranks": [
+          [
+            30,
+            3
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicKnowledge",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 2
+        },
+        "spellIds": [
+          35691,
+          35692,
+          35693
+        ],
+        "maxPoints": 3,
+        "name": "Demonic Knowledge",
+        "icon": "spell_shadow_improvedvampiricembrace",
+        "description": "Increases your spell damage and your Demon pet's spell damage by up to {0}% of your level while you have a summoned Demon pet active.",
+        "ranks": [
+          [
+            33
+          ],
+          [
+            67
+          ],
+          [
+            100
+          ]
+        ]
+      },
+      {
+        "fieldName": "masterDemonologist",
+        "location": {
+          "rowIdx": 5,
+          "colIdx": 2
+        },
+        "spellIds": [
+          23785,
+          23822,
+          23823,
+          23824,
+          23825
+        ],
+        "maxPoints": 5,
+        "name": "Master Demonologist",
+        "icon": "spell_shadow_shadowpact",
+        "description": "Grants both the Warlock and the summoned demon an effect as long as that demon is active. Imp - Increases Fire damage done by {0}%. Voidwalker - Reduces Physical damage taken by {1}%. Succubus/Incubus - Increases Shadow damage done by {2}%. Felhunter - Reduces Magic damage taken by {3}%.",
+        "ranks": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            8,
+            8,
+            8,
+            8
+          ],
+          [
+            10,
+            10,
+            10,
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "demonicPact",
+        "location": {
+          "rowIdx": 6,
+          "colIdx": 1
+        },
+        "prereqLocation": {
+          "rowIdx": 4,
+          "colIdx": 1
+        },
+        "spellIds": [
+          47236
+        ],
+        "maxPoints": 1,
+        "name": "Demonic Pact",
+        "description": "Your Demonic Sacrifice effect is no longer cancelled by summoning a different Demon pet. Resummoning the sacrificed pet will still cancel the effect.",
+        "ranks": [
+          []
+        ],
+        "iconUrl": "assets/img/talents/warlock/demonic-pact.png"
+      }
+    ]
+  },
+  {
+    "name": "Destruction",
+    "backgroundUrl": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/301.jpg",
+    "talents": [
+      {
+        "fieldName": "destructiveReach",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 0
+        },
+        "spellIds": [
+          17917,
+          17918
+        ],
+        "maxPoints": 2,
+        "name": "Destructive Reach",
+        "icon": "spell_shadow_corpseexplode",
+        "description": "Increases the range of your Destruction spells by {0}%.",
+        "ranks": [
+          [
+            10
+          ],
+          [
+            20
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "improvedShadowBolt",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 1
+        },
+        "spellIds": [
+          17793,
+          17796,
+          17801,
+          17802,
+          17803
+        ],
+        "maxPoints": 5,
+        "name": "Improved Shadow Bolt",
+        "icon": "spell_shadow_shadowbolt",
+        "description": "Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by {0}% for {1} sec.",
+        "ranks": [
+          [
+            4,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            20,
+            12
+          ]
+        ]
+      },
+      {
+        "fieldName": "bane",
+        "location": {
+          "rowIdx": 0,
+          "colIdx": 2
+        },
+        "spellIds": [
+          17788,
+          17789,
+          17790,
+          17791,
+          17792
+        ],
+        "maxPoints": 5,
+        "name": "Bane",
+        "icon": "spell_shadow_deathpact",
+        "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by {0} sec and your Soul Fire spell by {1} sec.",
+        "ranks": [
+          [
+            0.1,
+            0.4
+          ],
+          [
+            0.2,
+            0.8
+          ],
+          [
+            0.3,
+            1.2
+          ],
+          [
+            0.4,
+            1.6
+          ],
+          [
+            0.5,
+            2
+          ]
+        ]
+      },
+      {
+        "fieldName": "moltenSkin",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 0
+        },
+        "spellIds": [
+          63349,
+          63350,
+          63351,
+          63352,
+          63353
+        ],
+        "maxPoints": 5,
+        "name": "Molten Skin",
+        "icon": "ability_mage_moltenarmor",
+        "description": "Reduces all damage taken by {0}%.",
+        "ranks": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "cataclysm",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 1
+        },
+        "spellIds": [
+          17778,
+          17779,
+          17780
+        ],
+        "maxPoints": 3,
+        "name": "Cataclysm",
+        "icon": "spell_fire_windsofwoe",
+        "description": "Reduces the Mana cost of your Destruction spells by {0}%.",
+        "ranks": [
+          [
+            3
+          ],
+          [
+            6
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "aftermath",
+        "location": {
+          "rowIdx": 1,
+          "colIdx": 2
+        },
+        "spellIds": [
+          18119,
+          18120,
+          18121,
+          18122,
+          18123
+        ],
+        "maxPoints": 5,
+        "name": "Aftermath",
+        "icon": "spell_fire_fire",
+        "description": "Increases the initial damage of your Immolate spell by {0}% and your Conflagrate spell has a {1}% chance to Daze the target, reducing the target's movement speed by {2}% for {3} sec.",
+        "ranks": [
+          [
+            10,
+            20,
+            50,
+            5
+          ],
+          [
+            20,
+            40,
+            50,
+            5
+          ],
+          [
+            30,
+            60,
+            50,
+            5
+          ],
+          [
+            40,
+            80,
+            50,
+            5
+          ],
+          [
+            50,
+            100,
+            50,
+            5
+          ]
+        ]
+      },
+      {
+        "fieldName": "ruin",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 1
+        },
+        "spellIds": [
+          17959,
+          59738,
+          59739,
+          59740,
+          59741
+        ],
+        "maxPoints": 5,
+        "name": "Ruin",
+        "icon": "spell_shadow_shadowwordpain",
+        "description": "Increases the critical strike damage bonus of your Destruction spells by {0}%.",
+        "ranks": [
+          [
+            20
+          ],
+          [
+            40
+          ],
+          [
+            60
+          ],
+          [
+            80
+          ],
+          [
+            100
+          ]
+        ]
+      },
+      {
+        "fieldName": "shadowburn",
+        "location": {
+          "rowIdx": 2,
+          "colIdx": 2
+        },
+        "spellIds": [
+          17877
+        ],
+        "maxPoints": 1,
+        "name": "Shadowburn",
+        "icon": "spell_shadow_scourgebuild",
+        "description": "Instantly blasts the target for {0} to {1} Shadow damage. If a non-trivial target dies within {2} sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+        "ranks": [
+          [
+            102,
+            111,
+            8
+          ]
+        ]
+      },
+      {
+        "fieldName": "intensity",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18135,
+          18136,
+          18137
+        ],
+        "maxPoints": 3,
+        "name": "Intensity",
+        "icon": "spell_fire_lavaspawn",
+        "description": "Gives you a {0}% chance to resist interruption caused by damage while casting or channeling any Destruction spell.",
+        "ranks": [
+          [
+            23
+          ],
+          [
+            47
+          ],
+          [
+            70
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "agonizingFlames",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 1
+        },
+        "spellIds": [
+          17927,
+          17929,
+          17930
+        ],
+        "maxPoints": 3,
+        "name": "Agonizing Flames",
+        "icon": "spell_fire_soulburn",
+        "description": "Increases the critical strike chance of your Searing Pain spell by {0}% and the damage done by all your Destruction spells by {1}%.",
+        "ranks": [
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            10,
+            10
+          ]
+        ]
+      },
+      {
+        "fieldName": "conflagrate",
+        "location": {
+          "rowIdx": 3,
+          "colIdx": 2
+        },
+        "spellIds": [
+          17962
+        ],
+        "maxPoints": 1,
+        "name": "Conflagrate",
+        "icon": "spell_fire_fireball",
+        "description": "Ignites a target that is already afflicted by your Immolate spell, dealing {0} to {1} Fire damage and consuming your Immolate effect.",
+        "ranks": [
+          [
+            109,
+            132
+          ]
+        ]
+      },
+      {
+        "fieldName": "pyroclasm",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 0
+        },
+        "prereqLocation": {
+          "rowIdx": 3,
+          "colIdx": 0
+        },
+        "spellIds": [
+          18096,
+          18073
+        ],
+        "maxPoints": 2,
+        "name": "Pyroclasm",
+        "icon": "spell_fire_volcano",
+        "description": "Gives your Soul Fire spell a {0}% chance to Stun the target for {1} sec, and your Rain of Fire and Hellfire spells a {2}% chance over their duration to Stun targets they damage for {3} sec.",
+        "ranks": [
+          [
+            13,
+            3,
+            13,
+            3
+          ],
+          [
+            26,
+            6,
+            26,
+            6
+          ]
+        ],
+        "notSimulated": true
+      },
+      {
+        "fieldName": "baneOfHavoc",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 1
+        },
+        "spellIds": [
+          80240
+        ],
+        "maxPoints": 1,
+        "name": "Bane of Havoc",
+        "icon": "ability_warlock_baneofhavoc",
+        "description": "Afflicts the target for {0} min, causing {1}% of all damage done by the Warlock to other targets to also be dealt to the cursed target. Bane of Havoc is limited to {2} target, and only one Bane per Warlock can be active on any one target.",
+        "ranks": [
+          [
+            5,
+            15,
+            1
+          ]
+        ]
+      },
+      {
+        "fieldName": "fireAndBrimstone",
+        "location": {
+          "rowIdx": 4,
+          "colIdx": 2
+        },
+        "prereqLocation": {
+          "rowIdx": 3,
+          "colIdx": 2
+        },
+        "spellIds": [
+          47266,
+          47267,
+          47268
+        ],
+        "maxPoints": 3,
+        "name": "Fire and Brimstone",
+        "icon": "spell_fire_meteorstorm",
+        "description": "Increases the critical strike chance of your Conflagrate spell by {0}%.",
+        "ranks": [
+          [
+            8
+          ],
+          [
+            17
+          ],
+          [
+            25
+          ]
+        ]
+      },
+      {
+        "fieldName": "shadowAndFlame",
+        "location": {
+          "rowIdx": 5,
+          "colIdx": 2
+        },
+        "spellIds": [
+          30288,
+          30289,
+          30290,
+          30291,
+          30292
+        ],
+        "maxPoints": 5,
+        "name": "Shadow and Flame",
+        "icon": "spell_fire_playingwithfire",
+        "description": "Hitting an enemy with Conflagrate increases all Shadow damage you deal by {0}% for {1} sec. and hitting an enemy with Shadowburn increases all Fire damage you deal by {2}% for {3} sec. In addition, Conflagrate has a {4}% chance not to consume Immolate, and Shadowburn has a {5}% chance to instantly refund a Soul Shard.",
+        "ranks": [
+          [
+            2,
+            20,
+            2,
+            20,
+            20,
+            20
+          ],
+          [
+            4,
+            20,
+            4,
+            20,
+            40,
+            40
+          ],
+          [
+            6,
+            20,
+            6,
+            20,
+            60,
+            60
+          ],
+          [
+            8,
+            20,
+            8,
+            20,
+            80,
+            80
+          ],
+          [
+            10,
+            20,
+            10,
+            20,
+            100,
+            100
+          ]
+        ]
+      },
+      {
+        "fieldName": "incinerate",
+        "location": {
+          "rowIdx": 6,
+          "colIdx": 1
+        },
+        "prereqLocation": {
+          "rowIdx": 4,
+          "colIdx": 1
+        },
+        "spellIds": [
+          29722
+        ],
+        "maxPoints": 1,
+        "name": "Incinerate",
+        "icon": "spell_fire_burnout",
+        "description": "Deals {0} to {1} Fire damage to your target and an additional {2}% damage if the target is afflicted by Immolate.",
+        "ranks": [
+          [
+            125,
+            140,
+            25
+          ]
+        ]
+      }
+    ]
+  }
+]

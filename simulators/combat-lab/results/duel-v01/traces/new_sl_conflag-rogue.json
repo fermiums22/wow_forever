@@ -1,0 +1,371 @@
+{
+  "damage": 5199.999999999999,
+  "healing": 231.525000000006,
+  "petDamage": 1323.7559999999999,
+  "control": 1.8000000000000005,
+  "manaSpent": 3440,
+  "survival": 17.200000000000003,
+  "windows": {
+    "3": 474.04040200000014,
+    "5": 1684.4359940000002,
+    "10": 2208.5597340000004,
+    "20": 5199.999999999999,
+    "60": 5199.999999999999
+  },
+  "failures": 2,
+  "castSeconds": 6,
+  "log": [
+    {
+      "t": 0,
+      "event": "Seduction: дуэльная цель",
+      "duration": 8
+    },
+    {
+      "t": 0,
+      "event": "Начало",
+      "spell": "Shadowburn",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 0,
+      "event": "Урон",
+      "spell": "Shadowburn",
+      "amount": 474,
+      "target": 1
+    },
+    {
+      "t": 1.7,
+      "event": "Начало",
+      "spell": "Immolate",
+      "target": 1,
+      "duration": 1.5
+    },
+    {
+      "t": 3.2,
+      "event": "Урон",
+      "spell": "Immolate",
+      "amount": 241,
+      "target": 1
+    },
+    {
+      "t": 3.4,
+      "event": "Начало",
+      "spell": "Conflagrate",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 3.4,
+      "event": "Урон",
+      "spell": "Conflagrate",
+      "amount": 483,
+      "target": 1
+    },
+    {
+      "t": 5.1,
+      "event": "Начало",
+      "spell": "Corruption",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 6.8,
+      "event": "Начало",
+      "spell": "Immolate",
+      "target": 1,
+      "duration": 1.5
+    },
+    {
+      "t": 7,
+      "event": "Прерывание",
+      "spell": "Immolate"
+    },
+    {
+      "t": 8.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 146,
+      "target": 1
+    },
+    {
+      "t": 8.3,
+      "event": "Начало",
+      "spell": "Bane of Agony",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 8.3,
+      "event": "Не попало / LoS",
+      "spell": "Bane of Agony"
+    },
+    {
+      "t": 10,
+      "event": "Начало",
+      "spell": "Bane of Agony",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 11.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 146,
+      "target": 1
+    },
+    {
+      "t": 11.7,
+      "event": "Начало",
+      "spell": "Immolate",
+      "target": 1,
+      "duration": 1.5
+    },
+    {
+      "t": 12,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 48,
+      "target": 1
+    },
+    {
+      "t": 13.2,
+      "event": "Урон",
+      "spell": "Immolate",
+      "amount": 241,
+      "target": 1
+    },
+    {
+      "t": 13.4,
+      "event": "Начало",
+      "spell": "Conflagrate",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 13.4,
+      "event": "Урон",
+      "spell": "Conflagrate",
+      "amount": 966,
+      "target": 1
+    },
+    {
+      "t": 14,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 48,
+      "target": 1
+    },
+    {
+      "t": 14.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 146,
+      "target": 1
+    },
+    {
+      "t": 15.1,
+      "event": "Начало",
+      "spell": "Shadowburn",
+      "target": 1,
+      "duration": 0
+    },
+    {
+      "t": 15.1,
+      "event": "Урон",
+      "spell": "Shadowburn",
+      "amount": 474,
+      "target": 1
+    },
+    {
+      "t": 16,
+      "event": "Урон",
+      "spell": "Bane of Agony",
+      "amount": 48,
+      "target": 1
+    },
+    {
+      "t": 16.8,
+      "event": "Начало",
+      "spell": "Immolate",
+      "target": 1,
+      "duration": 1.5
+    },
+    {
+      "t": 17.1,
+      "event": "Урон",
+      "spell": "Corruption",
+      "amount": 118,
+      "target": 1
+    }
+  ],
+  "by": {
+    "Shadowburn": 948.0808040000003,
+    "Immolate": 481.3890400000001,
+    "Touch of the Grave": 297.5,
+    "Conflagrate": 1449.2792160000004,
+    "Corruption": 555.9267799999982,
+    "Bane of Agony": 144.06816
+  },
+  "hpCurve": [
+    [
+      0,
+      5934.565
+    ],
+    [
+      1,
+      5780.214999999996
+    ],
+    [
+      2,
+      5718.474999999994
+    ],
+    [
+      3,
+      5718.474999999994
+    ],
+    [
+      4,
+      5826.519999999997
+    ],
+    [
+      5,
+      5672.169999999993
+    ],
+    [
+      6,
+      5517.819999999989
+    ],
+    [
+      7,
+      5363.469999999985
+    ],
+    [
+      8,
+      5209.119999999981
+    ],
+    [
+      9,
+      5054.769999999977
+    ],
+    [
+      10,
+      4900.419999999973
+    ],
+    [
+      11,
+      4746.069999999969
+    ],
+    [
+      12,
+      4591.719999999965
+    ],
+    [
+      13,
+      4437.369999999961
+    ],
+    [
+      14,
+      4283.019999999957
+    ],
+    [
+      15,
+      4128.669999999953
+    ],
+    [
+      16,
+      3974.3199999999524
+    ],
+    [
+      17,
+      3819.969999999953
+    ]
+  ],
+  "dmgCurve": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      474.04040200000014
+    ],
+    [
+      2,
+      474.04040200000014
+    ],
+    [
+      3,
+      474.04040200000014
+    ],
+    [
+      4,
+      1684.4359940000002
+    ],
+    [
+      5,
+      1684.4359940000002
+    ],
+    [
+      6,
+      1873.543994
+    ],
+    [
+      7,
+      1873.543994
+    ],
+    [
+      8,
+      2062.6519940000003
+    ],
+    [
+      9,
+      2208.5597340000004
+    ],
+    [
+      10,
+      2397.6677340000006
+    ],
+    [
+      11,
+      2397.6677340000006
+    ],
+    [
+      12,
+      2780.706194000001
+    ],
+    [
+      13,
+      2780.706194000001
+    ],
+    [
+      14,
+      4224.717578000001
+    ],
+    [
+      15,
+      4370.625318
+    ],
+    [
+      16,
+      5081.796440000001
+    ],
+    [
+      17,
+      5081.796440000001
+    ]
+  ],
+  "outcome": "victory",
+  "enemyHealth": 0,
+  "enemyHealing": 0,
+  "enemyEvents": [
+    {
+      "t": 4,
+      "event": "stun"
+    },
+    {
+      "t": 4.3,
+      "event": "player_trinket"
+    }
+  ]
+}

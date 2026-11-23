@@ -1,0 +1,65 @@
+[
+  {
+    "class": "PALADIN",
+    "wins": 552,
+    "losses": 329,
+    "win_rate": 0.626560726447219,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "WARLOCK",
+    "wins": 587,
+    "losses": 397,
+    "win_rate": 0.5965447154471545,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "PRIEST",
+    "wins": 697,
+    "losses": 614,
+    "win_rate": 0.5316552250190694,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "MAGE",
+    "wins": 302,
+    "losses": 318,
+    "win_rate": 0.4870967741935484,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "HUNTER",
+    "wins": 764,
+    "losses": 855,
+    "win_rate": 0.4718962322421248,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "ROGUE",
+    "wins": 546,
+    "losses": 621,
+    "win_rate": 0.46786632390745503,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "SHAMAN",
+    "wins": 663,
+    "losses": 788,
+    "win_rate": 0.4569262577532736,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "DRUID",
+    "wins": 286,
+    "losses": 352,
+    "win_rate": 0.4482758620689655,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  },
+  {
+    "class": "WARRIOR",
+    "wins": 207,
+    "losses": 330,
+    "win_rate": 0.3854748603351955,
+    "scope": "decided cross-class archive games, administrative outcomes not fully removed"
+  }
+]

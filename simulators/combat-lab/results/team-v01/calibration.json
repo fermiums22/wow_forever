@@ -1,0 +1,135 @@
+{
+  "version": "team-0.1",
+  "trainN": 250,
+  "testN": 188,
+  "baseline": {
+    "n": 188,
+    "brier": 0.3285771276595744,
+    "timeout": 0.10438829787234043,
+    "classes": {
+      "MAGE": {
+        "n": 37,
+        "actual": 0.5135135135135135,
+        "predicted": 0.38918918918918916
+      },
+      "DRUID": {
+        "n": 30,
+        "actual": 0.4666666666666667,
+        "predicted": 0.52
+      },
+      "HUNTER": {
+        "n": 70,
+        "actual": 0.45714285714285713,
+        "predicted": 0.7271428571428566
+      },
+      "PRIEST": {
+        "n": 52,
+        "actual": 0.4807692307692308,
+        "predicted": 0.3269230769230769
+      },
+      "SHAMAN": {
+        "n": 49,
+        "actual": 0.5102040816326531,
+        "predicted": 0.5551020408163264
+      },
+      "PALADIN": {
+        "n": 30,
+        "actual": 0.6333333333333333,
+        "predicted": 0.4133333333333332
+      },
+      "ROGUE": {
+        "n": 50,
+        "actual": 0.42,
+        "predicted": 0.20699999999999988
+      },
+      "WARLOCK": {
+        "n": 34,
+        "actual": 0.7058823529411765,
+        "predicted": 0.8970588235294112
+      },
+      "WARRIOR": {
+        "n": 22,
+        "actual": 0.36363636363636365,
+        "predicted": 0.39318181818181813
+      }
+    }
+  },
+  "fitted": {
+    "n": 188,
+    "brier": 0.29243351063829787,
+    "timeout": 0.16156914893617022,
+    "classes": {
+      "MAGE": {
+        "n": 37,
+        "actual": 0.5135135135135135,
+        "predicted": 0.3175675675675675
+      },
+      "DRUID": {
+        "n": 30,
+        "actual": 0.4666666666666667,
+        "predicted": 0.53
+      },
+      "HUNTER": {
+        "n": 70,
+        "actual": 0.45714285714285713,
+        "predicted": 0.4421428571428573
+      },
+      "PRIEST": {
+        "n": 52,
+        "actual": 0.4807692307692308,
+        "predicted": 0.45961538461538454
+      },
+      "SHAMAN": {
+        "n": 49,
+        "actual": 0.5102040816326531,
+        "predicted": 0.7489795918367343
+      },
+      "PALADIN": {
+        "n": 30,
+        "actual": 0.6333333333333333,
+        "predicted": 0.4983333333333332
+      },
+      "ROGUE": {
+        "n": 50,
+        "actual": 0.42,
+        "predicted": 0.37599999999999995
+      },
+      "WARLOCK": {
+        "n": 34,
+        "actual": 0.7058823529411765,
+        "predicted": 0.8441176470588231
+      },
+      "WARRIOR": {
+        "n": 22,
+        "actual": 0.36363636363636365,
+        "predicted": 0.24318181818181817
+      }
+    }
+  },
+  "constantBrier": 0.25,
+  "params": {
+    "damage": {
+      "WARRIOR": 0.7000000000000001,
+      "PALADIN": 1,
+      "HUNTER": 0.8,
+      "ROGUE": 1,
+      "PRIEST": 1,
+      "SHAMAN": 1.2,
+      "MAGE": 0.8,
+      "WARLOCK": 0.9,
+      "DRUID": 0.8
+    },
+    "healing": 1,
+    "petDamage": 1,
+    "control": 1,
+    "manaRegen": 1,
+    "gearSpread": 0.12,
+    "skillSpread": 0.12
+  },
+  "source": "Player-disjoint tournament duel split; the same engine runs with one fighter per team. No observed 2v2 outcomes.",
+  "limitations": [
+    "Previously inspected development split, not a fresh final validation",
+    "Spec templates and numeric mechanics are approximations",
+    "Outcome fit does not identify talent effects or validate team coordination"
+  ]
+}

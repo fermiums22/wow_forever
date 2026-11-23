@@ -1,0 +1,174 @@
+<div id="forever-warlock-lab">
+  <div class="wl-heading"><div><div class="text-small">FOREVER · PvP LAB</div><h2>Мастерская чернокнижника</h2></div><span class="viz-badge">Нежить · 60 уровень</span><span class="text-small">Модель v0.2</span></div>
+  <div class="viz-controls">
+    <label class="form-label">Сборка<select class="form-select" id="wl-build"></select></label>
+    <label class="form-label">Противодействие<select class="form-select" id="wl-scenario"><option value="melee_focus">Фокус ближнего боя</option><option value="caster_interrupt">Прерывания и LoS</option><option value="healer_dispel">Dispel · 2 цели</option><option value="pet_focus">Фокус демона</option><option value="bg_three_targets">Давление · 3 цели</option><option value="free_cast">Свободные касты</option></select></label>
+    <label class="form-label">Исполнение<select class="form-select" id="wl-execution"><option value="ordinary">Обычное · условные ошибки</option><option value="ideal">Идеальное</option><option value="overloaded">Высокая нагрузка</option></select></label>
+    <label class="form-label">Приоритет<select class="form-select" id="wl-policy"><option value="pressure">DoT и давление</option><option value="burst">Бурст</option><option value="sustain">Drain Life и выживание</option></select></label>
+  </div>
+  <div class="viz-row"><span id="wl-points" class="tabular-nums"></span><button class="btn" id="wl-reset" type="button">Вернуть выбранный билд</button><label class="form-check"><input class="form-check-input" type="checkbox" id="wl-auto" checked><span class="form-check-label">Пересчитывать изменения</span></label></div>
+  <div class="wl-message-slot"><div id="wl-error" class="text-destructive" role="alert"></div></div>
+  <div class="viz-row text-small"><span>ЛКМ: +1 · ПКМ: −1 · Shift + клик: −1</span><label class="form-check"><input id="wl-remove" class="form-check-input" type="checkbox"><span class="form-check-label">Снимать очки при нажатии</span></label></div>
+  <div id="wl-trees" class="wl-trees"></div>
+  <div class="text-small"><a href="https://forevercraft.ru/talents/warlock/" target="_blank" rel="noopener">Оформление талантов — Forevercraft</a> · ЛКМ +1 · ПКМ −1</div>
+  <div class="card"><div id="wl-inspect" class="wl-inspector"><div class="wl-inspector-heading"><span class="text-small">Выбранный талант</span><h3 id="wl-inspect-name">Наведи на иконку или выбери талант</h3></div><div id="wl-inspect-text">Описание и требования появятся здесь.</div></div></div>
+  <hr>
+  <h3>Условия боя</h3>
+  <details><summary>Характеристики и подготовка</summary>
+    <div class="viz-controls">
+      <label class="form-label">Сила заклинаний<input class="form-control" id="wl-sp" type="number" value="400" min="0" max="2000" step="25"></label>
+      <label class="form-label">HP до талантов<input class="form-control" id="wl-hp" type="number" value="5500" min="1000" max="15000" step="100"></label>
+      <label class="form-label">HP демона до талантов<input class="form-control" id="wl-pet-hp" type="number" value="3000" min="500" max="10000" step="100"></label>
+      <label class="form-label">Дистанция, ярды<input class="form-control" id="wl-range" type="number" value="20" min="5" max="45"></label>
+      <label class="form-label">Подготовка<select class="form-select" id="wl-prep"><option value="pact_heal">Pact: жертва Felhunter → суккуба</option><option value="none">Живая суккуба, без жертвы</option><option value="sac_fire">Жертва суккубы, без питомца</option></select></label>
+    </div>
+  </details>
+  <div class="wl-run-row"><button class="btn btn-primary" id="wl-run" type="button">Запустить 100 прогонов</button><span id="wl-status" class="text-small" aria-live="polite"></span></div>
+  <div class="viz-grid" id="wl-stats" aria-live="polite"></div>
+  <h3>Урон от начала боя</h3>
+  <div id="wl-damage" class="table-responsive"></div>
+  <div class="viz-row text-small"><span>Сравнение: изменённый ↔ исходный выбранный билд</span><span>Инженерия + горное дело: устройства ещё не учтены</span></div>
+  <details><summary>Журнал одного прогона · seed 731003</summary><div id="wl-log" class="table-responsive"></div></details>
+  <details><summary>Что ограничивает точность</summary>
+    <div id="wl-limitations" class="text-small"></div>
+    <div class="text-small">Не бои с конкретными классами. Нет напарника-роги, полноценного Fear / Spell Lock, PvP-тринкетов, геометрии колонн и инженерных устройств. Контроль суккубы условно уменьшает входящее давление. Победитель арены и win rate не определены.</div>
+    <div class="text-small">HP, урон питомца, сопротивления и ошибки — настраиваемые допущения. Часть коэффициентов взята из старой версии симулятора; изменения Wrack учтены по хотфиксу. ±95% отражает случайность прогонов, а не достоверность механик. Выживание ограничено 60 сек.</div>
+    <div class="text-small">Калькулятор использует отдельный JS-движок v0.2 и фиксированные seed; результаты не тождественны архивным Python-прогонам.</div>
+    <div class="viz-row text-small"><a href="https://us.forums.blizzard.com/en/wow/t/2403040" target="_blank" rel="noopener">Хотфиксы Blizzard</a><a href="https://github.com/gunba/wow-forever-sim/tree/8a956cdd4edb51560c02c3a330f93e4b9b2459f7" target="_blank" rel="noopener">Версия источника коэффициентов</a></div>
+  </details>
+</div>
+<style>
+/*FOREVERCRAFT_STYLES*/
+#forever-warlock-lab{--node:44px;--accent-dim:#947436;--accent:#e0b25b;--accent-2:#f0d28a;--text:#ede8df;--text-3:#a6a8ad}
+#forever-warlock-lab{display:grid;gap:calc(var(--font-size-base)*1);color:var(--foreground)}
+#forever-warlock-lab .wl-message-slot{height:calc(var(--font-size-base)*4);overflow:auto;scrollbar-gutter:stable}
+#forever-warlock-lab .wl-inspector{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:calc(var(--font-size-base)*1.5);height:220px;overflow:auto;scrollbar-gutter:stable}
+#forever-warlock-lab .wl-inspector-heading{display:grid;align-content:start;gap:calc(var(--font-size-base)*.5)}
+#forever-warlock-lab .wl-tree-title{display:flex;align-items:center;justify-content:space-between;gap:calc(var(--font-size-base)*.5);min-height:40px}
+#forever-warlock-lab .wl-run-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:calc(var(--font-size-base)*1);align-items:center;min-height:72px}
+#forever-warlock-lab #wl-stats{min-height:130px}
+#forever-warlock-lab #wl-damage{min-height:280px}
+#forever-warlock-lab #wl-log{max-height:360px;overflow:auto;scrollbar-gutter:stable}
+#forever-warlock-lab[data-stale="true"] #wl-stats,#forever-warlock-lab[data-stale="true"] #wl-damage{opacity:.55}
+#forever-warlock-lab .wl-heading{display:flex;flex-wrap:wrap;align-items:center;gap:calc(var(--font-size-base)*.5);padding-inline-end:90px}
+#forever-warlock-lab .wl-trees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;max-width:1240px;margin-inline:auto}
+#forever-warlock-lab .wl-tree{min-width:0;display:grid;align-content:start;gap:calc(var(--font-size-base)*.35)}
+#forever-warlock-lab .wl-board{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(7,72px);align-items:center;justify-items:center}
+#forever-warlock-lab .wl-board{background:radial-gradient(ellipse at 50% 0%,#1d2026,#0e1014 70%);isolation:isolate}
+#forever-warlock-lab .fc-tree{min-width:0;border:1px solid #303844;border-radius:8px;overflow:hidden;background:#111418}
+#forever-warlock-lab .wl-tree-title{padding:9px 12px;border-bottom:1px solid #303844;background:linear-gradient(180deg,#1a1d23,#121519);color:#ede8df}
+#forever-warlock-lab .wl-tree-title h3{color:inherit}
+#forever-warlock-lab .wl-talent[data-available="false"][data-rank="0"]{opacity:1}
+#forever-warlock-lab .wl-talent{position:relative;z-index:1;display:grid;justify-items:center}
+#forever-warlock-lab .wl-rank{position:absolute;bottom:-7px;right:0;background:var(--background);color:var(--foreground);pointer-events:none}
+#forever-warlock-lab .wl-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;color:var(--muted-foreground)}
+#forever-warlock-lab .wl-links line{stroke:currentColor;stroke-width:2}
+#forever-warlock-lab .wl-links polygon{fill:currentColor}
+#forever-warlock-lab .wl-links [data-active="true"]{color:var(--foreground)}
+#forever-warlock-lab .wl-talent img{display:block}
+#forever-warlock-lab #wl-inspect-text{white-space:pre-line;margin-top:calc(var(--font-size-base)*.5)}
+#forever-warlock-lab .wl-talent label{overflow-wrap:anywhere}
+#forever-warlock-lab .wl-tier{color:var(--muted-foreground);margin-top:calc(var(--font-size-base)*.45)}
+#forever-warlock-lab details>div{margin-top:calc(var(--font-size-base)*.5)}
+#forever-warlock-lab .wl-bar{display:flex;align-items:center;gap:calc(var(--font-size-base)*.5)}
+#forever-warlock-lab .wl-bar .progress{flex:1}
+@media(max-width:700px){#forever-warlock-lab .wl-trees{grid-template-columns:1fr;max-width:380px}}
+@media(max-width:540px){#forever-warlock-lab .wl-inspector{grid-template-columns:1fr;height:280px}#forever-warlock-lab .wl-run-row{grid-template-columns:1fr;min-height:120px}#forever-warlock-lab #wl-stats{min-height:390px}}
+</style>
+<script>
+/*ENGINE*/
+</script>
+<script>
+(function(){
+const root=document.getElementById('forever-warlock-lab'),data=/*DATA*/;
+const $=id=>root.querySelector('#wl-'+id),escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wanted=['new_pact','new_sl_conflag','new_destro','new_pact_conflag','published_1','published_2','published_6'];
+const labels={new_pact:'Pact + Shadowburn · 7/31/13',new_sl_conflag:'Soul Link + Conflagrate · 5/21/25',new_destro:'DS / Destruction · 7/11/33',new_pact_conflag:'Pact + Conflagrate · 0/31/20',published_1:'SL/SL · 21/21/9',published_2:'Wrack / Ruin · 31/0/20',published_6:'Affliction · 40/11/0'};
+$('build').innerHTML=wanted.map(id=>'<option value="'+id+'">'+labels[id]+'</option>').join('');
+let ranks={},base={},revision=0,timer=null,latest=null;
+const supported=new Set(data.supported);
+const allTalents=data.trees.flatMap(tr=>tr.talents);
+let inspected=null;
+function talentText(t){
+ const n=ranks[t.en]||0,info=data.talentInfo[t.en],parts=[t.ru+' · ранг '+n+'/'+t.max];
+ if(n)parts.push('Сейчас: '+info.descriptions[n-1]);
+ if(n<t.max)parts.push((n?'Следующий ранг: ':'Первый ранг: ')+info.descriptions[n]);
+ parts.push('Требуется '+t.reqPoints+' очков в предыдущих рядах'+(t.req||[]).map(req=>{const other=allTalents.find(x=>x.id===req.id);return ', '+(other?.ru||req.id)+' '+req.qty+'/'+(other?.max||req.qty);}).join('')+'.');
+ parts.push(supported.has(t.en)?'Симулятор: эффект учитывается частично.':'Симулятор: эффект пока не учитывается.');
+ parts.push('Русский пересказ источников Forever; не официальная локализация.');
+ return parts.join('\n\n');
+}
+function inspect(t){inspected=t;$('inspect-name').textContent=t.ru;$('inspect-text').textContent=talentText(t);}
+function allocate(t,delta){
+ const n=(ranks[t.en]||0)+delta;
+ if(n<0||n>t.max)return;
+ const proposed={...ranks,[t.en]:n};if(!n)delete proposed[t.en];
+ const errors=WowLab.valid(proposed,data.trees);
+ if(errors.length){$('error').textContent=errors[0];return;}
+ ranks=proposed;update();saveState();queue();
+}
+function treeUI(){
+ $('trees').innerHTML=data.trees.map((tr,ti)=>{
+ const edges=tr.talents.flatMap(t=>(t.req||[]).map(req=>{const p=tr.talents.find(x=>x.id===req.id),x=(t.col+.5)*100,y=t.row*72+7;return '<g data-edge="'+t.id+'" data-parent="'+req.id+'" data-required="'+req.qty+'"><line x1="'+((p.col+.5)*100)+'" y1="'+(p.row*72+64)+'" x2="'+x+'" y2="'+y+'"/><polygon points="'+(x-5)+','+(y-5)+' '+(x+5)+','+(y-5)+' '+x+','+(y+2)+'"/></g>';})).join('');
+ return '<section class="fc-tree"><div class="wl-tree"><div class="wl-tree-title"><h3>'+escape(tr.ru)+'</h3><span class="viz-badge tabular-nums" id="wl-tree-count-'+ti+'"></span></div><div class="wl-board"><svg class="wl-links" viewBox="0 0 400 504" preserveAspectRatio="none" aria-hidden="true">'+edges+'</svg>'+tr.talents.map(tal=>
+ '<div class="wl-talent" id="wl-row-'+tal.id+'" style="grid-row:'+(tal.row+1)+';grid-column:'+(tal.col+1)+'"><button type="button" class="tal locked" data-icon="'+tal.id+'" data-name="'+escape(tal.en)+'" aria-label="'+escape(tal.ru)+'" data-tooltip="'+escape(talentText(tal))+'"><img src="'+data.talentInfo[tal.en].icon+'" width="44" height="44" alt=""><span class="tal-rank" aria-hidden="true">0/'+tal.max+'</span></button></div>'
+ ).join('')+'</div></div></section>';
+ }).join('');
+ root.querySelectorAll('[data-icon]').forEach(button=>{
+ const t=allTalents.find(t=>String(t.id)===button.dataset.icon);
+ button.addEventListener('click',e=>{inspect(t);allocate(t,e.shiftKey||$('remove').checked?-1:1);});
+ button.addEventListener('contextmenu',e=>{e.preventDefault();inspect(t);allocate(t,-1);});
+ button.addEventListener('focus',()=>inspect(t));
+ button.addEventListener('mouseenter',()=>inspect(t));
+ });
+}
+function update(){
+ $('error').textContent='';
+ let sums=data.trees.map((tr,i)=>{let n=tr.talents.reduce((s,t)=>s+(ranks[t.en]||0),0);root.querySelector('#wl-tree-count-'+i).textContent=n;return n;});
+ $('points').textContent=sums.join(' / ')+' · '+sums.reduce((a,b)=>a+b,0)+'/51 очко';
+ allTalents.forEach(t=>{const row=$('row-'+t.id),n=ranks[t.en]||0;row.dataset.rank=n;row.dataset.available=!WowLab.valid({...ranks,[t.en]:n+1},data.trees).length;row.querySelector('.tal-rank').textContent=n+'/'+t.max;row.querySelector('button').className='tal '+(n===t.max?'maxed':n?'partial':row.dataset.available==='true'?'available':'locked');row.querySelectorAll('[data-tooltip]').forEach(el=>{el.dataset.tooltip=talentText(t);el.setAttribute('aria-label',t.ru+' · '+n+'/'+t.max);});});
+ root.querySelectorAll('[data-edge]').forEach(el=>{const parent=allTalents.find(t=>String(t.id)===el.dataset.parent);el.dataset.active=(ranks[parent.en]||0)>=Number(el.dataset.required);});
+ if(inspected)inspect(inspected);
+ $('limitations').textContent='* Эффекты выбранных талантов не моделируются: '+(Object.keys(ranks).filter(n=>!supported.has(n)).join(', ')||'нет из списка, но перечисленные ниже ограничения остаются')+'.';
+ revision++;latest=null;root.dataset.stale='true';$('status').textContent='Показан предыдущий расчёт · требуется пересчёт';
+}
+function load(persist=true){let b=data.builds.find(b=>b.id===$('build').value);ranks={...b.ranks};base={...b.ranks};update();if(persist)saveState();queue();}
+function saveState(){
+ if(!window.openai?.setWidgetState)return;
+ window.openai.setWidgetState({modelContent:{version:2,build:$('build').value,ranks,options:opts()},privateContent:{auto:$('auto').checked}}).catch(()=>{});
+}
+function restoreState(state){
+ const saved=state?.modelContent;if(saved?.version!==2||!wanted.includes(saved.build)||!saved.ranks||WowLab.valid(saved.ranks,data.trees).length)return false;
+ $('build').value=saved.build;base={...data.builds.find(b=>b.id===saved.build).ranks};ranks={...saved.ranks};
+ const o=saved.options||{};
+ for(const [id,value] of Object.entries({scenario:o.scenario,execution:o.execution,policy:o.policy,prep:o.preparation}))if([...$(id).options].some(x=>x.value===value))$(id).value=value;
+ for(const [id,k] of [['sp','spell_power'],['hp','health'],['pet-hp','pet_health'],['range','distance']])if(Number.isFinite(o.stats?.[k]))$(id).value=o.stats[k];
+ $('auto').checked=state.privateContent?.auto!==false;update();queue();return true;
+}
+function opts(){return {scenario:$('scenario').value,execution:$('execution').value,policy:$('policy').value,preparation:$('prep').value,stats:{spell_power:Number($('sp').value),health:Number($('hp').value),pet_health:Number($('pet-hp').value),distance:Number($('range').value)}};}
+function queue(){clearTimeout(timer);if($('auto').checked)timer=setTimeout(run,350);}
+const fmt=x=>Math.round(x).toLocaleString('ru-RU');
+function show(res,original){
+ latest=res;
+ root.dataset.stale='false';
+ let metrics=[['Урон за бой',res.damage,original.damage,''],['Выживание ≤60 сек',res.survival,original.survival,' сек'],['Своё лечение',res.healing,original.healing,'']];
+ $('stats').innerHTML=metrics.map(([label,m,b,unit])=>'<div class="card viz-stat"><div>'+label+'</div><div class="viz-stat-value tabular-nums">'+(unit?m.mean.toFixed(1):fmt(m.mean))+unit+'</div><div class="text-small">±'+(unit?m.half.toFixed(1):fmt(m.half))+' · Δ '+(m.mean-b.mean>=0?'+':'')+(unit?(m.mean-b.mean).toFixed(1):fmt(m.mean-b.mean))+'</div></div>').join('');
+ let max=Math.max(1,res.windows[60].mean,original.windows[60].mean);
+ $('damage').innerHTML='<table class="table table-sm"><thead><tr><th>Окно</th><th>Текущий ±95%</th><th>Исходный</th><th>Доля от 60 сек</th></tr></thead><tbody>'+[3,5,10,20,60].map(sec=>'<tr><td>'+sec+' сек</td><td class="text-end">'+fmt(res.windows[sec].mean)+' ± '+fmt(res.windows[sec].half)+'</td><td class="text-end">'+fmt(original.windows[sec].mean)+'</td><td><div class="progress" role="progressbar" aria-label="Урон за '+sec+' секунд" aria-valuemin="0" aria-valuemax="'+Math.ceil(max)+'" aria-valuenow="'+Math.round(res.windows[sec].mean)+'"><div class="progress-bar" style="width:'+100*res.windows[sec].mean/max+'%"></div></div></td></tr>').join('')+'</tbody></table>';
+ $('log').innerHTML='<table class="table table-sm"><thead><tr><th>Сек</th><th>Действие</th><th>Способность</th><th>Урон</th></tr></thead><tbody>'+res.example.log.slice(0,180).map(x=>'<tr><td>'+x.t.toFixed(1)+'</td><td>'+escape(x.event)+'</td><td>'+escape(x.spell||'')+'</td><td class="text-end">'+(x.amount||'')+'</td></tr>').join('')+'</tbody></table>';
+ $('status').textContent='100 прогонов · seed 731003–731102 · сравнение на тех же seed';
+}
+function run(){
+ clearTimeout(timer);let errors=WowLab.valid(ranks,data.trees,51);
+ if(errors.length){$('error').textContent=errors[0];return;}
+ for(const id of ['sp','hp','pet-hp','range'])if(!$(id).checkValidity()){$('error').textContent='Проверь характеристики: '+id;return;}
+ $('error').textContent='';$('status').textContent='Считаю…';let current=revision,rr={...ranks},bb={...base},o=opts();$('run').disabled=true;
+ setTimeout(()=>{try{let res=WowLab.batch(rr,data.config,o,100),orig=WowLab.batch(bb,data.config,o,100);if(current===revision)show(res,orig);}catch(e){$('error').textContent='Ошибка расчёта: '+e.message;}finally{$('run').disabled=false;}},30);
+}
+treeUI();$('build').addEventListener('change',load);$('reset').addEventListener('click',load);$('run').addEventListener('click',run);
+for(const id of ['scenario','execution','policy','sp','hp','pet-hp','range','prep'])$(id).addEventListener('change',()=>{update();saveState();queue();});
+$('auto').addEventListener('change',()=>{saveState();queue();});
+window.addEventListener('openai:set_globals',event=>{if(event.detail?.globals?.widgetState)restoreState(event.detail.globals.widgetState);});
+if(!restoreState(window.openai?.widgetState))load(false);
+})();
+</script>

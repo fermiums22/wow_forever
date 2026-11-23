@@ -1,0 +1,64 @@
+{
+  "definition": "Total simulated combat time / player action starts; includes GCD, channels, downtime, failed casts; excludes off-GCD Healthstone and pet actions",
+  "scenario": "melee_focus",
+  "policy": "pressure",
+  "preparation": "none",
+  "execution": "ordinary",
+  "runsPerBuild": 500,
+  "rows": [
+    {
+      "id": "new_destro",
+      "secondsPerAction": 2.0585566756823392,
+      "actions": 8134,
+      "fightSeconds": 16744.30000000015
+    },
+    {
+      "id": "new_pact",
+      "secondsPerAction": 2.57327613267761,
+      "actions": 9557,
+      "fightSeconds": 24592.79999999992
+    },
+    {
+      "id": "new_sl_conflag",
+      "secondsPerAction": 2.6782551367981435,
+      "actions": 9101,
+      "fightSeconds": 24374.799999999905
+    },
+    {
+      "id": "new_pact_conflag",
+      "secondsPerAction": 2.645135514523274,
+      "actions": 9261,
+      "fightSeconds": 24496.600000000042
+    },
+    {
+      "id": "published_7",
+      "secondsPerAction": 2.0412551304117414,
+      "actions": 7553,
+      "fightSeconds": 15417.599999999882
+    },
+    {
+      "id": "published_4",
+      "secondsPerAction": 2.0707007155193833,
+      "actions": 8106,
+      "fightSeconds": 16785.100000000122
+    },
+    {
+      "id": "published_1",
+      "secondsPerAction": 2.740553425225414,
+      "actions": 9649,
+      "fightSeconds": 26443.600000000017
+    },
+    {
+      "id": "published_2",
+      "secondsPerAction": 2.2483274762462604,
+      "actions": 7683,
+      "fightSeconds": 17273.90000000002
+    },
+    {
+      "id": "published_6",
+      "secondsPerAction": 2.3264407244785934,
+      "actions": 7288,
+      "fightSeconds": 16955.099999999988
+    }
+  ]
+}

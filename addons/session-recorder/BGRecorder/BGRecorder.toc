@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Session Recorder
+## Notes: Automatic gameplay session recorder
+## Version: 0.2
+## SavedVariables: BGRecorderDB
+BGRecorder.lua

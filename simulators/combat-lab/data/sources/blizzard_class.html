@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en-US"><head><script type="text/javascript" src="https://assets-bwa.worldofwarcraft.blizzard.com/forge-components.47011773f39735ff4971.js"></script><title>World of Warcraft: Forever Class Deep Dives — Rogue and Warlock</title><script>var optimizelyEnabled = false;
+try {
+  optimizelyEnabled = JSON.parse('true');
+} catch (err) {
+  console.log(err);
+}
+</script><script>var optimizelyLoaded = (function () {
+  var OPTIMIZELY_AGENT_LOADED_EVENT = 'OptimizelyWebLoaded';
+  var OPTIMIZELY_FULLSTACK_DATAFILE_LOADED_EVENT = 'OptimizelyFullstackDataFileLoaded';
+
+  function initOptimizely() {
+    var agentScript = document.createElement('script');
+    agentScript.src = 'https://cdn.optimizely.com/js/8521175242.js';
+    agentScript.onload = function () {
+      optimizelyLoaded = true;
+      trigger(OPTIMIZELY_AGENT_LOADED_EVENT);
+    };
+    document.head.appendChild(agentScript);
+
+    var optimizelySdkKey = '';
+    var optimizelySdkEnabled = false;
+    try {
+      optimizelySdkEnabled = JSON.parse('true');
+    } catch (err) {
+      console.log(err);
+    }
+    if (optimizelySdkKey && optimizelySdkEnabled) {
+      var dataFileScript = document.createElement('script');
+      dataFileScript.src = 'https://cdn.optimizely.com/datafiles/' + optimizelySdkKey + '.json/tag.js';
+      dataFileScript.onload = function () {
+        trigger(OPTIMIZELY_FULLSTACK_DATAFILE_LOADED_EVENT);
+      };
+      document.head.appendChild(dataFileScript);
+    }
+  }
+
+  var optimizelyLoaded = false;
+  var COOKIE_CONSENT_EVENT = 'CookieConsentChange';
+  var cookieConsentChangeEventListener = window.addEventListener(COOKIE_CONSENT_EVENT, function () {
+    if (BlzCookieConsent.isPerformanceStorageAllowed()) {
+      initOptimizely();
+    }
+    window.removeEventListener(COOKIE_CONSENT_EVENT, cookieConsentChangeEventListener);
+  });
+
+  return function () {
+    return optimizelyLoaded;
+  };
+})();</script><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="referrer" content="no-referrer-when-downgrade"><meta name="description" content="Masters of subtlety and destructive power take center stage in this World of Warcraft: Forever class deep dive. Explore how updates to Rogues and Warlocks build on the defining tools, tactics, and playstyles of each class."/><meta property="fb:app_id" content="175314325675"/><meta property="og:site_name" content="World of Warcraft"/><meta property="og:title" content="World of Warcraft: Forever Class Deep Dives — Rogue and Warlock - WoW"/><meta property="og:image" content="https://bnetcmsus-a.akamaihd.net/cms/blog_header/pa/PANTVQO6ISM91791322610857.png"/><meta property="og:description" content="Masters of subtlety and destructive power take center stage in this World of Warcraft: Forever class deep dive. Explore how updates to Rogues and Warlocks build on the defining tools, tactics, and playstyles of each class."/><meta property="og:url" content="https://worldofwarcraft.blizzard.com/en-us/news/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:site" content="@warcraft"/><link rel="icon" type="image/x-icon" href="https://assets-bwa.worldofwarcraft.blizzard.com/static/wow-icon-32x32.1a38d7c1c3d8df560d53f5c2ad5442c0401edf83.png"><script>var dataLayer = dataLayer || [];
+dataLayer.push({"blog":{"author":"Blizzard Entertainment","id":24310968,"publishDate":"2026-10-07","title":"World of Warcraft: Forever Class Deep Dives — Rogue and Warlock"}});
+</script><script>(function (w, d, s, l, i) {
+  w[l] = w[l] || [];
+  w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+  var f = d.getElementsByTagName(s)[0],
+    j = d.createElement(s),
+    dl = l != 'dataLayer' ? '&l=' + l : '';
+  j.async = true;
+  j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+  f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-TVHPB9J');
+</script><link rel="stylesheet" type="text/css" media="screen" href="https://assets-bwa.worldofwarcraft.blizzard.com/css/index.f721adc78471f31e88e0233a4b9f1d23eafa8a93.css"><script>window.__WOW_UI_PUBLIC_PATH__ = 'https://assets-bwa.worldofwarcraft.blizzard.com/';</script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/core.6a0e8895aca2226ce94e.js"></script><script id="init">//- defined in _pollyfills.js
+window.trigger('init');</script><script>var BlzCookieConsent = JSON.parse('{"host":".blizzard.com","cookieInfoUrlPattern":"/cookies/?$","onetrustScriptUrl":"https://cdn.cookielaw.org/scripttemplates/otSDKStub.js","onetrustDomainScript":"22011b0f-2c46-49a3-a7bf-5f98a4d4da65"}');</script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/cookie-consent-filter.df3d119618b1f2193781.js" defer></script><link href="https://assets-bwa.worldofwarcraft.blizzard.com/core.ca99066eb0b376d89abf.css" rel="stylesheet" type="text/css"/><link href="https://assets-bwa.worldofwarcraft.blizzard.com/static/izimodal.df3420266654fd7974759048907176f23513e765.css" rel="stylesheet"><link href="https://assets-bwa.worldofwarcraft.blizzard.com/static/simplebar.9d79d89318973e13b0ce47c1c4de660bcf0f049f.css" rel="stylesheet"><link href="https://assets-bwa.worldofwarcraft.blizzard.com/vendor.ce3baf243a52198ba6c0.css" rel="stylesheet" type="text/css"/><link href="https://assets-bwa.worldofwarcraft.blizzard.com/632.b1fd5ad04e2f9ae35db7.css" rel="stylesheet" type="text/css"/><link href="https://assets-bwa.worldofwarcraft.blizzard.com/news.1971374d6661c8e54e29.css" rel="stylesheet" type="text/css"/><link href="/opensearch/opensearch.xml" title="Search World of Warcraft" rel="search" type="application/opensearchdescription+xml"><link rel="canonical" href="http://worldofwarcraft.blizzard.com/news/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/en-us/news/24310968" hreflang="en-us"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/en-gb/news/24310968" hreflang="en-gb"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/de-de/news/24310968" hreflang="de-de"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/es-es/news/24310968" hreflang="es-es"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/es-mx/news/24310968" hreflang="es-mx"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/fr-fr/news/24310968" hreflang="fr-fr"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/ja-jp/news/24310968" hreflang="ja-jp"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/it-it/news/24310968" hreflang="it-it"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/pl-pl/news/24310968" hreflang="pl-pl"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/pt-br/news/24310968" hreflang="pt-br"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/ru-ru/news/24310968" hreflang="ru-ru"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/th-th/news/24310968" hreflang="th-th"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/ko-kr/news/24310968" hreflang="ko-kr"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/zh-cn/news/24310968" hreflang="zh-cn"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/zh-tw/news/24310968" hreflang="zh-tw"><script type="application/ld+json">{"@context":"http://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"http://worldofwarcraft.blizzard.com/news/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock"},"headline":"World of Warcraft: Forever Class Deep Dives — Rogue and Warlock","image":["https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/ny/NYO22B3CT06C1791322589103.png"],"datePublished":"2026-10-07T22:00:00+00:00","dateModified":"2026-10-07T23:36:18+00:00","author":{"@type":"Organization","name":"Blizzard Entertainment"},"publisher":{"@type":"Organization","name":"Blizzard Entertainment","logo":{"@type":"ImageObject","width":136,"url":"https://bnetcmsus-a.akamaihd.net/cms/template_resource/vv/VVJVJIDMCPSU1513896602867.png"},"url":"https://blizzard.com"},"description":"Masters of subtlety and destructive power take center stage in this World of Warcraft: Forever class deep dive. Explore how updates to Rogues and Warlocks build on the defining tools, tactics, and playstyles of each class."}</script></head><body class="en-us"><header class="sitenav"><blz-nav class="SiteNav" hidden="hidden" user-endpoint="/navbar/authenticate" content="wow-site-modern" theme="wow-site-modern" search-url="/worldsoul/us/armory?q={value}"><script src="https://navbar.blizzard.com/static/v1/nav.js" async="async"></script></blz-nav><script>(() => {
+  if (nav = document.querySelector('blz-nav, blz-nav-battlenet')) {
+    nav.addEventListener('blz-nav:cms-loaded', ({ detail }) => {
+      detail.cmsContent.filter((e) => ['/login', '/logout', '/?logout'].includes(e.href)).forEach((e) => {
+        e.setAttribute('href', `${e.href}?redirect=${window.location.pathname}`)
+      })
+    })
+  }
+})();</script></header><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVHPB9J" height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript><script>!(function (i, d, e, n) {
+  (i[e] = i[e] || {}),
+    i[e][n] ||
+      (i[e][n] = function (i, e, n) {
+        if (void 0 !== i) {
+          (e = void 0 === e ? 0 : e), (n = void 0 === n ? 0 : n);
+          var a = d.createElement('iframe');
+          (a.width = e), (a.height = n), (a.hidden = !0), (a.src = i), d.body.appendChild(a);
+        }
+      });
+})(window, document, 'analytics', 'appendFrame');</script><script>var dataLayer = dataLayer || [];
+dataLayer.push({"locale":"en-US","serverRegion":"us","region":"us","_localeRegion":"us","project":"wow","authenticated":"0","platform":"web"});
+</script><div class="body"><div class="page"><main id="main" role="main"><article><header><div class="Pane Pane--underSiteNav Pane--fadeBottom bordered" data-url="//bnetcmsus-a.akamaihd.net/cms/blog_header/pa/PANTVQO6ISM91791322610857.png"><div class="Pane-bg" style="background-color:#000000;background-image:url(&quot;//bnetcmsus-a.akamaihd.net/cms/blog_header/pa/PANTVQO6ISM91791322610857.png&quot;);"><div class="Pane-overlay"></div></div><div class="Pane-content"><div class="space-huge"></div><div class="space-large" media-large="!space-large"></div><div media-medium="space-medium" media-large="!space-medium space-huge"></div><div media-wide="space-huge"></div><div media-wide="space-huge"></div><div media-huge="space-huge"></div><div media-huge="space-huge"></div><div class="contain-max"><h1 class="margin-none font-title-large-onDark">World of Warcraft: Forever Class Deep Dives — Rogue and Warlock</h1><div class="space-small"></div><div class="List"><div class="font-bliz-light-small-beige" media-medium="List-item gutter-tiny"><div class="Content"><span class="LocalizedDateMount" data-props='{"format":"LL","iso8601":"2026-10-07T22:00:00.000Z"}'>October 7th</span> by <a href="/worldsoul/us/search/blog?a=Blizzard%20Entertainment">Blizzard Entertainment</a></div></div><div class="List-item gutter-tiny"><a class="Link Link--external" href="https://us.forums.blizzard.com/en/wow/t/2375390"><div class="CommentTotal CommentTotal--horizontal CommentTotal--transition"><span class="Icon Icon--comment Icon--small CommentTotal-icon"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/comment.b10aee4bad3db6c7f85762d4250662e16f71c80a.svg"/></span><div class="CommentTotal-number">113</div></div></a></div></div><div class="space-medium" media-large="space-large"></div></div></div></div></header><div class="Pane Pane--dirtDark"><div class="Pane-bg"><div class="Pane-overlay"></div></div><div class="Pane-content"><div class="space-medium" media-large="space-large"></div><div class="contain-wide"><div class="flex flex-items-center margin-bottom-normal"><div class="SocialButtons font-none"><div class="SocialButtons-button"><a class="SocialButtons-link font-size-xSmall SocialButtons-link--facebook" href="javascript:void(0);" data-url="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fworldofwarcraft.blizzard.com%2Fen-us%2Fnews%2F24310968%2Fworld-of-warcraft-forever-class-deep-dives-rogue-and-warlock" data-popup-height="450" data-popup-width="550" data-analytics="sns-share" data-analytics-placement="News - facebook"><span class="Icon Icon--social-facebook-white SocialButtons-icon SocialButtons-icon--facebook"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/social-facebook-white.f68561886322327848a09343bf755edde2b557df.svg"/></span><span>Share</span></a></div><div class="SocialButtons-button"><a class="SocialButtons-link font-size-xSmall SocialButtons-link--twitter" href="javascript:void(0);" data-url="https://twitter.com/intent/tweet?text=World%20of%20Warcraft%3A%20Forever%20Class%20Deep%20Dives%20%E2%80%94%20Rogue%20and%20Warlock&amp;url=https%3A%2F%2Fworldofwarcraft.blizzard.com%2Fen-us%2Fnews%2F24310968%2Fworld-of-warcraft-forever-class-deep-dives-rogue-and-warlock&amp;hashtags=Warcraft" data-popup-height="450" data-popup-width="550" data-analytics="sns-share" data-analytics-placement="News - twitter"><span class="Icon Icon--social-twitter-white SocialButtons-icon SocialButtons-icon--twitter"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/social-twitter-white.06e67f4c8c6b85c88da5014c935292615ce6b3ec.svg"/></span><span>Tweet</span></a></div></div><a class="Link Link--external Button Button--ghost Button--small Button--social Icon--tiny" href="https://us.forums.blizzard.com/en/wow/t/2375390"><div class="Button-outer"><div class="Button-inner"><div class="Button-label" data-text="113 Comments">113 Comments<span class="Icon Icon--external Button-icon"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/external.135044fa88ea3954efeebdad4209a3dcb3d7548f.svg"/></span></div></div></div></a></div><div id="blog"><div class="Blog margin-bottom-medium"><div class="detail"><p></p>
+
+<p>Masters of subtlety and destructive power take center stage in this <em>World of Warcraft: Forever</em> class deep dive. Discover how Rogues and Warlocks are evolving through updates that build on the defining tools, tactics, and playstyles of each class.</p>
+
+<p>For Rogues, the update builds on their mastery of Stealth, control, Poisons, and precise weapon attacks. Poisons gain more charges and can be used alongside temporary weapon enchantments, while updates across Assassination, Combat, and Subtlety create stronger options for daggers, other weapon types, Finishing Moves, Bleeds, and combat tricks.</p>
+
+<p>For Warlocks, the focus is on opening new ways to command Shadow, Fire, and demonic power. Banes separate damaging effects from utility Curses, pets scale with their master’s stats, and revised Firestones and Spellstones strengthen spell-focused weapon imbues. Talent updates across Affliction, Demonology, and Destruction further support damage-over-time and draining effects, deeper demon synergies, and distinct Shadow and Fire combinations.</p>
+
+<p>Talents become available starting at level 10 and continue using a familiar structure, including one-point milestone talents at 11, 21, and 31 points, now joined by a new 16-point milestone. To change your talents, including Legacy talents, visit a class trainer in one of the major cities. Dual Specialization also becomes available at level 40.</p>
+
+<p><em>Please note that class abilities and talents may continue to evolve throughout the beta test and are subject to additional changes.</em></p>
+
+<div><!-- Nav tabs -->
+<ul class="nav nav-tabs">
+	<li class="active"><a data-toggle="tab" href="#rogue">Rogue </a></li>
+	<li><a data-toggle="tab" href="#warlock">Warlock </a></li>
+</ul>
+<!-- Tab panes -->
+
+<div class="tab-content">
+<div class="tab-pane active" id="rogue">
+<h2><span style="color:#DAA520;">Rogue: Every Advantage Counts</span></h2>
+
+<aside class="center-block">
+<div class="image"><img class="no-shadow no-border" src="https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/T4J4HEVFEIKM1791322637596.png" /></div>
+</aside>
+
+<p>Rogues excel at creating opportunities and turning them into decisive advantages. These updates give them more ways to prepare for an encounter, adapt once combat begins, and shape a build around the methods that suit them best.</p>
+
+<hr class="image-divider" />
+<h3><span style="color:#DAA520;">Baseline Abilities</span></h3>
+
+<ul>
+	<li><strong>Poisons</strong>
+
+	<ul>
+		<li>Charges increased on all poisons.</li>
+		<li>Poisons can now be applied to weapons at the same time as temporary enchantments like <strong>Weightstones</strong> and <strong>Sharpening Stones</strong>.</li>
+	</ul>
+	</li>
+	<li><strong>Feint</strong>: Threat reduction doubled.</li>
+	<li><strong>Sap</strong>: Using this ability no longer breaks <strong>Stealth</strong>.<br />
+	<em>We want Rogues to have a crowd control benefit they can provide to parties and raids that requires their unique skills to set up (<strong>Stealth</strong>, <strong>Distract</strong>, etc.) but which can be used tactically when there are too many monsters in a group to be safely tanked.</em></li>
+	<li><strong>Distract</strong>: This ability now also causes affected enemies to have reduced <strong>Stealth </strong>detection for 10 seconds. However, this debuff also means player enemies will now know there is a Rogue nearby to look for.</li>
+	<li><strong>Expose Armor</strong>: Armor reduction increased to match the armor reduction caused by 5 applications of <strong>Sunder Armor</strong> at approximately the same level.<br />
+	<strong><em>Expose Armor</em></strong><em> no longer prevents <strong>Sunder Armor</strong> from being used on a target, but <strong>Sunder Armor</strong> will still not overwrite <strong>Expose Armor</strong>, unless its effect is weaker. This allows Warriors to generate threat from <strong>Sunder Armor</strong> without <strong>Expose Armor</strong> interfering.</em></li>
+	<li><strong>Axes</strong>: Rogues can now learn to equip one-handed axes. <em>This increase in itemization choices lets us make a more diverse offering of weapons and know that Rogues will still benefit. Rogues as an archetype include brigands and outlaws, who often make use of axes in fantasy and medieval storytelling.</em></li>
+</ul>
+
+<hr class="image-divider" />
+<h2><span style="color:#DAA520;">Talents</span></h2>
+
+<h3><span style="color:#DAA520;">Assassination</span></h3>
+
+<ul>
+	<li><strong>Improved Gouge</strong>: Moved to row 1 of Assassination from Combat.</li>
+	<li><strong>Remorseless Attacks</strong>: Now also affects <strong>Mutilate</strong>.</li>
+	<li><strong>Malice</strong>: Now increases your critical strike chance with all attacks and Poisons, instead of just melee attacks.</li>
+	<li><strong>Murder</strong>: Now also applies to Giants but no longer applies to Beasts and Dragonkin.</li>
+	<li><strong>Improved Expose Armor</strong>: (Redesigned.) No longer increases the effectiveness of <strong>Expose Armor</strong>, instead reduces the Energy cost of <strong>Expose Armor</strong> and <strong>Expose Armor </strong>now refunds Combo Points when used with 5 Combo Points.</li>
+	<li><strong>Lethality</strong>: Now also applies to <strong>Mutilate</strong>. Bonus to critical damage also lowered some.</li>
+	<li><strong>Cold Blood</strong>: Moved from 21-point gold medal talent to 16-point gold medal talent. Now also applies to <strong>Mutilate</strong>.</li>
+	<li><strong>Improved Poisons</strong>: Now also grants a large chance for Poisons not to consume charges when triggered. <em>We want Assassination to be a Poison-focused playstyle, so this helps their Poisons last much longer without needing to be reapplied.</em></li>
+	<li><strong>Vigor</strong>: Now a 2-point talent on row 5 instead of the 31-point gold medal talent. Same total effect.</li>
+	<li><strong>Mutilate</strong>: (New 21-point gold medal talent.) This 60 Energy Combo ability strikes with both hands as weapon damage from each weapon, but both must be daggers. This damage is increased against Poisoned targets and awards 2 Combo Points. Each hand has a chance to trigger various procs.</li>
+	<li><strong>Improved Kidney Shot</strong>: The increased damage from this talent now applies only to your own attacks and Poisons.</li>
+	<li><strong>Seal Fate</strong>: No longer requires <strong>Cold Blood</strong> as a pre-requisite. Note that <strong>Mutilate</strong> will trigger this exactly once if either or both hands generates a critical strike.</li>
+	<li><strong>Venom</strong>: New 31-point gold medal talent. This new 25 Energy Finisher ability grants 30% increased damage to your Poisons and 10% increased chance to apply Poisons. Duration determined by number of Combo Points spent. <em>Our expectation is that Assassination focuses its finishers on maintaining <strong>Venom</strong> and <strong>Slice and Dice</strong>, and damaging finishers like <strong>Rupture</strong> and <strong>Eviscerate</strong> are a lower priority. Other Rogue builds would put more emphasis on those damaging Finishers.</em></li>
+</ul>
+
+<p></p>
+
+<h3><span style="color:#DAA520;">Combat</span></h3>
+
+<ul>
+	<li><strong>Improved Eviscerate</strong>: Moved to row 1 from Assassination . Damage bonus increased.</li>
+	<li><strong>Puncturing Wounds</strong>: (Formerly <strong>Improved Backstab</strong>.) Now also increases <strong>Mutilate </strong>crit chance by a lesser percentage, and gives <strong>Backstab</strong> a chance to grant an additional Combo Point.</li>
+	<li><strong>Deflection</strong>: Now grants twice as much <strong>Parry</strong> chance per point.</li>
+	<li><strong>Precision</strong>: Now increases chance to hit with all spells and attacks, including Poisons, instead of just melee weapon attacks.</li>
+	<li><strong>Endurance</strong>: Now reduces <strong>Sprint</strong> and <strong>Evasion</strong> cooldown by a percentage, resulting in a larger total reduction for both.</li>
+	<li><strong>Flawless Execution</strong>: New 16-point gold medal talent. Reduces the Energy cost of Eviscerate by 10.</li>
+	<li><strong>Dual Wield Specialization</strong>: Increase to off-hand damage reduced.</li>
+	<li><strong>Hack and Slash</strong>: This new row 5 talent combines the benefits of the removed talents <strong>Dagger Specialization</strong>, <strong>Mace Specialization</strong>, <strong>Sword Specialization</strong>, and <strong>Fist Weapon Specialization</strong>, and also adds a bonus for Axes. Axes gain the same benefit as Swords, a chance to make an extra attack. The bonus for Maces causes attacks to ignore some of the target’s armor, rather than provide a chance to Stun.</li>
+	<li><strong>Weapon Expertise</strong>: (Redesigned.) Now reduces the chance for a target to Dodge or Parry your attacks.</li>
+	<li><strong>Aggression:</strong> Now also increases <strong>Backstab</strong> damage. <em>We wanted the Combat specialization to support a <strong>Backstab</strong>-oriented build as well as a <strong>Sinister Strike</strong>-oriented build. So, this and several other talents gained more <strong>Backstab</strong> support.</em></li>
+</ul>
+
+<p></p>
+
+<p><strong>Removed talents</strong>: <strong>Dagger Specializaton</strong>, <strong>Mace Specialization</strong>, <strong>Sword Specialization</strong>, <strong>Fist Weapon Specialization</strong> have all been subsumed into the new talent <strong>Hack and Slash.</strong></p>
+
+<p></p>
+
+<h3><span style="color:#DAA520;">Subtlety</span></h3>
+
+<ul>
+	<li><strong>Camouflage</strong>: Moved from row 2 up to row 1.</li>
+	<li><strong>Master of Deception</strong>: Reduced from 5 talent points to 3 talent points for the same effect. The tooltip has been clarified to state the exact impact of the improvement to <strong>Stealth</strong>.</li>
+	<li><strong>Opportunity</strong>: Now also affects <strong>Mutilate</strong>.</li>
+	<li><strong>Setup</strong>: Chance to trigger increased so that 3 points grants 100% chance.</li>
+	<li><strong>Dirty Tricks</strong>: Formerly Improved Sap. Moved from row 4 up to row 2. (Redesigned.) <strong>Sap</strong> never breaks <strong>Stealth</strong> now baseline. Instead, this talent reduces the Energy cost of <strong>Sap</strong> and <strong>Blind</strong> by a substantial amount.</li>
+	<li><strong>Improved Ambush</strong>: Moved from row 3 to row 2.</li>
+	<li><strong>Initiative</strong>: Chance for this to activate increased so that it has a 100% chance with 3 talent points.</li>
+	<li><strong>Ghostly Strike</strong>: Percentage damage done increased while a Dagger is equipped instead of another weapon.</li>
+	<li><strong>Improved Distract</strong>: (New row 3 talent.) Increases the radius of effect of your <strong>Distract</strong>, and Distracted enemies now suffer an increased penalty to their <strong>Stealth</strong> detection.</li>
+	<li><strong>Heightened Senses</strong>: Moved from row 5 up to row 4. Tooltip clarified to describe the exact effect of the increased <strong>Stealth</strong> detection.</li>
+	<li><strong>Premeditation</strong>: Moved from 31-point gold medal talent to 16-point gold medal talent. Duration increased to 20 seconds.</li>
+	<li><strong>Serrated Blades</strong>: Now ignores a specific percentage of your target’s armor, instead of a flat value—rising per level.</li>
+	<li><strong>Dirty Deeds</strong>: Now also allows <strong>Garrote</strong> to be used when not behind your target.</li>
+	<li><strong>Hemorrhage</strong>: Percentage damage done increased while a Dagger is equipped instead of another weapon. Now also increases your <strong>Rupture</strong> damage to the target for 15 seconds.</li>
+	<li><strong>Quietus</strong>: (New row 6 talent.) Pre-requisite <strong>Dirty Deeds</strong>. Your <strong>Sinister Strike</strong>, <strong>Ghostly Strike</strong>, and <strong>Hemorrhage</strong> abilities cause more damage to targets below 35% health.<br />
+	<em>We wanted the Subtlety tree to support playstyles with both <strong>Sinister Strike</strong> and <strong>Backstab</strong>, so this talent supports the <strong>Sinister Strike</strong> oriented build.</em></li>
+	<li><strong>Cutthroat:</strong> (New row 6 talent.) Your <strong>Backstab</strong> has a chance to cause your next <strong>Ambush</strong> to not require <strong>Stealth</strong>.<br />
+	<em>This talent supports the <strong>Backstab</strong> oriented build as well as creating an exciting alternate flow where Ambush can be used during combat.</em></li>
+	<li><strong>Thousand Cuts</strong>: New 31-point gold medal talent. Each time <strong>Rupture</strong> deals damage, the Energy cost of your next <strong>Hemorrhage</strong> or <strong>Backstab</strong> ability is reduced by 3 Energy, stacking up to 5 times.</li>
+</ul>
+
+<p><strong>Removed talents</strong>: Sleight of Hand, Deadliness.</p>
+
+<hr class="image-divider" />
+<p>Rogues remain the masters of <strong>Stealth</strong>, with unique abilities useable from <strong>Stealth</strong> like <strong>Pickpocket</strong>, <strong>Distract</strong>, <strong>Sap</strong>, and <strong>Garrote</strong>. They alone have access to Poisons and can now use them alongside temporary weapon enchantments. However, different varieties of Rogues specialize in different weapons and tactics. Assassination specializes in daggers and buffing themselves with Finishing moves.&#160; Combat and Subtlety have support for all weapon types, with Combat focusing on hard hitting direct damage and little bit of cleave damage with <strong>Blade Flurry</strong>, and Subtlety focusing on combat tricks and Bleeds. Whichever specialization they choose, Rogues are welcome in any party or raid for their <strong>Stealth</strong> and control abilities, as well as the highest potential single-target melee damage in the game.</p>
+</div>
+
+<div class="tab-pane" id="warlock">
+<h2><span style="color:#DAA520;">Warlock: Power at Any Price</span></h2>
+
+<aside class="center-block">
+<div class="image"><img class="no-shadow no-border" src="https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/LJDSPF2LVN1V1791322637601.png" /></div>
+</aside>
+
+<p>Warlocks bend forbidden powers to their will, turning every resource—from lingering afflictions to bound demons—into another means of defeating their enemies. These updates broaden how they manage those powers and create new connections among their spells, pets, and specialized tools.</p>
+
+<h3><span style="color:#DAA520;">Baseline Abilities</span></h3>
+
+<p></p>
+
+<ul>
+	<li><strong>Curse of Agony</strong> and <strong>Curse of Doom</strong> are now <strong>Banes</strong>. Only one <strong>Bane</strong> can be active per Warlock on a single target. All effects that interacted with <strong>Curses</strong> now also interact with <strong>Banes</strong>.</li>
+	<li><strong>Curse of the Elements</strong> now applies to all magic damage.</li>
+	<li><strong>Curse of Shadows</strong> removed.</li>
+	<li><strong>Firestone and Spellstone</strong> now apply <strong>Weapon Imbues</strong>, that can be stacked with other temporary enchantments like <strong>Wizard Oil</strong>. <strong>Firestone</strong> grants increased Fire damage and critical strike chance. <strong>Spellstone</strong> grants increased Shadow damage and spell haste.</li>
+	<li><strong>Life Tap</strong> now scales with Spirit, and the amount of Mana from Spirit is correctly stated in its tooltip.</li>
+	<li><strong>Drain Soul</strong> now has a progressive chance per tick to grant a <strong>Soul Shard</strong> (chance increases each time it doesn't happen, until guaranteed).</li>
+	<li>Pets now scale from their summoner’s stats.</li>
+</ul>
+
+<hr class="image-divider" />
+<h2><span style="color:#DAA520;">Talents</span></h2>
+
+<h3><span style="color:#DAA520;">Affliction</span></h3>
+
+<ul>
+	<li><strong>Improved Life Tap</strong>: Moved from row 2 up to row 1.</li>
+	<li><strong>Suppression</strong>: &#160;(Redesigned) Improves your chance to hit by up to 5% and decreases your threat by up to 20%</li>
+	<li><strong>Improved Corruption</strong>: Now also increases <strong>Corruption’s</strong> damage to a maximum of 10%.</li>
+	<li><strong>Malediction</strong>: (New row 2 talent.) Increases all periodic damage done by your Warlock spells to a maximum of 5%.</li>
+	<li><strong>Improved Drain Soul</strong> renamed to <strong>Soul Harvest</strong>.</li>
+	<li><strong>Improved Drains</strong>: (New row 2 talent.) Increases Health drained or damage done by your <strong>Drain Life</strong>, <strong>Drain Soul</strong>, and <strong>Wrack</strong> spells by up to 20%.</li>
+	<li><strong>Improved Bane of Agony</strong>): (Previously <strong>Improved Curse of Agony)</strong> Damage increased and now is 2 points instead of 3.</li>
+	<li><strong>Fel Concentration</strong>: 3-point talent instead of 5-point and now also applies to <strong>Wrack</strong>.</li>
+	<li><strong>Pandemic</strong>: (New row 3 talent) Increases the critical strike damage bonus of your <strong>Corruption</strong>, <strong>Bane of Agony</strong>, <strong>Bane of Doom</strong>, <strong>Drain Soul</strong>, <strong>Drain Life</strong>, <strong>Siphon Life</strong> and <strong>Wrack </strong>spells by up to 100%.</li>
+	<li><strong>Nightfall</strong>: Row 4 talent. Now also triggered by <strong>Drain Soul</strong> and <strong>Wrack</strong> spells.</li>
+	<li><strong>Curse of Exhaustion</strong>: Moved from row 5 up to row 4. Now the 16-point gold medal talent and reduces movement speed by 30%.</li>
+	<li><strong>Malevolence</strong>: (New row 4 talent.) Increases the critical effect chance of your Shadow spells by up to 5%.</li>
+	<li><strong>Soul Siphon</strong>: (New row 5 talent) Increases the damage done or Health drained by your <strong>Drain Life</strong>, <strong>Drain Soul</strong>, and <strong>Wrack</strong> spells by up to 12% per each of your other <strong>Affliction</strong> spells on the target, up to a maximum increase of 36%.</li>
+	<li><strong>Shadow Mastery</strong>: Damage bonus reduced.</li>
+	<li><strong>Wrack</strong>: (New 31-point gold medal talent.) Tears the target apart from within, inflicting Shadow damage every second and increasing the damage they take from your other Shadow damage-over- time (DoT) effects by 10% for 6 seconds. <em>This spell grants the Affliction Warlock a powerful drain-style spell to use as their primary spell when not re-casting damage-over- time spells or instant <strong>Shadow Bolts</strong> from <strong>Nightfall</strong>.</em></li>
+</ul>
+
+<p></p>
+
+<p><strong>Removed talents:</strong> Improved Curse of Weakness, Improved Drain Life, Improved Drain Mana, Improved Curse of Exhaustion, Grim Reach, Dark Pact.</p>
+
+<h3><span style="color:#DAA520;">Demonology</span></h3>
+
+<ul>
+	<li><strong>Improved Imp</strong>: No longer effects its <strong>Blood Pact</strong> spell.</li>
+	<li><strong>Demonic Embrace</strong>: No longer reduces your Spirit.</li>
+	<li><strong>Unholy Power: M</strong>oved from row 4 up to row 1 and damage bonus to pets decreased.</li>
+	<li><strong>Improved Health Funnel</strong>: Moved from row 2 up to row 1. Health transfer bonus increased and now also reduces the threat your <strong>Health Funnel</strong> generates by up to 100%. Also allows <strong>Health Funnel</strong> to be used regardless of your demon's health.</li>
+	<li><strong>Demonic Aegis</strong>: (New row 2 talent.) Increases the effectiveness of your <strong>Demon Skin</strong> and <strong>Demon Armor</strong> spells by up to 30%.</li>
+	<li><strong>Fel Vitality</strong>: (New row 2 talent.) Increases the maximum health and Mana of your <strong>Imp, Voidwalker</strong>, <strong>Succubus</strong>, <strong>Incubus</strong>, and <strong>Felhunter</strong> by up to 15% and increases your maximum Mana by up to 15%.</li>
+	<li><strong>Demonic Energies</strong>: (New row 2 talent.) You heal your pet for up to 15% of all spell damage you deal. When you gain Mana from <strong>Life Tap</strong>, your summoned demon gains up to 100% of the mana you gain.</li>
+	<li><strong>Fel Domination</strong>: Now the 16-point gold medal talent and requires <strong>Master Summoner</strong> as a pre-requisite.</li>
+	<li><strong>Master Summoner</strong> moved from row 4 up to row 3.</li>
+	<li><strong>Demonic Sacrifice: </strong>(Redesigned) Now the 11-point gold medal talent. <strong>Sacrifice</strong> effects last 2 hours and effects from each sacrifice have shifted around: <strong>Imp </strong>increases Shadow damage, <strong>Voidwalker</strong> restores mana, <strong>Succubus/Incubus</strong> increase fire damage and Felhunter restores Health.</li>
+	<li><strong>Decimation</strong>: (New row 4 talent.) Reduces the cooldown of your <strong>Soul Fire</strong> spell by up to 90%. When you cast <strong>Shadow Bolt</strong> or <strong>Searing Pain</strong> on an enemy below 35% health, they deal increased damage and your <strong>Soul Fire</strong> spell for the next 10 seconds has its cast time reduced by up to 40% and costs no <strong>Soul Shards</strong>.</li>
+	<li><strong>Demonic Brand</strong>: (New row 4 talent.) Your <strong>Searing Pain</strong> generates less threat and brands the target, causing your pet’s next 2 attacks to deal Fire or Shadow damage depending on the pet. If using Shadow damage, it is high threat.<br />
+	<em>We made a recent change to the threat component, so a non-tanking pet like the Warlock’s <strong>Imp</strong> does not gain extra threat, but a tanking-oriented pet like the <strong>Voidwalker</strong> does.</em></li>
+	<li><strong>Soul Link</strong> moved from row 7 up to row 5.</li>
+	<li><strong>Improved Felhunter</strong>: (New row 5 talent. Increase the Attack Power reduction of your <strong>Felhunter’s Tainted Blood</strong>, the healing of its <strong>Devour Magic</strong>, and the detection level of its <strong>Paranoia</strong> by 10% and reduce the cooldown of its <strong>Spell Lock</strong> by 2 seconds.</li>
+	<li><strong>Soul Link</strong>: Now the 21-point gold medal talent instead of the 31-point.</li>
+	<li><strong>Demonic Knowledge</strong>: (New row 5 talent. Increases your spell damage and your Demon pet’s spell damage by up to 33% of your level while you have a summoned Demon pet active.</li>
+	<li><strong>Master Demonologist redesigned</strong>: Bonuses provided by each pet changed<strong>. Imp</strong> increases Fire damage done, <strong>Voidwalke</strong>r reduces Physical damage taken, <strong>Succubus/Incubus</strong> Increases Shadow damage done and <strong>Felhunter</strong> reduces Magic damage taken.</li>
+	<li><strong>Demonic Pact:</strong> New 31-point gold medal talent. Requires <strong>Soul Link</strong>. Your <strong>Demonic Sacrifice</strong> effect is no longer cancelled by summoning a different pet. Resummoning the sacrificed pet will still cancel the effect.<br />
+	<em>This exciting new talent allows Warlocks for the first time to benefit from <strong>Demonic Sacrifice</strong> and <strong>Master Demonologist</strong> at the same time. How a Demonologist Warlock decides to stack these two effects will have a large impact on their combat abilities.</em></li>
+</ul>
+
+<p></p>
+
+<p><strong>Removed talents</strong>: Improved Healthstone, Fel Intellect, Fel Stamina, Improved Subjugate Demon, Improved Firestone, Improved Spellstone.</p>
+
+<h3><span style="color:#DAA520;">Destruction</span></h3>
+
+<ul>
+	<li><strong>Destructive Reach: </strong>Moved from row 4 up to row 1. Now applies to all damaging spells, not just Destruction spells. <em>This talent now benefits every Warlock specialization and is in easy reach of them all in the first row.</em></li>
+	<li><strong>Improved Shadow Bolt: </strong>Now only applies to your own Shadow damage but no longer has charges that can be consumed.</li>
+	<li><strong>Bane: </strong>Moved from row 2 to row 1. Now also applies to <strong>Incinerate</strong>.</li>
+	<li><strong>Cataclysm</strong>: Moved from row 1 down to row 2 and now reduces mana cost of your Destruction spells by up to 10%.</li>
+	<li><strong>Molten Skin</strong>: (New row 2 talent) Reduces all damage taken by up to 10%.</li>
+	<li><strong>Aftermath:</strong> (Redesigned) Increases the initial damage of your <strong>Immolate</strong> spell by up to 50% and your <strong>Conflagrate</strong> spell has up to 100% chance to <strong>Daze </strong>the target, reducing the target’s movement speed by 50% for 5 seconds.</li>
+	<li><strong>Ruin</strong> moved from row 5 up to row 3 and is now a 5-point talent for the same effect. <em>This makes it more accessible for Demonology and hybrid builds that would benefit.</em></li>
+	<li><strong>Agonizing Flames</strong>: (Formerly Improved Searing Pain) Now only 3 talent points. Increases the damage of all of your Destruction spells in addition to increasing the critical strike chance of your <strong>Searing Pain</strong>.</li>
+	<li><strong>Conflagrate: M</strong>oved from row 7 up to row 4. Now the 16-point gold medal talent.</li>
+	<li><strong>Intensity</strong>: Now a 3-point talent instead of 2 and gives resistance to cast time loss from taking damage to all Destruction spells, not just <strong>Rain of Fire</strong>, <strong>Hellfire</strong>, and <strong>Soulfire</strong>.</li>
+	<li><strong>Pyroclasm</strong>: Wording improved to make effect more clear.</li>
+	<li><strong>Fire and Brimstone</strong>: (New row 5 talent) Requires <strong>Conflagrate</strong>. Increases the critical strike chance of your <strong>Conflagrate</strong>.</li>
+	<li><strong>Bane of Havoc</strong>: (New 21-point gold medal talent) Afflicts the target for 5 minutes causing 15% of all damage done by the Warlock to other targets to also be dealt to the cursed target. Limited to 1 target and only one Bane per Warlock can be active on any one target.</li>
+	<li><strong>Shadow and Flame</strong>: New row 6 talent.) Hitting an enemy with <strong>Conflagrate</strong> increases all Shadow damage you deal for 20 seconds and hitting an enemy with <strong>Shadowburn</strong> increases all Fire damage you deal for 20 seconds. In addition, <strong>Conflagrate </strong>has up to 100% chance to not consume <strong>Immolate</strong> and <strong>Shadowburn </strong>has up to 100% chance to instantly refund a <strong>Soul Shard</strong>.</li>
+	<li><strong>Incinerate</strong>: (New 31-point gold medal talent.) Requires <strong>Bane of Havoc</strong>. Deals Fire damage to your target and an additional 25% damage if the target is afflicted by <strong>Immolate</strong>. 2.5 seconds cast, 30-yard range.</li>
+</ul>
+
+<p><strong>Removed talents</strong>:&#160; Improved Firebolt, Improved Lash of Pain, Devastation, Improved Immolate, Emberstorm.</p>
+
+<p>Warlocks are gaining new exciting combat options for WoW: Forever. With Affliction, they can concentrate on damage-over-time and draining effects, now with full viability from dealing critical strikes and competitive damage, and with the ability to sustain their own health via powerful health draining effects. With Demonology, they can specialize in empowering themselves and their pet in all new ways with <strong>Demonic Brand</strong>, <strong>Demonic Knowledge</strong>, and <strong>Demonic Pact</strong>, keeping foes focused on their pet while they decimate the enemy with <strong>Soul Fire</strong>. And with Destruction, they can now mix powerful <strong>Shadowburns</strong> and <strong>Conflagrates</strong> with the new <strong>Incinerate</strong> spell, and the new <strong>Bane of Havoc</strong> allowing them to continue damage on a primary target while dealing with lesser foes. Warlocks are still physically weak themselves, depending on their demon pets for protection, but they now do damage to compete with any other spellcaster, with three completely different styles to conduct that competition.</p>
+</div>
+</div>
+</div>
+
+<p>Whether striking from the shadows or wielding forbidden power, Rogues and Warlocks offer distinct ways to approach every encounter. Explore their updated talents, experiment with new combinations, and find the tactics that best suit your path through <em>World of Warcraft: Forever</em>.</p>
+</div></div></div><a class="Link Link--external Button Button--ghost Button--social Icon--tiny width-full" href="https://us.forums.blizzard.com/en/wow/t/2375390"><div class="Button-outer"><div class="Button-inner"><div class="Button-label" data-text="113 Comments">113 Comments<span class="Icon Icon--external Button-icon"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/external.135044fa88ea3954efeebdad4209a3dcb3d7548f.svg"/></span></div></div></div></a><div class="space-medium"></div><div class="space-normal"></div></div></div></div></article></main><div class="Divider"></div><blz-social-section><blz-image slot="background" src="https://blz-contentstack-images.akamaized.net/v3/assets/blt3452e3b114fab0cd/bltc84f261fbf1df38b/66a95ecef86a4a0858e0ff5b/Pane-dirtLight.jpg"></blz-image><h2 slot="header">Follow Warcraft</h2><blz-icon-group variant="large" slot="icons"><a href="https://www.facebook.com/Warcraft" target="_blank"><blz-icon icon="facebook"></blz-icon></a><a href="https://x.com/warcraft" target="_blank"><blz-icon icon="twitter"></blz-icon></a><a href="https://www.youtube.com/user/WorldofWarcraft" target="_blank"><blz-icon icon="youtube"></blz-icon></a><a href="https://www.reddit.com/r/wow" target="_blank"><blz-icon icon="reddit"></blz-icon></a><a href="https://www.instagram.com/warcraft" target="_blank"><blz-icon icon="instagram"></blz-icon></a></blz-icon-group></blz-social-section><div class="Pane z-index-above" data-lazyload-modifier="Pane--dirtDark"><div class="Pane-bg"><div class="Pane-overlay"></div></div><div class="Pane-content"><blz-nav-footer legal-title-id="5730135" legal-subtitle-id="15" supported-locales='["en-us","en-gb","de-de","es-es","es-mx","fr-fr","it-it","pt-br","ru-ru","ko-kr","zh-tw"]' cookies-url="https://www.blizzard.com/cookies"><script src="https://navbar.blizzard.com/static/v1/footer.js" async="async" fetchpriority="low"></script></blz-nav-footer></div></div></div></div><div class="Photoswipe pswp Photoswipe--modal Photoswipe--wow" name="modal" tabindex="-1" role="dialog" aria-hidden="true"><div class="pswp__bg"></div><div class="pswp__scroll-wrap"><div class="pswp__container"><div class="pswp__item"></div><div class="pswp__item"></div><div class="pswp__item"></div></div><div class="pswp__ui pswp__ui--hidden"><div class="pswp__top-bar Photoswipe-top"><div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button><button class="pswp__button pswp__button--share" title="Share"></button><button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button><button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button><div class="pswp__preloader"><div class="pswp__preloader__icn"><div class="pswp__preloader__cut"><div class="pswp__preloader__donut"></div></div></div></div></div><div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"><div class="pswp__share-tooltip"></div></div><div class="pswp__caption"><div class="pswp__caption__center"></div></div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button><button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button><div class="Photoswipe-prev" title="Previous (arrow left)"><span class="Icon Icon--prev"></span></div><div class="Photoswipe-next" title="Next (arrow right)"><span class="Icon Icon--next"></span></div></div></div></div><div class="Photoswipe pswp Photoswipe--lightbox Photoswipe--wow" name="lightbox" tabindex="-1" role="dialog" aria-hidden="true"><div class="pswp__bg"></div><div class="pswp__scroll-wrap"><div class="pswp__container"><div class="pswp__item"></div><div class="pswp__item"></div><div class="pswp__item"></div></div><div class="pswp__ui pswp__ui--hidden"><div class="pswp__top-bar Photoswipe-top"><div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button><button class="pswp__button pswp__button--share" title="Share"></button><button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button><button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button><div class="pswp__preloader"><div class="pswp__preloader__icn"><div class="pswp__preloader__cut"><div class="pswp__preloader__donut"></div></div></div></div></div><div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"><div class="pswp__share-tooltip"></div></div><div class="pswp__caption"><div class="pswp__caption__center"></div></div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button><button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button><div class="Photoswipe-prev" title="Previous (arrow left)"><span class="Icon Icon--prev"></span></div><div class="Photoswipe-next" title="Next (arrow right)"><span class="Icon Icon--next"></span></div></div></div></div><script src="https://assets-bwa.worldofwarcraft.blizzard.com/runtime.56ec17f7c1f2c41dbb25.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/responsive-blogs.bbbdc9d3fa51917c64bc.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/vendor.20472479c3886ad3246b.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/632.2053b28d7a525bb5fd2b.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/news.6a3ee7fc003dfc8a22da.js"></script><script id="model">model = {};</script><script id="settings">settings = {"x-powered-by":false,"etag":"weak","env":"production","query parser":"extended","subdomain offset":2,"trust proxy":true,"views":"/usr/src/app/templates","jsonp callback name":"callback","view cache":true,"view engine":"pug"};</script></body></html>

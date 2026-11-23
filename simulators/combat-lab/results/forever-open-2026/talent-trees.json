@@ -1,0 +1,5432 @@
+{
+  "SHAMAN": {
+    "tree": 1082,
+    "tabs": [
+      "Elemental",
+      "Enhancement",
+      "Restoration"
+    ],
+    "icons": [
+      136048,
+      237581,
+      136052
+    ],
+    "nodes": [
+      {
+        "id": 104773,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Convection",
+        "icon": 136116,
+        "desc": "Reduces the mana cost of your Shock, Lightning Bolt, Lava Burst, and Chain Lightning spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 104772,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Concussion",
+        "icon": 136026,
+        "desc": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.",
+        "to": []
+      },
+      {
+        "id": 104769,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Elemental Devastation",
+        "icon": 135791,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104767,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 5,
+        "name": "Reverberation",
+        "icon": 135850,
+        "desc": "Reduces the cooldown of your Shock spells by 0.2.1 sec.",
+        "to": []
+      },
+      {
+        "id": 104771,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Elemental Alacrity",
+        "icon": 135990,
+        "desc": "Reduces the cast time of your Lightning Bolt, Chain Lightning, and Lava Burst spells by 0.2.2 sec.",
+        "to": [
+          104759
+        ]
+      },
+      {
+        "id": 104770,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Call of Flame",
+        "icon": 135817,
+        "desc": "Increases the damage done by your Fire Totems and by your Flame Shock, Fire Nova, and Lava Burst spells by 15%.",
+        "to": []
+      },
+      {
+        "id": 104768,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 1,
+        "name": "Elemental Focus",
+        "icon": 136170,
+        "desc": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+        "to": []
+      },
+      {
+        "id": 104765,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Elemental Warding",
+        "icon": 136094,
+        "desc": "Reduces damage taken from Fire, Frost, and Nature effects by 4%.",
+        "to": []
+      },
+      {
+        "id": 104764,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Fire Nova",
+        "icon": 135824,
+        "desc": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 2 sec.",
+        "to": []
+      },
+      {
+        "id": 104763,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 3,
+        "name": "Eye of the Storm",
+        "icon": 136032,
+        "desc": "Reduces the pushback suffered from damaging attacks while casting Lightning Bolt, Chain Lightning, and Lava Burst by 70%.",
+        "to": []
+      },
+      {
+        "id": 104762,
+        "tab": 0,
+        "col": 3,
+        "row": 3,
+        "max": 1,
+        "name": "Earthbound",
+        "icon": 136100,
+        "desc": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
+        "to": []
+      },
+      {
+        "id": 104761,
+        "tab": 0,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Elemental Reach",
+        "icon": 136099,
+        "desc": "Increases the range of your Lightning Bolt, Chain Lightning, Fire Nova, and Lava Burst spells by 6 yards, and increases the range of your Flame Shock spell by 15 yards.",
+        "to": []
+      },
+      {
+        "id": 104760,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Lava Burst",
+        "icon": 237582,
+        "desc": "You hurl molten lava at the target, dealing 143 to 185 Fire damage. If your Flame Shock is on the target, Lava Burst deals 20% increased damage.",
+        "to": [
+          104758
+        ]
+      },
+      {
+        "id": 104759,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Lightning Overload",
+        "icon": 136050,
+        "desc": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\n",
+        "to": [
+          104766
+        ]
+      },
+      {
+        "id": 104766,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Elemental Fury",
+        "icon": 135830,
+        "desc": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
+        "to": []
+      },
+      {
+        "id": 104758,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Talent",
+        "icon": 134400,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104757,
+        "tab": 1,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Earth's Grasp",
+        "icon": 136097,
+        "desc": "Increases the health of your Stoneclaw Totem by 25% and the radius of your Earthbind Totem by 10%.",
+        "to": []
+      },
+      {
+        "id": 104753,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Thundering Strikes",
+        "icon": 132325,
+        "desc": "Improves your chance to get a critical strike with all spells and attacks by 1%.",
+        "to": []
+      },
+      {
+        "id": 104756,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Ancestral Knowledge",
+        "icon": 136162,
+        "desc": "Increases your Intellect by 10%.",
+        "to": []
+      },
+      {
+        "id": 104754,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Guardian Totems",
+        "icon": 136098,
+        "desc": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10% and reduces the cooldown of your Grounding Totem by 1 sec.",
+        "to": []
+      },
+      {
+        "id": 104755,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Mental Dexterity",
+        "icon": 136055,
+        "desc": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
+        "to": [
+          104747
+        ]
+      },
+      {
+        "id": 104752,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Ghost Wolf",
+        "icon": 136095,
+        "desc": "Reduces the cast time of your Ghost Wolf spell by 3.1 sec, and Ghost Wolf may be used indoors.",
+        "to": []
+      },
+      {
+        "id": 104751,
+        "tab": 1,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Lightning Shield",
+        "icon": 136051,
+        "desc": "Increases the damage done by your Lightning Shield orbs by 5%.",
+        "to": []
+      },
+      {
+        "id": 104750,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Elemental Weapons",
+        "icon": 135814,
+        "desc": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%.",
+        "to": []
+      },
+      {
+        "id": 104749,
+        "tab": 1,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Shamanistic Focus",
+        "icon": 136027,
+        "desc": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
+        "to": []
+      },
+      {
+        "id": 104748,
+        "tab": 1,
+        "col": 3,
+        "row": 2,
+        "max": 3,
+        "name": "Anticipation",
+        "icon": 136056,
+        "desc": "Increases your chance to dodge by an additional 1%.",
+        "to": []
+      },
+      {
+        "id": 104746,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 5,
+        "name": "Toughness",
+        "icon": 135892,
+        "desc": "Increases your Stamina by 2%.",
+        "to": []
+      },
+      {
+        "id": 104747,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 5,
+        "name": "Flurry",
+        "icon": 132152,
+        "desc": "Increases your attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
+        "to": []
+      },
+      {
+        "id": 104743,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Stormstrike",
+        "icon": 132314,
+        "desc": "Instantly strike for normal weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
+        "to": [
+          104742
+        ]
+      },
+      {
+        "id": 104745,
+        "tab": 1,
+        "col": 0,
+        "row": 4,
+        "max": 1,
+        "name": "Spirit Weapons",
+        "icon": 132269,
+        "desc": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
+        "to": []
+      },
+      {
+        "id": 104744,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 2,
+        "name": "Mental Quickness",
+        "icon": 136090,
+        "desc": "Increases your spell damage and healing by up to 30% of your Intellect.",
+        "to": [
+          104740
+        ]
+      },
+      {
+        "id": 104742,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Stormstrike",
+        "icon": 237581,
+        "desc": "When you Stormstrike, you have a 20% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 20% chance to reset each time you Dodge or Parry.",
+        "to": []
+      },
+      {
+        "id": 104741,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Maelstrom Weapon",
+        "icon": 237584,
+        "desc": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+        "to": []
+      },
+      {
+        "id": 104740,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Rage of the Farseer",
+        "icon": 136012,
+        "desc": "Increases your attack speed by 30% for 25 sec.",
+        "to": []
+      },
+      {
+        "id": 104739,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Healing Wave",
+        "icon": 136052,
+        "desc": "Reduces the casting time of your Healing Wave spell by 0.1.1 sec.",
+        "to": []
+      },
+      {
+        "id": 104729,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Tidal Focus",
+        "icon": 135859,
+        "desc": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
+        "to": []
+      },
+      {
+        "id": 104734,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Mindfulness",
+        "icon": 136090,
+        "desc": "Allows 5% of your Mana regeneration to continue while casting.",
+        "to": []
+      },
+      {
+        "id": 104736,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Natural Grace",
+        "icon": 136041,
+        "desc": "Reduces the threat generated by your spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 104735,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Totemic Focus",
+        "icon": 136057,
+        "desc": "Reduces the Mana cost of your totems and any spells that summon or move them by 5%.",
+        "to": []
+      },
+      {
+        "id": 104737,
+        "tab": 2,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Reincarnation",
+        "icon": 136080,
+        "desc": "Reduces the cooldown of your Reincarnation spell by 10 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 10%.",
+        "to": []
+      },
+      {
+        "id": 104731,
+        "tab": 2,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Ancestral Healing",
+        "icon": 136109,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104733,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Healing Focus",
+        "icon": 136043,
+        "desc": "Gives you a 70% chance to avoid interruption caused by damage while casting any healing spell.",
+        "to": []
+      },
+      {
+        "id": 104732,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Water Shield",
+        "icon": 132315,
+        "desc": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's healing spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\n\nOnly one Elemental Shield can be active on the Shaman at any one time.",
+        "to": []
+      },
+      {
+        "id": 104738,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 5,
+        "name": "Tidal Mastery",
+        "icon": 136107,
+        "desc": "Increases the critical effect chance of your healing spells by 1%.",
+        "to": []
+      },
+      {
+        "id": 104730,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 5,
+        "name": "Restorative Totems",
+        "icon": 136053,
+        "desc": "Increases the effect of your Mana Spring Totem by 5% and increases the effect of your Healing Stream Totem by 5%.",
+        "to": []
+      },
+      {
+        "id": 104728,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Mana Tide Totem",
+        "icon": 135861,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104727,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 3,
+        "name": "Healing Way",
+        "icon": 136044,
+        "desc": "Increases the amount healed by your Healing Wave spell by 33%.",
+        "to": [
+          104724
+        ]
+      },
+      {
+        "id": 104726,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 1,
+        "name": "Nature's Swiftness",
+        "icon": 136076,
+        "desc": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
+        "to": []
+      },
+      {
+        "id": 104725,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Purification",
+        "icon": 135865,
+        "desc": "Increases the effectiveness of your healing spells by 10%.",
+        "to": []
+      },
+      {
+        "id": 104724,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Riptide",
+        "icon": 252995,
+        "desc": "Heals a friendly target for 456 to 504, an additional 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+        "to": []
+      }
+    ]
+  },
+  "DRUID": {
+    "tree": 1089,
+    "tabs": [
+      "Balance",
+      "Feral",
+      "Restoration"
+    ],
+    "icons": [
+      136096,
+      132276,
+      136041
+    ],
+    "nodes": [
+      {
+        "id": 104923,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Wrath",
+        "icon": 136006,
+        "desc": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 50%.",
+        "to": []
+      },
+      {
+        "id": 104924,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Genesis",
+        "icon": 135730,
+        "desc": "Increases the periodic damage and healing done by your spells and abilities by 1%.",
+        "to": []
+      },
+      {
+        "id": 104925,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Moonglow",
+        "icon": 136087,
+        "desc": "Reduces the Mana cost of your damaging spells by 25%.",
+        "to": []
+      },
+      {
+        "id": 104931,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Moonfire",
+        "icon": 136096,
+        "desc": "Increases the damage and critical strike chance of your Moonfire spell by 2%.",
+        "to": [
+          104932
+        ]
+      },
+      {
+        "id": 104927,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Nature's Majesty",
+        "icon": 135138,
+        "desc": "Increases your critical strike chance with spells and melee attacks by 1%.",
+        "to": [
+          104928
+        ]
+      },
+      {
+        "id": 104929,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Nature's Reach",
+        "icon": 136065,
+        "desc": "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%.",
+        "to": []
+      },
+      {
+        "id": 104926,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Entangling Roots",
+        "icon": 136100,
+        "desc": "Increases the damage done by your Entangling Roots spell by 75%, and its victims can take up to 75% more damage without interrupting the effect.",
+        "to": []
+      },
+      {
+        "id": 104928,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Nature's Splendor",
+        "icon": 136061,
+        "desc": "Increases the duration of your Moonfire and Rejuvenation spells by 3 sec, your Regrowth spell by 6 sec, and your Insect Swarm spell by 2 sec.",
+        "to": [
+          104927
+        ]
+      },
+      {
+        "id": 104930,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 1,
+        "name": "Insect Swarm",
+        "icon": 136045,
+        "desc": "The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 48 Nature damage over 12 sec.",
+        "to": []
+      },
+      {
+        "id": 104932,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 5,
+        "name": "Vengeance",
+        "icon": 136075,
+        "desc": "Increases the critical strike damage bonus of your Arcane and Nature spells by 20%.",
+        "to": []
+      },
+      {
+        "id": 104933,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 5,
+        "name": "Improved Starfire",
+        "icon": 135753,
+        "desc": "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec.\n",
+        "to": []
+      },
+      {
+        "id": 110844,
+        "tab": 0,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Overgrowth",
+        "icon": 134196,
+        "desc": "Increases the maximum number of targets you may have affected by Entangling Roots by 2.",
+        "to": []
+      },
+      {
+        "id": 104934,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Nature's Grace",
+        "icon": 136062,
+        "desc": "All non-periodic spell criticals grace you with a blessing of nature, increasing your spellcasting speed and reducing your global cooldown by 10% for 3 sec.",
+        "to": []
+      },
+      {
+        "id": 104935,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Eclipse",
+        "icon": 236151,
+        "desc": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.2 sec. Stores up to 4 charges. Lasts 15 sec.",
+        "to": []
+      },
+      {
+        "id": 104936,
+        "tab": 0,
+        "col": 1,
+        "row": 5,
+        "max": 5,
+        "name": "Moonfury",
+        "icon": 136057,
+        "desc": "Increases the damage done by your Arcane and Nature spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 104937,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Moonkin Form",
+        "icon": 136036,
+        "desc": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party members within 45 yards have their Critical Strike chance increased by 3%, exclusive with Leader of the Pack.  Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+        "to": []
+      },
+      {
+        "id": 104938,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Ferocity",
+        "icon": 132190,
+        "desc": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 1 Rage or Energy.",
+        "to": []
+      },
+      {
+        "id": 104939,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Heart of the Wild",
+        "icon": 135879,
+        "desc": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%.",
+        "to": []
+      },
+      {
+        "id": 104943,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Feral Swiftness",
+        "icon": 136095,
+        "desc": "Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%.",
+        "to": []
+      },
+      {
+        "id": 104940,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Feral Instinct",
+        "icon": 132089,
+        "desc": "Increases damage done by your Swipe ability by 3% and reduces the chance enemies have to detect you while Prowling as if you were 0.6 levels higher.",
+        "to": []
+      },
+      {
+        "id": 104941,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Brutal Impact",
+        "icon": 132114,
+        "desc": "Increases the stun duration of your Bash and Pounce abilities by 0.5 sec and reduces the cooldown of Bash by 30 sec.",
+        "to": []
+      },
+      {
+        "id": 104942,
+        "tab": 1,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Thick Hide",
+        "icon": 134355,
+        "desc": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 1.2 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+        "to": []
+      },
+      {
+        "id": 104945,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Shredding Attacks",
+        "icon": 136231,
+        "desc": "Reduces the Energy cost of your Shred ability by 6 and reduces the Rage cost of your Lacerate ability by 6.",
+        "to": [
+          104951
+        ]
+      },
+      {
+        "id": 104948,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 2,
+        "name": "Savage Fury",
+        "icon": 132141,
+        "desc": "Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by 20%.",
+        "to": [
+          104949
+        ]
+      },
+      {
+        "id": 104944,
+        "tab": 1,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Feral Charge",
+        "icon": 132183,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104946,
+        "tab": 1,
+        "col": 3,
+        "row": 2,
+        "max": 2,
+        "name": "Sharpened Claws",
+        "icon": 134297,
+        "desc": "Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by 2%.",
+        "to": [
+          104947
+        ]
+      },
+      {
+        "id": 104951,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 1,
+        "name": "Shifting Power",
+        "icon": 538514,
+        "desc": "",
+        "to": [
+          113563
+        ]
+      },
+      {
+        "id": 104949,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Primal Bite",
+        "icon": 132278,
+        "desc": "Bite the target, dealing 100% normal damage plus 26 and generating a high amount of threat.",
+        "to": []
+      },
+      {
+        "id": 104952,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 3,
+        "name": "Predatory Strikes",
+        "icon": 132185,
+        "desc": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 50% of your level.",
+        "to": [
+          104953
+        ]
+      },
+      {
+        "id": 104947,
+        "tab": 1,
+        "col": 3,
+        "row": 3,
+        "max": 2,
+        "name": "Blood Frenzy",
+        "icon": 132152,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 113563,
+        "tab": 1,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Shifting Power",
+        "icon": 236172,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104955,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Leader of the Pack",
+        "icon": 136112,
+        "desc": "While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the critical strike chance of all party members within 45 yards by 3%, exclusive with Moonkin Aura.",
+        "to": [
+          104956
+        ]
+      },
+      {
+        "id": 104950,
+        "tab": 1,
+        "col": 3,
+        "row": 4,
+        "max": 2,
+        "name": "Predatory Instincts",
+        "icon": 132138,
+        "desc": "Increases the critical strike damage bonus of your melee abilities by 20%.",
+        "to": []
+      },
+      {
+        "id": 104954,
+        "tab": 1,
+        "col": 0,
+        "row": 5,
+        "max": 5,
+        "name": "Natural Reaction",
+        "icon": 132091,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104953,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Rend and Tear",
+        "icon": 236164,
+        "desc": "Increases damage done by your melee abilities on Bleeding targets by 20%.",
+        "to": []
+      },
+      {
+        "id": 104956,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Berserk",
+        "icon": 236149,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104957,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Nature's Focus",
+        "icon": 136042,
+        "desc": "Gives you a 14% chance to avoid interruption caused by damage while casting Arcane and Nature spells.",
+        "to": []
+      },
+      {
+        "id": 104958,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Furor",
+        "icon": 135881,
+        "desc": "Gives you a 20% chance to gain 10 Rage when you shapeshift into Bear Form or Dire Bear Form. When you shift into Cat Form, you will regain 20% of the Energy you had when you were last in Cat Form, plus 2 Energy for each second you spent not in Bear Form, Cat Form, or Dire Bear Form, up to a maximum of 20 Energy.",
+        "to": []
+      },
+      {
+        "id": 104922,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Naturalist",
+        "icon": 136041,
+        "desc": "Reduces the cast time of your Healing Touch spell by 0.1 sec and increases all damage you deal by 100%.",
+        "to": [
+          104921
+        ]
+      },
+      {
+        "id": 104920,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Subtlety",
+        "icon": 132150,
+        "desc": "Reduces the threat generated by your Nature and Arcane spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 104919,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Natural Shapeshifter",
+        "icon": 136116,
+        "desc": "Reduces the mana cost of all shapeshifting by 10%.",
+        "to": []
+      },
+      {
+        "id": 104917,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Reflection",
+        "icon": 135863,
+        "desc": "Allows 50% of your Mana regeneration to continue while casting.",
+        "to": []
+      },
+      {
+        "id": 104916,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 5,
+        "name": "Gift of Nature",
+        "icon": 136074,
+        "desc": "Increases the effect of all your healing spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 104918,
+        "tab": 2,
+        "col": 3,
+        "row": 2,
+        "max": 1,
+        "name": "Gift of the Earthmother",
+        "icon": 136094,
+        "desc": "Reduces the global cooldown by 0.5.1 seconds on your Rejuvenation, Swiftmend, and Wild Growth spells.",
+        "to": []
+      },
+      {
+        "id": 104915,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 5,
+        "name": "Tranquil Spirit",
+        "icon": 135900,
+        "desc": "Reduces the mana cost of your Healing Touch and Tranquility spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 104914,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 3,
+        "name": "Improved Rejuvenation",
+        "icon": 136081,
+        "desc": "Increases the effect of your Rejuvenation spell by 5%.",
+        "to": [
+          104913
+        ]
+      },
+      {
+        "id": 104912,
+        "tab": 2,
+        "col": 3,
+        "row": 3,
+        "max": 1,
+        "name": "Swiftmend",
+        "icon": 134914,
+        "desc": "Instantly heals a target with an active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect of one of those spells.",
+        "to": []
+      },
+      {
+        "id": 104921,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 1,
+        "name": "Nature's Swiftness",
+        "icon": 136076,
+        "desc": "When activated, your next Nature spell becomes an instant cast spell.",
+        "to": []
+      },
+      {
+        "id": 104911,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 3,
+        "name": "Living Spirit",
+        "icon": 136037,
+        "desc": "Increases your Spirit by 15%.",
+        "to": [
+          104910
+        ]
+      },
+      {
+        "id": 104909,
+        "tab": 2,
+        "col": 3,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Tranquility",
+        "icon": 136107,
+        "desc": "Reduces threat caused by Tranquility by 100% and its cooldown by 60%.",
+        "to": []
+      },
+      {
+        "id": 104913,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Improved Regrowth",
+        "icon": 136085,
+        "desc": "Increases the critical effect chance of your Regrowth spell by 10%.",
+        "to": []
+      },
+      {
+        "id": 104910,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Wild Growth",
+        "icon": 236153,
+        "desc": "",
+        "to": []
+      }
+    ]
+  },
+  "HUNTER": {
+    "tree": 1091,
+    "tabs": [
+      "Beast Mastery",
+      "Marksmanship",
+      "Survival"
+    ],
+    "icons": [
+      461112,
+      236179,
+      461113
+    ],
+    "nodes": [
+      {
+        "id": 104960,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Deadly Aspects",
+        "icon": 136076,
+        "desc": "While Aspect of the Hawk is active, Auto Shot has a 10% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 10% chance of increasing melee attack speed by 30% for 12 sec.",
+        "to": []
+      },
+      {
+        "id": 104976,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Endurance Training",
+        "icon": 136080,
+        "desc": "Increases the Health and Armor of your pets by 15%.",
+        "to": []
+      },
+      {
+        "id": 104975,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Focused Fire",
+        "icon": 135539,
+        "desc": "Increases all damage you and your pet deal by 2% while your pet is active.",
+        "to": []
+      },
+      {
+        "id": 104974,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Aspect of the Monkey",
+        "icon": 132159,
+        "desc": "Increases the Dodge bonus of your Aspect of the Monkey by 4%. Additionally, your pet gains 50% of the effect of your Aspect of the Monkey ability.",
+        "to": []
+      },
+      {
+        "id": 104973,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Pathfinding",
+        "icon": 132242,
+        "desc": "Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by 6%.",
+        "to": []
+      },
+      {
+        "id": 104972,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Revive Pet",
+        "icon": 132163,
+        "desc": "Revive Pet's casting time is reduced by 6 sec, mana cost is reduced by 40%, and increases the health your pet returns with by an additional 30%.",
+        "to": []
+      },
+      {
+        "id": 104970,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Bestial Swiftness",
+        "icon": 132120,
+        "desc": "Increases the movement speed of your pets by 30%.",
+        "to": [
+          104964
+        ]
+      },
+      {
+        "id": 104969,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 5,
+        "name": "Unleashed Fury",
+        "icon": 132091,
+        "desc": "Increases the damage done by your pets and hawks by 20%.",
+        "to": []
+      },
+      {
+        "id": 104968,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Mend Pet",
+        "icon": 132179,
+        "desc": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
+        "to": []
+      },
+      {
+        "id": 104967,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 5,
+        "name": "Ferocity",
+        "icon": 134297,
+        "desc": "Increases the critical strike chance of your pets and hawks by 16%.",
+        "to": [
+          104962
+        ]
+      },
+      {
+        "id": 104966,
+        "tab": 0,
+        "col": 3,
+        "row": 3,
+        "max": 1,
+        "name": "Summon Hawk",
+        "icon": 132158,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104965,
+        "tab": 0,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Spirit Bond",
+        "icon": 132121,
+        "desc": "While your pet is active, you and your pet will regenerate 1% of total health every 5 sec.",
+        "to": []
+      },
+      {
+        "id": 104964,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Intimidation",
+        "icon": 132111,
+        "desc": "Command your pet to Stun the target for 3 sec on its next successful attack, which also gains 100% increased critical strike chance. Generates high threat.",
+        "to": [
+          104961
+        ]
+      },
+      {
+        "id": 104963,
+        "tab": 0,
+        "col": 3,
+        "row": 4,
+        "max": 2,
+        "name": "Bestial Discipline",
+        "icon": 136006,
+        "desc": "Increases the Focus regeneration of your pets by 100% and allows 50% of your Mana regeneration to continue while casting.",
+        "to": []
+      },
+      {
+        "id": 104962,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Frenzy",
+        "icon": 134296,
+        "desc": "Gives your pet a 20% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
+        "to": []
+      },
+      {
+        "id": 104961,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Bestial Wrath",
+        "icon": 132127,
+        "desc": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
+        "to": [
+          104964
+        ]
+      },
+      {
+        "id": 105013,
+        "tab": 1,
+        "col": 0,
+        "row": 0,
+        "max": 3,
+        "name": "Hawk Eye",
+        "icon": 132327,
+        "desc": "Increases the range of your ranged weapons by 6 yards.",
+        "to": []
+      },
+      {
+        "id": 105012,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Concussive Shot",
+        "icon": 135860,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105011,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Lethal Attacks",
+        "icon": 132312,
+        "desc": "Increases your critical strike chance with all attacks by 1%.",
+        "to": []
+      },
+      {
+        "id": 110870,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Stings",
+        "icon": 132204,
+        "desc": "Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec.",
+        "to": []
+      },
+      {
+        "id": 105009,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 5,
+        "name": "Efficiency",
+        "icon": 135865,
+        "desc": "Reduces the Mana cost of your Shots, Stings, and melee abilities by 15%.",
+        "to": []
+      },
+      {
+        "id": 105008,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Careful Aim",
+        "icon": 132217,
+        "desc": "Increases your Attack Power by 100% of your Intellect.",
+        "to": [
+          105002
+        ]
+      },
+      {
+        "id": 105005,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 2,
+        "name": "Rapid Killing",
+        "icon": 132205,
+        "desc": "Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%.",
+        "to": [
+          104999
+        ]
+      },
+      {
+        "id": 105006,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 5,
+        "name": "Improved Arcane Shot",
+        "icon": 132218,
+        "desc": "Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot.",
+        "to": []
+      },
+      {
+        "id": 105007,
+        "tab": 1,
+        "col": 3,
+        "row": 2,
+        "max": 1,
+        "name": "Lone Wolf",
+        "icon": 132266,
+        "desc": "You deal 20% increased damage with all attacks while you do not have an active pet.",
+        "to": []
+      },
+      {
+        "id": 105004,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Trueshot Aura",
+        "icon": 132329,
+        "desc": "Increases the Ranged Attack Power of party members within 45 yds by 30.",
+        "to": [
+          104997
+        ]
+      },
+      {
+        "id": 105002,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 5,
+        "name": "Mortal Shots",
+        "icon": 132271,
+        "desc": "Increases the critical strike damage bonus on all ranged abilities by 30%.",
+        "to": []
+      },
+      {
+        "id": 105003,
+        "tab": 1,
+        "col": 3,
+        "row": 3,
+        "max": 5,
+        "name": "Improved Serpent Sting",
+        "icon": 132204,
+        "desc": "Increases the damage done by your Serpent Sting by 10%.",
+        "to": []
+      },
+      {
+        "id": 104999,
+        "tab": 1,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Rapid Recuperation",
+        "icon": 236201,
+        "desc": "Hitting a target with your Serpent Sting ability grants you 50% and consuming Rapid Killing grants you 100% of your Mana regeneration while casting for the next 15 sec.",
+        "to": []
+      },
+      {
+        "id": 105001,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Barrage",
+        "icon": 132330,
+        "desc": "Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 15%.",
+        "to": []
+      },
+      {
+        "id": 105000,
+        "tab": 1,
+        "col": 3,
+        "row": 4,
+        "max": 1,
+        "name": "Scatter Shot",
+        "icon": 132153,
+        "desc": "A short-range shot that deals 50% weapon damage and disorients the target for 4 sec.  Any damage caused will remove the effect.  Turns off your attack when used.",
+        "to": []
+      },
+      {
+        "id": 104998,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Ranged Weapon Specialization",
+        "icon": 135615,
+        "desc": "Increases the damage you deal with ranged weapons by 5%.",
+        "to": []
+      },
+      {
+        "id": 104997,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Sniper Shot",
+        "icon": 1412205,
+        "desc": "A long-range shot that deals ranged damage plus 160 and increases the range of your next 3 Shots by 10 yards for 10 sec.",
+        "to": []
+      },
+      {
+        "id": 104996,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Tracking",
+        "icon": 134154,
+        "desc": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
+        "to": []
+      },
+      {
+        "id": 104995,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Deflection",
+        "icon": 132269,
+        "desc": "Increases your Parry chance by 5%.",
+        "to": []
+      },
+      {
+        "id": 104994,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Entrapment",
+        "icon": 136100,
+        "desc": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
+        "to": []
+      },
+      {
+        "id": 104993,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Savage Strikes",
+        "icon": 132277,
+        "desc": "Increases the critical strike chance of all your melee abilities by 20%.",
+        "to": []
+      },
+      {
+        "id": 104992,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Survivalist",
+        "icon": 136223,
+        "desc": "Increases your total Health by 10%.",
+        "to": []
+      },
+      {
+        "id": 104990,
+        "tab": 2,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Wing Clip",
+        "icon": 132309,
+        "desc": "Gives your Wing Clip ability a 20% chance to immobilize the target for 5 sec.",
+        "to": []
+      },
+      {
+        "id": 104991,
+        "tab": 2,
+        "col": 0,
+        "row": 2,
+        "max": 2,
+        "name": "Clever Traps",
+        "icon": 136106,
+        "desc": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
+        "to": []
+      },
+      {
+        "id": 104987,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Surefooted",
+        "icon": 132219,
+        "desc": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
+        "to": []
+      },
+      {
+        "id": 104986,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Deterrence",
+        "icon": 132369,
+        "desc": "When activated, increases your Dodge and Parry chance by 25% for 10 sec.",
+        "to": [
+          104989
+        ]
+      },
+      {
+        "id": 104988,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Survival Tactics",
+        "icon": 132149,
+        "desc": "Increases your chance to hit with your Trap and Feign Death abilities by 17%.",
+        "to": []
+      },
+      {
+        "id": 110861,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 5,
+        "name": "Predator's Edge",
+        "icon": 132147,
+        "desc": "Increases your melee critical strike damage by 30% and your Off Hand weapon damage by 50%.",
+        "to": []
+      },
+      {
+        "id": 104989,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Counterattack",
+        "icon": 132336,
+        "desc": "A strike that becomes active after parrying an opponent's attack. This attack deals 50% weapon damage plus 26 and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
+        "to": []
+      },
+      {
+        "id": 104983,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Resourcefulness",
+        "icon": 132207,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 104985,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 2,
+        "name": "Expose Prey",
+        "icon": 132215,
+        "desc": "Your attacks against targets with Hunter's Mark have a 10% chance to activate your Mongoose Bite for 5 sec.",
+        "to": [
+          104984
+        ]
+      },
+      {
+        "id": 110860,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 2,
+        "name": "Survivalist's Discipline",
+        "icon": 132178,
+        "desc": "Reduces the cooldown of your Trap and Deterrence abilities by 40%.",
+        "to": []
+      },
+      {
+        "id": 104981,
+        "tab": 2,
+        "col": 3,
+        "row": 4,
+        "max": 1,
+        "name": "Strider Kick",
+        "icon": 132198,
+        "desc": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec.",
+        "to": []
+      },
+      {
+        "id": 110859,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Lightning Reflexes",
+        "icon": 136047,
+        "desc": "Increases your Agility by 15%.",
+        "to": []
+      },
+      {
+        "id": 104984,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Lacerating Strikes",
+        "icon": 132155,
+        "desc": "Your Mongoose Bite also causes the target to Bleed for damage equal to 40% of the damage done by Mongoose Bite over 21 sec",
+        "to": []
+      },
+      {
+        "id": 104982,
+        "tab": 2,
+        "col": 2,
+        "row": 6,
+        "max": 5,
+        "name": "Lightning Reflexes",
+        "icon": 136047,
+        "desc": "Increases your Agility by 15%.",
+        "to": []
+      }
+    ]
+  },
+  "PALADIN": {
+    "tree": 1100,
+    "tabs": [
+      "Holy",
+      "Protection",
+      "Retribution"
+    ],
+    "icons": [
+      135920,
+      135893,
+      135873
+    ],
+    "nodes": [
+      {
+        "id": 105639,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Divine Strength",
+        "icon": 132154,
+        "desc": "Increases your Strength by 2%.",
+        "to": []
+      },
+      {
+        "id": 105332,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Divine Intellect",
+        "icon": 136090,
+        "desc": "Increases your total Intellect by 2%.",
+        "to": []
+      },
+      {
+        "id": 105333,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Healing Light",
+        "icon": 135920,
+        "desc": "Increases the amount healed by your Holy Light, Flash of Light, and Holy Shock spells by 4%.",
+        "to": []
+      },
+      {
+        "id": 105335,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Spiritual Focus",
+        "icon": 135736,
+        "desc": "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 14% chance to not lose casting time when you take damage.",
+        "to": []
+      },
+      {
+        "id": 105334,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Seals",
+        "icon": 132325,
+        "desc": "Increases the damage done by your Seals and Judgements by 3%.",
+        "to": []
+      },
+      {
+        "id": 105331,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Unyielding Faith",
+        "icon": 135984,
+        "desc": "Reduces the duration of Fear and Disorient effects on you by 30%.",
+        "to": []
+      },
+      {
+        "id": 105330,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 1,
+        "name": "Voice of Truth",
+        "icon": 134229,
+        "desc": "Grants you immunity to Silence and Interrupt effects for 6 sec.",
+        "to": []
+      },
+      {
+        "id": 110871,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Reverence",
+        "icon": 135895,
+        "desc": "Allows 30% of your Mana regeneration to continue while casting.",
+        "to": [
+          105329
+        ]
+      },
+      {
+        "id": 105327,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 2,
+        "name": "Purifying Power",
+        "icon": 135950,
+        "desc": "Reduces the mana cost of your Cleanse and Purify spells by 20% and reduces the cooldown of your Exorcism and Holy Wrath spells by 50%.",
+        "to": []
+      },
+      {
+        "id": 110873,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Infusion of Light",
+        "icon": 236254,
+        "desc": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.1 sec.",
+        "to": []
+      },
+      {
+        "id": 105329,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 5,
+        "name": "Illumination",
+        "icon": 135913,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105325,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Divine Favor",
+        "icon": 135915,
+        "desc": "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.",
+        "to": []
+      },
+      {
+        "id": 105324,
+        "tab": 0,
+        "col": 0,
+        "row": 4,
+        "max": 3,
+        "name": "Divine Precision",
+        "icon": 135918,
+        "desc": "Improves your chance to hit with Holy spells by 18%.",
+        "to": []
+      },
+      {
+        "id": 105323,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Holy Shock",
+        "icon": 135972,
+        "desc": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally.",
+        "to": [
+          105320,
+          105324
+        ]
+      },
+      {
+        "id": 110872,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 2,
+        "name": "Consecrated Ground",
+        "icon": 135926,
+        "desc": "Gives your Holy spells 10% increased damage against the first 4 enemies that enter your Consecration.",
+        "to": []
+      },
+      {
+        "id": 105321,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Holy Power",
+        "icon": 135938,
+        "desc": "Increases the critical strike chance of your Holy Shock and Holy Strike spells by 15%, and all other spells by 5%.",
+        "to": []
+      },
+      {
+        "id": 105320,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Light's Vigil",
+        "icon": 236256,
+        "desc": "Applies Light's Vigil to the target for 30 sec. Your next Holy Shock cast on them triggers no cooldown and causes enemy targets to suffer 175 to 189 Holy damage and refund 75% of Light's Vigil's Mana cost, or allied targets to heal their party for 315 to 333. You may only have one Light's Vigil active per party.",
+        "to": []
+      },
+      {
+        "id": 105630,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Toughness",
+        "icon": 135892,
+        "desc": "Increases your armor value from items by 2%.",
+        "to": []
+      },
+      {
+        "id": 105626,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Redoubt",
+        "icon": 132110,
+        "desc": "",
+        "to": [
+          110874
+        ]
+      },
+      {
+        "id": 105638,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Precision",
+        "icon": 132282,
+        "desc": "Improves your chance to hit by 1%.",
+        "to": []
+      },
+      {
+        "id": 105637,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Guardian's Favor",
+        "icon": 135964,
+        "desc": "Reduces the cooldown of your Blessing of Protection by 1 min and increases the duration of your Blessing of Freedom by 3 sec.",
+        "to": []
+      },
+      {
+        "id": 105636,
+        "tab": 1,
+        "col": 3,
+        "row": 1,
+        "max": 5,
+        "name": "Anticipation",
+        "icon": 135994,
+        "desc": "Increases your Defense Skill by 20.",
+        "to": []
+      },
+      {
+        "id": 110875,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 1,
+        "name": "Improved Seal of Fury",
+        "icon": 135960,
+        "desc": "When Seal of Fury's shield is fully absorbed, restore 0 Mana, increased by 15% per level the attacker is above you, up to 45%.",
+        "to": [
+          110878
+        ]
+      },
+      {
+        "id": 105634,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Righteous Fury",
+        "icon": 135962,
+        "desc": "While Righteous Fury is active, all damage taken is reduced by 6%.",
+        "to": []
+      },
+      {
+        "id": 110874,
+        "tab": 1,
+        "col": 2,
+        "row": 2,
+        "max": 3,
+        "name": "Shield Specialization",
+        "icon": 134952,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105632,
+        "tab": 1,
+        "col": 3,
+        "row": 2,
+        "max": 2,
+        "name": "Sacred Duty",
+        "icon": 135896,
+        "desc": "Increases your total Stamina by 4% and reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec.",
+        "to": []
+      },
+      {
+        "id": 110878,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 1,
+        "name": "Swift Judgement",
+        "icon": 236258,
+        "desc": "Finishes the remaining cooldown on your Judgement ability and reduces the Mana cost of your next Judgement by 100%.",
+        "to": []
+      },
+      {
+        "id": 105629,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 3,
+        "name": "One-Handed Weapon Specialization",
+        "icon": 135321,
+        "desc": "Increases the damage you deal with one-handed melee weapons by 2%.",
+        "to": []
+      },
+      {
+        "id": 105633,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 3,
+        "name": "Improved Hammer of Justice",
+        "icon": 135963,
+        "desc": "Decreases the cooldown of your Hammer of Justice spell by 5 sec.",
+        "to": []
+      },
+      {
+        "id": 105625,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Templar's Bulwark",
+        "icon": 236264,
+        "desc": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 1 min. Cannot be cast while Forbearance is active.",
+        "to": [
+          105628
+        ]
+      },
+      {
+        "id": 105627,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 5,
+        "name": "Reckoning",
+        "icon": 135882,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 110879,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Iron Creed",
+        "icon": 135925,
+        "desc": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 15% for 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105628,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Holy Shield",
+        "icon": 135880,
+        "desc": "Increases chance to block by 30% for 10 sec, and deals 110 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+        "to": []
+      },
+      {
+        "id": 105707,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Deflection",
+        "icon": 132269,
+        "desc": "Increases your Parry chance by 1%.",
+        "to": []
+      },
+      {
+        "id": 105706,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Benediction",
+        "icon": 135863,
+        "desc": "Reduces the Mana cost of all instant cast spells and abilities by 10%.",
+        "to": []
+      },
+      {
+        "id": 105705,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Judgement",
+        "icon": 135959,
+        "desc": "Decreases the cooldown of your Judgement ability by 1 sec.",
+        "to": []
+      },
+      {
+        "id": 105704,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Holy Conduit",
+        "icon": 237539,
+        "desc": "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 40%.",
+        "to": []
+      },
+      {
+        "id": 105703,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Conviction",
+        "icon": 135957,
+        "desc": "Improves your chance to get a critical strike with melee attacks by 5%.",
+        "to": []
+      },
+      {
+        "id": 105702,
+        "tab": 2,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Vindication",
+        "icon": 135985,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105701,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Sanctified Judgement",
+        "icon": 236255,
+        "desc": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal.",
+        "to": [
+          105693
+        ]
+      },
+      {
+        "id": 105696,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Seal of Command",
+        "icon": 132347,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105699,
+        "tab": 2,
+        "col": 3,
+        "row": 2,
+        "max": 2,
+        "name": "Pursuit of Justice",
+        "icon": 135937,
+        "desc": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects.",
+        "to": []
+      },
+      {
+        "id": 105698,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Eye for an Eye",
+        "icon": 135904,
+        "desc": "All critical strikes against you cause 15% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.",
+        "to": []
+      },
+      {
+        "id": 105700,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Sacred Arbiter",
+        "icon": 135278,
+        "desc": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target.",
+        "to": []
+      },
+      {
+        "id": 105697,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 3,
+        "name": "Two-Handed Weapon Specialization",
+        "icon": 133041,
+        "desc": "Increases the damage you deal with two-handed melee weapons by 2%.",
+        "to": []
+      },
+      {
+        "id": 105693,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 3,
+        "name": "Vengeance",
+        "icon": 132275,
+        "desc": "Increases your Physical and Holy damage dealt by 5% for 30 sec after landing a non-periodic critical strike.  Stacks up to 3 times.",
+        "to": []
+      },
+      {
+        "id": 105694,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 1,
+        "name": "Repentance",
+        "icon": 135942,
+        "desc": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
+        "to": []
+      },
+      {
+        "id": 110882,
+        "tab": 2,
+        "col": 1,
+        "row": 5,
+        "max": 3,
+        "name": "Champion of the Light",
+        "icon": 236251,
+        "desc": "Increases your spell damage by up to 100% of your Intellect.",
+        "to": []
+      },
+      {
+        "id": 110880,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 2,
+        "name": "Instrument of Law",
+        "icon": 135897,
+        "desc": "Reduces the cast time of your Hammer of Wrath by 1.1 sec, and reduces all threat you generate by 20% while Righteous Fury is not active.",
+        "to": []
+      },
+      {
+        "id": 105692,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Twist of Light",
+        "icon": 135878,
+        "desc": "Reduces the Mana cost of your Seal spells by 20%, and when you replace your Seal of Command, Seal of Righteousness, Seal of Fury, or Seal of Justice with a different Seal, you gain an Echo of that Seal. Your next melee attack applies the replaced Seal's effects, consuming the Echo.",
+        "to": []
+      }
+    ]
+  },
+  "ROGUE": {
+    "tree": 1111,
+    "tabs": [
+      "Assassination",
+      "Combat",
+      "Subtlety"
+    ],
+    "icons": [
+      236270,
+      132090,
+      132320
+    ],
+    "nodes": [
+      {
+        "id": 105742,
+        "tab": 0,
+        "col": 0,
+        "row": 0,
+        "max": 3,
+        "name": "Improved Gouge",
+        "icon": 132155,
+        "desc": "Increases the duration of your Gouge ability by 1.5 sec.",
+        "to": []
+      },
+      {
+        "id": 105723,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 2,
+        "name": "Remorseless Attacks",
+        "icon": 132151,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105722,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Malice",
+        "icon": 132277,
+        "desc": "Increases your critical strike chance with all attacks and Poisons by 5%.",
+        "to": [
+          105716
+        ]
+      },
+      {
+        "id": 105721,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Ruthlessness",
+        "icon": 132122,
+        "desc": "Gives your finishing moves a 60% chance to add a Combo Point to your target.",
+        "to": []
+      },
+      {
+        "id": 105720,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Murder",
+        "icon": 136147,
+        "desc": "Increases all damage dealt by 4% against Humanoid and Giant targets.",
+        "to": []
+      },
+      {
+        "id": 105739,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Slice and Dice",
+        "icon": 132306,
+        "desc": "Increases the duration of your Slice and Dice ability by 15%.",
+        "to": []
+      },
+      {
+        "id": 105759,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 1,
+        "name": "Relentless Strikes",
+        "icon": 132340,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105717,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 2,
+        "name": "Improved Expose Armor",
+        "icon": 132354,
+        "desc": "Reduces the Energy cost of your Expose Armor ability by 10, and refunds 2 Combo Points when cast with 5 Combo Points.",
+        "to": []
+      },
+      {
+        "id": 105716,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 5,
+        "name": "Lethality",
+        "icon": 132109,
+        "desc": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 6%.",
+        "to": []
+      },
+      {
+        "id": 105714,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 5,
+        "name": "Vile Poisons",
+        "icon": 132293,
+        "desc": "Increases the damage dealt by your poisons by 20% and gives your poisons an additional 40% chance to resist dispel effects.",
+        "to": []
+      },
+      {
+        "id": 105715,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Cold Blood",
+        "icon": 135988,
+        "desc": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%.",
+        "to": []
+      },
+      {
+        "id": 105713,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 5,
+        "name": "Improved Poisons",
+        "icon": 132273,
+        "desc": "Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge.",
+        "to": []
+      },
+      {
+        "id": 105718,
+        "tab": 0,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Vigor",
+        "icon": 136023,
+        "desc": "Increases your maximum Energy by 10.",
+        "to": []
+      },
+      {
+        "id": 105709,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Mutilate",
+        "icon": 236270,
+        "desc": "Instantly attacks with both weapons for 75% weapon damage plus an additional 17.2 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+        "to": [
+          105712
+        ]
+      },
+      {
+        "id": 105711,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Kidney Shot",
+        "icon": 132298,
+        "desc": "Enemies Stunned by your Kidney Shot ability take 10% increased damage from your poisons and attacks.",
+        "to": []
+      },
+      {
+        "id": 105710,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Seal Fate",
+        "icon": 136130,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105712,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Venom",
+        "icon": 135341,
+        "desc": "Finishing move that increases the damage of your Poisons by 30% and your chance to apply Poisons by 10%. Lasts longer per combo point:\n   1 point  : 9 sec\n   2 points: 12 sec\n   3 points: 15 sec\n   4 points: 18 sec\n   5 points: 21 sec",
+        "to": []
+      },
+      {
+        "id": 105708,
+        "tab": 1,
+        "col": 0,
+        "row": 0,
+        "max": 3,
+        "name": "Improved Eviscerate",
+        "icon": 132292,
+        "desc": "Increases the damage done by your Eviscerate ability by 20%.",
+        "to": []
+      },
+      {
+        "id": 105741,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 2,
+        "name": "Improved Sinister Strike",
+        "icon": 136189,
+        "desc": "Reduces the Energy cost of your Sinister Strike ability by 5.",
+        "to": []
+      },
+      {
+        "id": 113398,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Lightning Reflexes",
+        "icon": 136047,
+        "desc": "Increases your Dodge chance by 5%.",
+        "to": []
+      },
+      {
+        "id": 105719,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Puncturing Wounds",
+        "icon": 132090,
+        "desc": "Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point.",
+        "to": []
+      },
+      {
+        "id": 105738,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Deflection",
+        "icon": 132269,
+        "desc": "Increases your Parry chance by 1%.",
+        "to": [
+          105735
+        ]
+      },
+      {
+        "id": 105737,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Precision",
+        "icon": 132222,
+        "desc": "Improves your chance to hit by 1%.",
+        "to": [
+          105740
+        ]
+      },
+      {
+        "id": 105736,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 2,
+        "name": "Endurance",
+        "icon": 136205,
+        "desc": "Reduces the cooldown of your Sprint and Evasion abilities by 60%.",
+        "to": []
+      },
+      {
+        "id": 105735,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Riposte",
+        "icon": 132336,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105732,
+        "tab": 1,
+        "col": 3,
+        "row": 2,
+        "max": 2,
+        "name": "Improved Sprint",
+        "icon": 132307,
+        "desc": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability.",
+        "to": []
+      },
+      {
+        "id": 105733,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Kick",
+        "icon": 132219,
+        "desc": "Gives your Kick ability a 100% chance to Silence the target for 2 sec.",
+        "to": []
+      },
+      {
+        "id": 108100,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Flawless Execution",
+        "icon": 135345,
+        "desc": "Reduces the Energy cost of your Eviscerate ability by 10.",
+        "to": []
+      },
+      {
+        "id": 105740,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 5,
+        "name": "Dual Wield Specialization",
+        "icon": 132147,
+        "desc": "Increases the damage done by your off-hand weapon by 50%.",
+        "to": []
+      },
+      {
+        "id": 105728,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Blade Flurry",
+        "icon": 132350,
+        "desc": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec.",
+        "to": [
+          105726
+        ]
+      },
+      {
+        "id": 105727,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 5,
+        "name": "Hack and Slash",
+        "icon": 135328,
+        "desc": "Gives your melee weapon attacks a benefit depending on the weapon.\n\n    |CFFFFFFFFAxe/Sword:|R Your successful\n    melee attacks have a 5% chance\n    to trigger an extra attack on the \n    target.\n\n    |CFFFFFFFFDagger/Fist:|R Increases your\n    critical strike chance by 5%.\n\n    |CFFFFFFFFMace:|R Your attacks ignore 15% of\n    your target's armor.",
+        "to": []
+      },
+      {
+        "id": 105726,
+        "tab": 1,
+        "col": 1,
+        "row": 5,
+        "max": 2,
+        "name": "Weapon Expertise",
+        "icon": 135882,
+        "desc": "Reduces the chance for your attacks to be Dodged or Parried by 2%.",
+        "to": []
+      },
+      {
+        "id": 105730,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 3,
+        "name": "Aggression",
+        "icon": 132275,
+        "desc": "Increases the damage of your Sinister Strike, Backstab, and Eviscerate abilities by 2%.",
+        "to": []
+      },
+      {
+        "id": 105724,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Adrenaline Rush",
+        "icon": 136206,
+        "desc": "Increases your Energy regeneration rate by 100% for 15 sec.",
+        "to": []
+      },
+      {
+        "id": 105756,
+        "tab": 2,
+        "col": 0,
+        "row": 0,
+        "max": 5,
+        "name": "Camouflage",
+        "icon": 132320,
+        "desc": "Reduces your speed penalty from your Stealth ability by 15% and reduces its cooldown by 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105761,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 3,
+        "name": "Master of Deception",
+        "icon": 136129,
+        "desc": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
+        "to": []
+      },
+      {
+        "id": 105760,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 2,
+        "name": "Opportunity",
+        "icon": 132366,
+        "desc": "Increases the damage dealt by your Backstab, Garrote, Ambush, and Mutilate abilities by 10%.",
+        "to": []
+      },
+      {
+        "id": 105751,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Setup",
+        "icon": 136056,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105753,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Elusiveness",
+        "icon": 135994,
+        "desc": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec.",
+        "to": []
+      },
+      {
+        "id": 105757,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Dirty Tricks",
+        "icon": 132310,
+        "desc": "Reduces the Energy cost of your Sap and Blind abilities by 50%.",
+        "to": []
+      },
+      {
+        "id": 105749,
+        "tab": 2,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Ambush",
+        "icon": 132282,
+        "desc": "Increases the critical strike chance of your Ambush ability by 45%.",
+        "to": []
+      },
+      {
+        "id": 105755,
+        "tab": 2,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Initiative",
+        "icon": 136159,
+        "desc": "Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability.",
+        "to": []
+      },
+      {
+        "id": 105754,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Ghostly Strike",
+        "icon": 136136,
+        "desc": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage and increases your chance to dodge by 15% for 7 sec.  Awards 1 combo point.",
+        "to": []
+      },
+      {
+        "id": 110868,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 2,
+        "name": "Improved Distract",
+        "icon": 132289,
+        "desc": "Increases the radius of your Distract ability by 5 yds, and further reduces the Stealth detection of distracted enemies as though they were an additional 2 levels lower.",
+        "to": []
+      },
+      {
+        "id": 105747,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Heightened Senses",
+        "icon": 132089,
+        "desc": "Increases your Stealth detection as if you were 3 levels higher and reduces your chance to be hit by spells and ranged attacks by 6%.",
+        "to": []
+      },
+      {
+        "id": 105743,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Premeditation",
+        "icon": 136183,
+        "desc": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.",
+        "to": []
+      },
+      {
+        "id": 105752,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 3,
+        "name": "Serrated Blades",
+        "icon": 135315,
+        "desc": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
+        "to": [
+          105748
+        ]
+      },
+      {
+        "id": 105745,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Dirty Deeds",
+        "icon": 136220,
+        "desc": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target.",
+        "to": [
+          110867
+        ]
+      },
+      {
+        "id": 105746,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Preparation",
+        "icon": 136121,
+        "desc": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities.",
+        "to": [
+          110866
+        ]
+      },
+      {
+        "id": 105748,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 1,
+        "name": "Hemorrhage",
+        "icon": 136168,
+        "desc": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+        "to": []
+      },
+      {
+        "id": 110867,
+        "tab": 2,
+        "col": 0,
+        "row": 5,
+        "max": 5,
+        "name": "Quietus",
+        "icon": 132297,
+        "desc": "Your Sinister Strike, Ghostly Strike, and Hemorrhage abilities cause 10% more damage against targets below 35% health.",
+        "to": []
+      },
+      {
+        "id": 105750,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Cutthroat",
+        "icon": 626005,
+        "desc": "Your Backstab has a 15% chance to cause your next Ambush within 10 sec to not require Stealth.",
+        "to": []
+      },
+      {
+        "id": 110866,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Thousand Cuts",
+        "icon": 132302,
+        "desc": "When your Rupture ability deals periodic damage, the Energy cost of your next Hemorrhage or Backstab ability within 10 sec is reduced by 3, stacking up to 5 times.",
+        "to": []
+      }
+    ]
+  },
+  "MAGE": {
+    "tree": 1112,
+    "tabs": [
+      "Arcane",
+      "Fire",
+      "Frost"
+    ],
+    "icons": [
+      135932,
+      135810,
+      135846
+    ],
+    "nodes": [
+      {
+        "id": 105815,
+        "tab": 0,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Wand Specialization",
+        "icon": 135463,
+        "desc": "Increases your damage with Wands by 13%.",
+        "to": []
+      },
+      {
+        "id": 105814,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Arcane Focus",
+        "icon": 135892,
+        "desc": "Improves your chance to hit with Arcane spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 105813,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Channeling",
+        "icon": 136096,
+        "desc": "Gives you a 20% chance to avoid interruption caused by damage while channeling Arcane Missiles and a 14% chance while casting Arcane Blast.",
+        "to": []
+      },
+      {
+        "id": 105802,
+        "tab": 0,
+        "col": 3,
+        "row": 0,
+        "max": 2,
+        "name": "Missile Barrage",
+        "icon": 236221,
+        "desc": "Gives your Arcane Blast spell a 40% chance, and your Fireball, Frostbolt, and Frostfire Bolt spells a 20% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5.1 sec.",
+        "to": []
+      },
+      {
+        "id": 105812,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Arcane Subtlety",
+        "icon": 135894,
+        "desc": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 105811,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Magic Absorption",
+        "icon": 136011,
+        "desc": "Increases all your resistances by 2 and causes all spells you fully resist to restore 1% of your total mana. Cannot trigger more often than 1 time per sec.",
+        "to": []
+      },
+      {
+        "id": 105810,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Arcane Concentration",
+        "icon": 136170,
+        "desc": "Gives you a 100% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+        "to": [
+          105803
+        ]
+      },
+      {
+        "id": 105809,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Arcane Resilience",
+        "icon": 135733,
+        "desc": "Increases your Armor by an amount equal to 50% of your Intellect.",
+        "to": []
+      },
+      {
+        "id": 105808,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 2,
+        "name": "Arcane Geometry",
+        "icon": 6035311,
+        "desc": "Increases the range of your Arcane spells by 6 yards.",
+        "to": []
+      },
+      {
+        "id": 105807,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Arcane Impact",
+        "icon": 136116,
+        "desc": "Increases the critical strike chance of your Arcane spells by 6%.",
+        "to": []
+      },
+      {
+        "id": 105806,
+        "tab": 0,
+        "col": 3,
+        "row": 2,
+        "max": 1,
+        "name": "Arcane Blast",
+        "icon": 135735,
+        "desc": "Blasts the target with energy, dealing 50 to 58 Arcane damage. Each time you cast Arcane Blast, the damage of all your other spells is increased by 10% and the mana cost of Arcane Blast is increased by 175%. Effect stacks up to 4 times and lasts 8 sec or until any other damage spell is cast.",
+        "to": [
+          113627
+        ]
+      },
+      {
+        "id": 105805,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Arcane Shielding",
+        "icon": 136153,
+        "desc": "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 33% and increases the resistances granted by your Mage Armor spell by 50%.",
+        "to": []
+      },
+      {
+        "id": 105804,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Counterspell",
+        "icon": 135856,
+        "desc": "Your Counterspell also Silences the target for 4 sec.",
+        "to": []
+      },
+      {
+        "id": 105803,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 3,
+        "name": "Arcane Meditation",
+        "icon": 136208,
+        "desc": "Allows 50% of your Mana regeneration to continue while casting.",
+        "to": []
+      },
+      {
+        "id": 113627,
+        "tab": 0,
+        "col": 3,
+        "row": 3,
+        "max": 1,
+        "name": "Talent",
+        "icon": 134400,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105801,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Presence of Mind",
+        "icon": 136031,
+        "desc": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
+        "to": [
+          105798
+        ]
+      },
+      {
+        "id": 105800,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 5,
+        "name": "Arcane Mind",
+        "icon": 136129,
+        "desc": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
+        "to": []
+      },
+      {
+        "id": 105799,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 3,
+        "name": "Arcane Instability",
+        "icon": 136222,
+        "desc": "Increases the damage done by your spells by 1% and your critical strike chance by 1%.",
+        "to": []
+      },
+      {
+        "id": 105798,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Arcane Power",
+        "icon": 136048,
+        "desc": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
+        "to": []
+      },
+      {
+        "id": 105797,
+        "tab": 1,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Wake of Fire",
+        "icon": 135819,
+        "desc": "Reduces the cooldown of your Fire Blast spell by 2 sec. Killing a non-trivial target increases the critical strike chance of your next Fire Blast cast within 30 sec by 50%.",
+        "to": []
+      },
+      {
+        "id": 105796,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 3,
+        "name": "Incineration",
+        "icon": 135813,
+        "desc": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 6%.",
+        "to": []
+      },
+      {
+        "id": 105795,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Fireball",
+        "icon": 135812,
+        "desc": "Reduces the casting time of your Fireball and Frostfire Bolt spells by 0.5 sec.",
+        "to": []
+      },
+      {
+        "id": 105794,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Ignite",
+        "icon": 135818,
+        "desc": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
+        "to": []
+      },
+      {
+        "id": 105793,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Flame Throwing",
+        "icon": 135815,
+        "desc": "Increases the range of your Fire spells by 6 yards.",
+        "to": []
+      },
+      {
+        "id": 105792,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Impact",
+        "icon": 135821,
+        "desc": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+        "to": []
+      },
+      {
+        "id": 105789,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Burning Soul",
+        "icon": 135805,
+        "desc": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 105791,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Flamestrike",
+        "icon": 135826,
+        "desc": "Increases the critical strike chance of your Flamestrike spell by 15%.",
+        "to": []
+      },
+      {
+        "id": 105790,
+        "tab": 1,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Pyroblast",
+        "icon": 135808,
+        "desc": "Hurls an immense fiery boulder that causes 95 to 125 Fire damage and an additional 44 Fire damage over 12 sec.",
+        "to": [
+          105786
+        ]
+      },
+      {
+        "id": 105788,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 3,
+        "name": "Improved Scorch",
+        "icon": 135831,
+        "desc": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+        "to": []
+      },
+      {
+        "id": 105787,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Fire Ward",
+        "icon": 135806,
+        "desc": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
+        "to": []
+      },
+      {
+        "id": 105786,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Heating Up",
+        "icon": 135809,
+        "desc": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times.",
+        "to": []
+      },
+      {
+        "id": 105785,
+        "tab": 1,
+        "col": 3,
+        "row": 3,
+        "max": 3,
+        "name": "Master of Elements",
+        "icon": 135820,
+        "desc": "Your Fire and Frost critical strikes will refund 10% of their base mana cost.",
+        "to": []
+      },
+      {
+        "id": 105784,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 5,
+        "name": "Critical Mass",
+        "icon": 136115,
+        "desc": "Increases the critical strike chance of your Fire spells by 2%.",
+        "to": [
+          105781
+        ]
+      },
+      {
+        "id": 105783,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 1,
+        "name": "Blast Wave",
+        "icon": 135903,
+        "desc": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 148 to 178 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105782,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 3,
+        "name": "Fire Power",
+        "icon": 135817,
+        "desc": "Increases the damage done by your Fire spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 105781,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Combustion",
+        "icon": 135824,
+        "desc": "When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by 10%.  This effect lasts until you have caused 3 non-periodic critical strikes with Fire spells.",
+        "to": []
+      },
+      {
+        "id": 105780,
+        "tab": 2,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Frost Warding",
+        "icon": 135850,
+        "desc": "Increases the Armor and resistance given by your Frost Armor and Ice Armor spells by 15%. In addition, gives your Frost Ward a 10% chance to reflect Frost spells and effects while active.",
+        "to": []
+      },
+      {
+        "id": 105779,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Frostbolt",
+        "icon": 135846,
+        "desc": "Reduces the casting time of your Frostbolt spell by 0.1 sec.",
+        "to": []
+      },
+      {
+        "id": 105778,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Elemental Precision",
+        "icon": 135989,
+        "desc": "Improves your chance to hit with Frost and Fire spells by 6%.",
+        "to": []
+      },
+      {
+        "id": 105777,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Ice Shards",
+        "icon": 135855,
+        "desc": "Increases the critical strike damage bonus of your Frost spells by 100%.",
+        "to": []
+      },
+      {
+        "id": 105774,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Frostbite",
+        "icon": 135842,
+        "desc": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
+        "to": []
+      },
+      {
+        "id": 105775,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Frost Nova",
+        "icon": 135840,
+        "desc": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
+        "to": []
+      },
+      {
+        "id": 105776,
+        "tab": 2,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Permafrost",
+        "icon": 135864,
+        "desc": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
+        "to": []
+      },
+      {
+        "id": 105773,
+        "tab": 2,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Piercing Ice",
+        "icon": 135845,
+        "desc": "Increases the damage done by your Frost spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 105772,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Frost Channeling",
+        "icon": 135860,
+        "desc": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 105767,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Ice Lance",
+        "icon": 135844,
+        "desc": "Deals 26 to 30 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
+        "to": [
+          105764
+        ]
+      },
+      {
+        "id": 105771,
+        "tab": 2,
+        "col": 3,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Blizzard",
+        "icon": 135857,
+        "desc": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
+        "to": []
+      },
+      {
+        "id": 105770,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Arctic Reach",
+        "icon": 136141,
+        "desc": "Increases the range of your Frostbolt and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 10%.",
+        "to": []
+      },
+      {
+        "id": 105769,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Ice Block",
+        "icon": 135841,
+        "desc": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
+        "to": []
+      },
+      {
+        "id": 105768,
+        "tab": 2,
+        "col": 3,
+        "row": 3,
+        "max": 3,
+        "name": "Shatter",
+        "icon": 135849,
+        "desc": "Increases the critical strike chance of all your spells against Frozen targets by 1%.",
+        "to": []
+      },
+      {
+        "id": 105765,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 3,
+        "name": "Improved Cone of Cold",
+        "icon": 135852,
+        "desc": "Increases the damage dealt by your Cone of Cold spell by 15%.",
+        "to": []
+      },
+      {
+        "id": 105766,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Cold Snap",
+        "icon": 135865,
+        "desc": "Finishes the remaining cooldown on all your other Frost spells.",
+        "to": [
+          105762
+        ]
+      },
+      {
+        "id": 105764,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 2,
+        "name": "Fingers of Frost",
+        "icon": 236227,
+        "desc": "Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells cast as if the target were Frozen. Lasts 15 sec.",
+        "to": []
+      },
+      {
+        "id": 105763,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Winter's Chill",
+        "icon": 135836,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105762,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Ice Barrier",
+        "icon": 135988,
+        "desc": "Instantly shields you, absorbing 431 damage. Lasts 1 min. While the shield holds, your spellcasts will not be interrupted or delayed from taking damage.\n",
+        "to": []
+      }
+    ]
+  },
+  "PRIEST": {
+    "tree": 1114,
+    "tabs": [
+      "Discipline",
+      "Holy",
+      "Shadow"
+    ],
+    "icons": [
+      135940,
+      237542,
+      136207
+    ],
+    "nodes": [
+      {
+        "id": 110853,
+        "tab": 0,
+        "col": 0,
+        "row": 0,
+        "max": 5,
+        "name": "Power in Light",
+        "icon": 135972,
+        "desc": "Your Smite and Penance spells deal 15% increased damage to targets afflicted with your Holy Fire.",
+        "to": []
+      },
+      {
+        "id": 105850,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 2,
+        "name": "Wand Specialization",
+        "icon": 135463,
+        "desc": "Increases your damage with Wands by 25%.",
+        "to": []
+      },
+      {
+        "id": 105849,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Twin Disciplines",
+        "icon": 135969,
+        "desc": "Increases the damage and healing of your instant cast spells by 5%.",
+        "to": []
+      },
+      {
+        "id": 105848,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 3,
+        "name": "Silent Resolve",
+        "icon": 136053,
+        "desc": "Reduces the threat generated by your Holy spells by 30% and reduces the duration of Stun, Fear, and Silence effects inflicted on you by 15%.\n",
+        "to": []
+      },
+      {
+        "id": 110852,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Holy Precision",
+        "icon": 135895,
+        "desc": "Improves your chance to hit with Holy spells by 18%.",
+        "to": []
+      },
+      {
+        "id": 105837,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Mental Strength",
+        "icon": 136031,
+        "desc": "Increases your total Intellect by 15%.",
+        "to": []
+      },
+      {
+        "id": 105845,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Martyrdom",
+        "icon": 136107,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105842,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Mental Agility",
+        "icon": 132156,
+        "desc": "Reduces the mana cost of your Smite, Holy Fire, and instant cast spells by 10%.",
+        "to": []
+      },
+      {
+        "id": 105844,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Inner Focus",
+        "icon": 135863,
+        "desc": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
+        "to": []
+      },
+      {
+        "id": 105846,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Power Word: Shield",
+        "icon": 135940,
+        "desc": "Increases the damage absorbed by your Power Word: Shield by 20%.",
+        "to": [
+          105839
+        ]
+      },
+      {
+        "id": 105843,
+        "tab": 0,
+        "col": 3,
+        "row": 2,
+        "max": 3,
+        "name": "Meditation",
+        "icon": 136090,
+        "desc": "Allows 50% of your Mana regeneration to continue while casting.",
+        "to": []
+      },
+      {
+        "id": 105841,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 3,
+        "name": "Improved Inner Fire",
+        "icon": 135926,
+        "desc": "Increases the Armor bonus of your Inner Fire spell by 45% and increases its total charges by 12.",
+        "to": []
+      },
+      {
+        "id": 105838,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Mana Burn",
+        "icon": 136170,
+        "desc": "Reduces the casting time of your Mana Burn spell by 1.1 sec.",
+        "to": []
+      },
+      {
+        "id": 105839,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Soul Warding",
+        "icon": 135948,
+        "desc": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
+        "to": [
+          105835
+        ]
+      },
+      {
+        "id": 105834,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Penance",
+        "icon": 237545,
+        "desc": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 184 healing to an ally, instantly and every 1 sec for 2 sec.",
+        "to": [
+          105836
+        ]
+      },
+      {
+        "id": 105835,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 5,
+        "name": "Renewed Hope",
+        "icon": 135923,
+        "desc": "Your heals from Flash Heal, Binding Heal, Lesser Heal, Heal, Greater Heal, and Penance gain 10% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by 5 sec.",
+        "to": []
+      },
+      {
+        "id": 105840,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 3,
+        "name": "Divine Aegis",
+        "icon": 237539,
+        "desc": "Your critical heals create a protective shield on the target, absorbing 15% of the amount healed. Lasts 12 sec.",
+        "to": []
+      },
+      {
+        "id": 105836,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Power Infusion",
+        "icon": 135939,
+        "desc": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+        "to": []
+      },
+      {
+        "id": 105867,
+        "tab": 1,
+        "col": 0,
+        "row": 0,
+        "max": 3,
+        "name": "Twilight Focus",
+        "icon": 135918,
+        "desc": "Gives you a 70% chance to avoid interruption caused by damage while casting any spell.",
+        "to": []
+      },
+      {
+        "id": 105866,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 3,
+        "name": "Improved Renew",
+        "icon": 135953,
+        "desc": "Increases the amount healed by your Renew spell by 5%.",
+        "to": []
+      },
+      {
+        "id": 110855,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Holy Specialization",
+        "icon": 135967,
+        "desc": "Increases the critical effect chance of your Holy spells by 1%.",
+        "to": []
+      },
+      {
+        "id": 105864,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 5,
+        "name": "Spell Warding",
+        "icon": 135976,
+        "desc": "Reduces all spell damage taken by 10%.",
+        "to": []
+      },
+      {
+        "id": 105863,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Divine Fury",
+        "icon": 135971,
+        "desc": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
+        "to": [
+          105857
+        ]
+      },
+      {
+        "id": 105862,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 1,
+        "name": "Holy Nova",
+        "icon": 135922,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105861,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Blessed Recovery",
+        "icon": 135877,
+        "desc": "After being struck by a melee or ranged critical hit, or suffering more than 30% of your maximum Health from a single attack, heal 8% of the damage taken over 6 sec. Refreshing this effect carries over any remaining healing.",
+        "to": []
+      },
+      {
+        "id": 105860,
+        "tab": 1,
+        "col": 3,
+        "row": 2,
+        "max": 3,
+        "name": "Inspiration",
+        "icon": 135928,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105859,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Holy Reach",
+        "icon": 135949,
+        "desc": "Increases the range of your Smite and Holy Fire spells and the radius of your Prayer of Healing and Holy Nova spells by 10%.",
+        "to": []
+      },
+      {
+        "id": 105858,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 3,
+        "name": "Improved Healing",
+        "icon": 135916,
+        "desc": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
+        "to": []
+      },
+      {
+        "id": 105857,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 2,
+        "name": "Searing Light",
+        "icon": 135973,
+        "desc": "Increases your Holy damage done by 10%, and gives a 10% chance each time your Holy Fire spell deals periodic damage for your next Holy Nova to cost no Mana.",
+        "to": []
+      },
+      {
+        "id": 105856,
+        "tab": 1,
+        "col": 3,
+        "row": 3,
+        "max": 1,
+        "name": "Binding Heal",
+        "icon": 135883,
+        "desc": "Heals a friendly target and the caster for 223 to 271. Low threat.",
+        "to": []
+      },
+      {
+        "id": 105855,
+        "tab": 1,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Litany of Light",
+        "icon": 134943,
+        "desc": "When you cast a healing spell, gain Mana equal to 20% of the base cost of the spell if your previous heal was a different spell.",
+        "to": []
+      },
+      {
+        "id": 105854,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Spirit of Redemption",
+        "icon": 132864,
+        "desc": "Upon death, the priest becomes the Spirit of Redemption for 15 sec.  The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects.  While in this form the priest can cast any healing spell free of cost.  When the effect ends, the priest dies.",
+        "to": [
+          105851
+        ]
+      },
+      {
+        "id": 105853,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 5,
+        "name": "Spiritual Guidance",
+        "icon": 135977,
+        "desc": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
+        "to": []
+      },
+      {
+        "id": 105852,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 3,
+        "name": "Spiritual Healing",
+        "icon": 136057,
+        "desc": "Increases the amount healed by your spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 105851,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Prayer of Mending",
+        "icon": 135944,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105865,
+        "tab": 2,
+        "col": 0,
+        "row": 0,
+        "max": 5,
+        "name": "Holy Specialization",
+        "icon": 135967,
+        "desc": "Increases the critical effect chance of your Holy spells by 1%.",
+        "to": []
+      },
+      {
+        "id": 105832,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Blackout",
+        "icon": 136160,
+        "desc": "Gives your Shadow damage spells a 10% chance to stun the target for 3 sec.",
+        "to": [
+          105828
+        ]
+      },
+      {
+        "id": 105833,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Spirit Tap",
+        "icon": 136188,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105831,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Improved Mind Blast",
+        "icon": 136224,
+        "desc": "Reduces the cooldown of your Mind Blast spell by 2.5 sec.",
+        "to": []
+      },
+      {
+        "id": 105830,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Shadow Word: Pain",
+        "icon": 136207,
+        "desc": "Increases the duration of your Shadow Word: Pain spell by 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105829,
+        "tab": 2,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Shadow Reach",
+        "icon": 136130,
+        "desc": "Increases the range of your offensive Shadow spells by 20%.",
+        "to": []
+      },
+      {
+        "id": 105828,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 2,
+        "name": "Improved Psychic Scream",
+        "icon": 136184,
+        "desc": "Reduces the cooldown of your Psychic Scream spell by 4 sec.",
+        "to": []
+      },
+      {
+        "id": 105826,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Mind Flay",
+        "icon": 136208,
+        "desc": "Assault the target's mind with Shadow energy, causing 63 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
+        "to": [
+          105825
+        ]
+      },
+      {
+        "id": 105825,
+        "tab": 2,
+        "col": 3,
+        "row": 2,
+        "max": 2,
+        "name": "Improved Mind Flay",
+        "icon": 136213,
+        "desc": "Your Mind Flay now deals 20% more damage, gains 10 yards increased range, but slows the target's movement speed by 20%.",
+        "to": []
+      },
+      {
+        "id": 105823,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 5,
+        "name": "Talent",
+        "icon": 134400,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105820,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Vampiric Embrace",
+        "icon": 136230,
+        "desc": "Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 30 sec.",
+        "to": [
+          105817
+        ]
+      },
+      {
+        "id": 105821,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 3,
+        "name": "Shadow Weaving",
+        "icon": 136123,
+        "desc": "Your Shadow damage spells have a 100% chance to increase the Shadow damage you deal by 2% for 15 sec, stacking up to 5 times.",
+        "to": []
+      },
+      {
+        "id": 105824,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 1,
+        "name": "Silence",
+        "icon": 136164,
+        "desc": "Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.",
+        "to": []
+      },
+      {
+        "id": 105819,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 2,
+        "name": "Devouring Contagion",
+        "icon": 252996,
+        "desc": "Reduces the mana cost of your Devouring Plague by 50%.\n\nTargets that die while Devouring Plague is active spreads it, jumping to a nearby enemy within 10 yds for the remaining duration.\n",
+        "to": []
+      },
+      {
+        "id": 110854,
+        "tab": 2,
+        "col": 0,
+        "row": 5,
+        "max": 2,
+        "name": "Early Demise",
+        "icon": 136149,
+        "desc": "Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%.",
+        "to": []
+      },
+      {
+        "id": 105818,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Darkness",
+        "icon": 136223,
+        "desc": "Increases your Shadow damage done by 10%.",
+        "to": []
+      },
+      {
+        "id": 105817,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Shadowform",
+        "icon": 136200,
+        "desc": "Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form.",
+        "to": []
+      }
+    ]
+  },
+  "WARLOCK": {
+    "tree": 1116,
+    "tabs": [
+      "Affliction",
+      "Demonology",
+      "Destruction"
+    ],
+    "icons": [
+      136145,
+      136172,
+      136186
+    ],
+    "nodes": [
+      {
+        "id": 105921,
+        "tab": 0,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Improved Life Tap",
+        "icon": 136126,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105925,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Suppression",
+        "icon": 136230,
+        "desc": "Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
+        "to": []
+      },
+      {
+        "id": 105924,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Corruption",
+        "icon": 136118,
+        "desc": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
+        "to": []
+      },
+      {
+        "id": 105923,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Grim Reach",
+        "icon": 136127,
+        "desc": "Increases the range of your Affliction spells by 20%.",
+        "to": []
+      },
+      {
+        "id": 105922,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 2,
+        "name": "Soul Harvest",
+        "icon": 132851,
+        "desc": "Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by 100% for 10 sec and allows 100% of normal Mana regeneration to continue while casting.",
+        "to": []
+      },
+      {
+        "id": 105920,
+        "tab": 0,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Drains",
+        "icon": 136163,
+        "desc": "Increases health drained or damage done by your Drain Life, Drain Soul, and Wrack spells by 20%.",
+        "to": []
+      },
+      {
+        "id": 105919,
+        "tab": 0,
+        "col": 0,
+        "row": 2,
+        "max": 2,
+        "name": "Improved Bane of Agony",
+        "icon": 136139,
+        "desc": "Increases the damage done by your Bane of Agony by 2%.",
+        "to": []
+      },
+      {
+        "id": 105918,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 3,
+        "name": "Fel Concentration",
+        "icon": 136157,
+        "desc": "Gives you a 70% chance to avoid interruption caused by damage while channeling or casting your Drain Life, Drain Mana, Drain Soul, or Wrack spells.",
+        "to": []
+      },
+      {
+        "id": 105916,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Amplify Curse",
+        "icon": 136132,
+        "desc": "Increases the effect of your next Curse of Weakness or Bane of Agony by 50%, or your next Curse of Exhaustion by 20%.  Lasts 30 sec.",
+        "to": [
+          105913
+        ]
+      },
+      {
+        "id": 105917,
+        "tab": 0,
+        "col": 3,
+        "row": 2,
+        "max": 3,
+        "name": "Pandemic",
+        "icon": 136227,
+        "desc": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 100%.",
+        "to": []
+      },
+      {
+        "id": 110876,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 5,
+        "name": "Malevolence",
+        "icon": 136158,
+        "desc": "Increases the critical effect chance of your Shadow spells by 5%.",
+        "to": []
+      },
+      {
+        "id": 105914,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 2,
+        "name": "Nightfall",
+        "icon": 136223,
+        "desc": "Gives your Corruption, Drain Soul, Drain Life, and Wrack spells a 4% chance to cause you to enter a Shadow Trance after damaging the opponent. The Shadow Trance reduces the casting time of your next Shadow Bolt spell by 100%.",
+        "to": []
+      },
+      {
+        "id": 105913,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Curse of Exhaustion",
+        "icon": 136162,
+        "desc": "Reduces the target's movement speed by 30% for 12 sec.  Only one Curse per Warlock can be active on any one target.",
+        "to": []
+      },
+      {
+        "id": 105912,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Siphon Life",
+        "icon": 136188,
+        "desc": "Transfers 11 health from the target to the caster every 3 sec.  Lasts 30 sec.",
+        "to": [
+          105909
+        ]
+      },
+      {
+        "id": 105911,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Soul Siphon",
+        "icon": 136169,
+        "desc": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 12% per each of your other Affliction effects active on the target, up to a maximum increase of 36%.",
+        "to": []
+      },
+      {
+        "id": 105910,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Shadow Mastery",
+        "icon": 136195,
+        "desc": "Increases the damage dealt or life drained by your Shadow spells by 2%.",
+        "to": []
+      },
+      {
+        "id": 105909,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Wrack",
+        "icon": 460687,
+        "desc": "Tears the target apart from within, inflicting 36 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105905,
+        "tab": 1,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Improved Health Funnel",
+        "icon": 136168,
+        "desc": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
+        "to": []
+      },
+      {
+        "id": 105908,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 3,
+        "name": "Improved Imp",
+        "icon": 136218,
+        "desc": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
+        "to": []
+      },
+      {
+        "id": 105907,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Demonic Embrace",
+        "icon": 136172,
+        "desc": "Increases your total Stamina by 15%.",
+        "to": []
+      },
+      {
+        "id": 105906,
+        "tab": 1,
+        "col": 3,
+        "row": 0,
+        "max": 5,
+        "name": "Unholy Power",
+        "icon": 136206,
+        "desc": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
+        "to": []
+      },
+      {
+        "id": 105902,
+        "tab": 1,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Demonic Aegis",
+        "icon": 136185,
+        "desc": "Increases the effectiveness of your Demon Skin and Demon Armor spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 105904,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Voidwalker",
+        "icon": 136221,
+        "desc": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 105903,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Fel Vitality",
+        "icon": 136150,
+        "desc": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%.",
+        "to": []
+      },
+      {
+        "id": 105899,
+        "tab": 1,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Demonic Energies",
+        "icon": 237564,
+        "desc": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
+        "to": []
+      },
+      {
+        "id": 105901,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Sayaad",
+        "icon": 4352493,
+        "desc": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
+        "to": []
+      },
+      {
+        "id": 105900,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Demonic Sacrifice",
+        "icon": 136184,
+        "desc": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hours. The effect is canceled if any Demon is summoned.\n\nImp: Increases your Shadow damage by 15%.\n\nVoidwalker: Restores 2% of your total Mana every 4 sec.\n\nSuccubus/Incubus: Increases your Fire damage by 15%.\n\nFelhunter: Restores 3% of your total Health every 4 sec.",
+        "to": [
+          105892
+        ]
+      },
+      {
+        "id": 105898,
+        "tab": 1,
+        "col": 2,
+        "row": 2,
+        "max": 2,
+        "name": "Master Summoner",
+        "icon": 136164,
+        "desc": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
+        "to": [
+          105895
+        ]
+      },
+      {
+        "id": 105897,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 2,
+        "name": "Decimation",
+        "icon": 135808,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105895,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Fel Domination",
+        "icon": 136082,
+        "desc": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
+        "to": []
+      },
+      {
+        "id": 105896,
+        "tab": 1,
+        "col": 3,
+        "row": 3,
+        "max": 3,
+        "name": "Demonic Brand",
+        "icon": 4226151,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105894,
+        "tab": 1,
+        "col": 0,
+        "row": 4,
+        "max": 3,
+        "name": "Improved Felhunter",
+        "icon": 136217,
+        "desc": "Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by 30%, and reduces the cooldown of its Spell Lock by 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105892,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Soul Link",
+        "icon": 136160,
+        "desc": "When active, 30% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter Demon instead. In addition, both the Demon and the master will inflict 3% more damage. Lasts as long as the Demon is active.",
+        "to": [
+          105890
+        ]
+      },
+      {
+        "id": 105893,
+        "tab": 1,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Demonic Knowledge",
+        "icon": 136165,
+        "desc": "Increases your spell damage and your Demon pet's spell damage by up to 100% of your level while you have a summoned Demon pet active.",
+        "to": []
+      },
+      {
+        "id": 105891,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Master Demonologist",
+        "icon": 136203,
+        "desc": "Grants both the Warlock and the summoned demon an effect as long as that demon is active.\n\nImp - Increases Fire damage done by 10%.\n\nVoidwalker - Reduces Physical damage taken by 10%.\n\nSuccubus/Incubus - Increases Shadow damage done by 10%.\n\nFelhunter - Reduces Magic damage taken by 10%.",
+        "to": []
+      },
+      {
+        "id": 105890,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Demonic Pact",
+        "icon": 5927650,
+        "desc": "Your Demonic Sacrifice effect is no longer cancelled by summoning a different Demon pet. Resummoning the sacrificed pet will still cancel the effect.\n",
+        "to": []
+      },
+      {
+        "id": 105881,
+        "tab": 2,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Destructive Reach",
+        "icon": 136133,
+        "desc": "Increases the range of your damaging spells by 20%.",
+        "to": []
+      },
+      {
+        "id": 105889,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Improved Shadow Bolt",
+        "icon": 136197,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105888,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Bane",
+        "icon": 136146,
+        "desc": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
+        "to": []
+      },
+      {
+        "id": 105885,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Molten Skin",
+        "icon": 132221,
+        "desc": "Reduces all damage taken by 10%.",
+        "to": []
+      },
+      {
+        "id": 105887,
+        "tab": 2,
+        "col": 1,
+        "row": 1,
+        "max": 3,
+        "name": "Cataclysm",
+        "icon": 135831,
+        "desc": "Reduces the Mana cost of your Destruction spells by 10%.",
+        "to": []
+      },
+      {
+        "id": 105886,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Aftermath",
+        "icon": 135805,
+        "desc": "Increases the initial damage of your Immolate spell by 50% and your Conflagrate spell has a 100% chance to Daze the target, reducing the target's movement speed by 50% for 5 sec.",
+        "to": []
+      },
+      {
+        "id": 105883,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 5,
+        "name": "Ruin",
+        "icon": 136207,
+        "desc": "Increases the critical strike damage bonus of your Destruction spells by 100%.",
+        "to": []
+      },
+      {
+        "id": 105884,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 1,
+        "name": "Shadowburn",
+        "icon": 136191,
+        "desc": "Instantly blasts the target for 62 to 70 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+        "to": []
+      },
+      {
+        "id": 105882,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 3,
+        "name": "Intensity",
+        "icon": 135819,
+        "desc": "Gives you a 70% chance to resist interruption caused by damage while casting or channeling any Destruction spell.",
+        "to": [
+          105878
+        ]
+      },
+      {
+        "id": 105879,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 3,
+        "name": "Agonizing Flames",
+        "icon": 135827,
+        "desc": "Increases the critical strike chance of your Searing Pain spell by 10% and the damage done by all your Destruction spells by 10%.",
+        "to": []
+      },
+      {
+        "id": 105880,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 1,
+        "name": "Conflagrate",
+        "icon": 135807,
+        "desc": "Ignites a target that is already afflicted by your Immolate spell, dealing 84 to 106 Fire damage and consuming your Immolate effect.",
+        "to": [
+          105877
+        ]
+      },
+      {
+        "id": 105878,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Pyroclasm",
+        "icon": 135830,
+        "desc": "Gives your Soul Fire spell a 26% chance to Stun the target for 3 sec, and your Rain of Fire and Hellfire spells a 26% chance over their duration to Stun targets they damage for 3 sec.",
+        "to": []
+      },
+      {
+        "id": 105876,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Bane of Havoc",
+        "icon": 460695,
+        "desc": "Afflicts the target for 5 min, causing 15% of all damage done by the Warlock to other targets to also be dealt to the cursed target. Bane of Havoc is limited to 1 target, and only one Bane per Warlock can be active on any one target.",
+        "to": [
+          105874
+        ]
+      },
+      {
+        "id": 105877,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Fire and Brimstone",
+        "icon": 135821,
+        "desc": "Increases the critical strike chance of your Conflagrate spell by 25%.",
+        "to": []
+      },
+      {
+        "id": 105875,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Shadow and Flame",
+        "icon": 135823,
+        "desc": "Hitting an enemy with Conflagrate increases all Shadow damage you deal by 10% for 20 sec, and hitting an enemy with Shadowburn increases all Fire damage you deal by 10% for 20 sec. In addition, Conflagrate has a 100% chance not to consume Immolate, and Shadowburn has a 100% chance to instantly refund a Soul Shard.",
+        "to": []
+      },
+      {
+        "id": 105874,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Incinerate",
+        "icon": 135789,
+        "desc": "Deals 90 to 104 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+        "to": []
+      }
+    ]
+  },
+  "WARRIOR": {
+    "tree": 1117,
+    "tabs": [
+      "Arms",
+      "Fury",
+      "Protection"
+    ],
+    "icons": [
+      132355,
+      132347,
+      132341
+    ],
+    "nodes": [
+      {
+        "id": 105958,
+        "tab": 0,
+        "col": 0,
+        "row": 0,
+        "max": 3,
+        "name": "Improved Heroic Strike",
+        "icon": 132282,
+        "desc": "Reduces the cost of your Heroic Strike ability by 1 Rage.",
+        "to": []
+      },
+      {
+        "id": 105957,
+        "tab": 0,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Deflection",
+        "icon": 132269,
+        "desc": "Increases your Parry chance by 1%.",
+        "to": []
+      },
+      {
+        "id": 105956,
+        "tab": 0,
+        "col": 2,
+        "row": 0,
+        "max": 3,
+        "name": "Improved Rend",
+        "icon": 132155,
+        "desc": "Increases the Bleed damage done by your Rend ability by 15%.",
+        "to": [
+          105950
+        ]
+      },
+      {
+        "id": 105955,
+        "tab": 0,
+        "col": 0,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Charge",
+        "icon": 132337,
+        "desc": "Increases the Rage generated by your Charge ability by 3.",
+        "to": []
+      },
+      {
+        "id": 105954,
+        "tab": 0,
+        "col": 1,
+        "row": 1,
+        "max": 5,
+        "name": "Improved Tactical Mastery",
+        "icon": 136031,
+        "desc": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
+        "to": [
+          105951
+        ]
+      },
+      {
+        "id": 105952,
+        "tab": 0,
+        "col": 3,
+        "row": 1,
+        "max": 2,
+        "name": "Improved Overpower",
+        "icon": 135275,
+        "desc": "Increases the critical strike chance of your Overpower ability by 25%.",
+        "to": []
+      },
+      {
+        "id": 105951,
+        "tab": 0,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Anger Management",
+        "icon": 135881,
+        "desc": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
+        "to": []
+      },
+      {
+        "id": 105950,
+        "tab": 0,
+        "col": 2,
+        "row": 2,
+        "max": 3,
+        "name": "Deep Wounds",
+        "icon": 132090,
+        "desc": "",
+        "to": [
+          105947
+        ]
+      },
+      {
+        "id": 105949,
+        "tab": 0,
+        "col": 0,
+        "row": 3,
+        "max": 1,
+        "name": "Spearing Strike",
+        "icon": 135124,
+        "desc": "A brutal attack that deals 40% weapon damage, plus an additional 80% weapon damage against Giants, Dragonkin, and mounted targets.",
+        "to": []
+      },
+      {
+        "id": 105948,
+        "tab": 0,
+        "col": 1,
+        "row": 3,
+        "max": 3,
+        "name": "Two-Handed Weapon Specialization",
+        "icon": 132400,
+        "desc": "Increases the damage you deal with two-handed melee weapons by 1%.",
+        "to": []
+      },
+      {
+        "id": 105947,
+        "tab": 0,
+        "col": 2,
+        "row": 3,
+        "max": 2,
+        "name": "Impale",
+        "icon": 132312,
+        "desc": "Increases the critical strike damage bonus of your abilities by 10%.",
+        "to": []
+      },
+      {
+        "id": 110524,
+        "tab": 0,
+        "col": 0,
+        "row": 4,
+        "max": 5,
+        "name": "Bloodthrill",
+        "icon": 135271,
+        "desc": "Your Main Hand melee attacks against enemies afflicted by your Rend have a 15% chance to allow the use of your Overpower ability on the target. Lasts 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105945,
+        "tab": 0,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Sweeping Strikes",
+        "icon": 132306,
+        "desc": "Your next 5 melee attacks strike an additional nearby opponent.",
+        "to": [
+          105941
+        ]
+      },
+      {
+        "id": 105944,
+        "tab": 0,
+        "col": 2,
+        "row": 4,
+        "max": 5,
+        "name": "Weaponmaster",
+        "icon": 1085608,
+        "desc": "Gives your melee weapon attacks a benefit depending on the weapon.\n\n    |CFFFFFFFFAxe/Polearm:|R Increases your\n    critical strike chance by 5%.\n\n    |CFFFFFFFFMace/Staff:|R Your attacks ignore\n    15% of your target's armor.\n\n    |CFFFFFFFFSword:|R Your successful melee \n    attacks have a 5% chance to \n    trigger an extra attack on the \n    target.",
+        "to": []
+      },
+      {
+        "id": 110858,
+        "tab": 0,
+        "col": 0,
+        "row": 5,
+        "max": 2,
+        "name": "Improved Slam",
+        "icon": 132340,
+        "desc": "Reduces the global cooldown and cast time of your Slam ability by 0.5.2 sec. In addition, Slam no longer interrupts or delays your melee swing and Slam's cooldown is reduced by 3.1 sec.",
+        "to": []
+      },
+      {
+        "id": 105942,
+        "tab": 0,
+        "col": 2,
+        "row": 5,
+        "max": 3,
+        "name": "Improved Hamstring",
+        "icon": 132316,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105941,
+        "tab": 0,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Mortal Strike",
+        "icon": 132355,
+        "desc": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+        "to": []
+      },
+      {
+        "id": 105938,
+        "tab": 1,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Booming Voice",
+        "icon": 136075,
+        "desc": "Increases the radius of your Battle Shout and Demoralizing Shout abilities by 50%.",
+        "to": []
+      },
+      {
+        "id": 105939,
+        "tab": 1,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Cruelty",
+        "icon": 132292,
+        "desc": "Improves your chance to get a critical strike with melee attacks by 5%.",
+        "to": []
+      },
+      {
+        "id": 110857,
+        "tab": 1,
+        "col": 1,
+        "row": 1,
+        "max": 5,
+        "name": "Talent",
+        "icon": 134400,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105937,
+        "tab": 1,
+        "col": 2,
+        "row": 1,
+        "max": 5,
+        "name": "Unbridled Wrath",
+        "icon": 136097,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105953,
+        "tab": 1,
+        "col": 0,
+        "row": 2,
+        "max": 3,
+        "name": "Talent",
+        "icon": 134400,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105935,
+        "tab": 1,
+        "col": 1,
+        "row": 2,
+        "max": 1,
+        "name": "Piercing Howl",
+        "icon": 136147,
+        "desc": "Causes all nearby enemies to be Dazed, reducing movement speed by 50% for 6 sec.",
+        "to": []
+      },
+      {
+        "id": 105934,
+        "tab": 1,
+        "col": 2,
+        "row": 2,
+        "max": 3,
+        "name": "Blood Craze",
+        "icon": 136218,
+        "desc": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike, dealing damage with Bloodthirst, or suffering more than 20% of your maximum Health from a single attack.",
+        "to": []
+      },
+      {
+        "id": 105933,
+        "tab": 1,
+        "col": 0,
+        "row": 3,
+        "max": 5,
+        "name": "Dual Wield Specialization",
+        "icon": 132147,
+        "desc": "Increases your off-hand weapon damage by 5% and chance to hit with off-hand attacks by 10%.",
+        "to": []
+      },
+      {
+        "id": 105977,
+        "tab": 1,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Raging Blows",
+        "icon": 132369,
+        "desc": "Causes your Whirlwind to also strike with your Off Hand weapon, and reduces the Rage cost of your Cleave ability by 2.\n",
+        "to": []
+      },
+      {
+        "id": 105931,
+        "tab": 1,
+        "col": 2,
+        "row": 3,
+        "max": 5,
+        "name": "Enrage",
+        "icon": 136224,
+        "desc": "",
+        "to": [
+          113569
+        ]
+      },
+      {
+        "id": 105932,
+        "tab": 1,
+        "col": 3,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Execute",
+        "icon": 135358,
+        "desc": "Reduces the Rage cost of your Execute ability by 5.",
+        "to": []
+      },
+      {
+        "id": 105978,
+        "tab": 1,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Berserker Rage",
+        "icon": 136009,
+        "desc": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
+        "to": []
+      },
+      {
+        "id": 105927,
+        "tab": 1,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Death Wish",
+        "icon": 136146,
+        "desc": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
+        "to": [
+          105928
+        ]
+      },
+      {
+        "id": 105926,
+        "tab": 1,
+        "col": 3,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Intercept",
+        "icon": 132307,
+        "desc": "Reduces the cooldown of your Intercept ability by 10 sec.",
+        "to": []
+      },
+      {
+        "id": 105928,
+        "tab": 1,
+        "col": 1,
+        "row": 5,
+        "max": 5,
+        "name": "Flurry",
+        "icon": 132152,
+        "desc": "Increases your melee attack speed by 1% for your next 3 swings after dealing a melee critical strike.",
+        "to": []
+      },
+      {
+        "id": 113569,
+        "tab": 1,
+        "col": 2,
+        "row": 5,
+        "max": 2,
+        "name": "Talent",
+        "icon": 134400,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105930,
+        "tab": 1,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Bloodthirst",
+        "icon": 136012,
+        "desc": "Instantly attack the target causing damage equal to 35% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
+        "to": []
+      },
+      {
+        "id": 105974,
+        "tab": 2,
+        "col": 0,
+        "row": 0,
+        "max": 2,
+        "name": "Improved Bloodrage",
+        "icon": 132277,
+        "desc": "Increases all the Rage generated by your Bloodrage ability by 50%.",
+        "to": []
+      },
+      {
+        "id": 105976,
+        "tab": 2,
+        "col": 1,
+        "row": 0,
+        "max": 5,
+        "name": "Shield Specialization",
+        "icon": 134952,
+        "desc": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
+        "to": [
+          105971
+        ]
+      },
+      {
+        "id": 113570,
+        "tab": 2,
+        "col": 2,
+        "row": 0,
+        "max": 5,
+        "name": "Iron Will",
+        "icon": 135995,
+        "desc": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
+        "to": []
+      },
+      {
+        "id": 105975,
+        "tab": 2,
+        "col": 0,
+        "row": 1,
+        "max": 5,
+        "name": "Anticipation",
+        "icon": 136056,
+        "desc": "Increases your Defense Skill by 20.",
+        "to": []
+      },
+      {
+        "id": 105969,
+        "tab": 2,
+        "col": 2,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Revenge",
+        "icon": 132353,
+        "desc": "Increases damage dealt by your Revenge ability by 60%.",
+        "to": []
+      },
+      {
+        "id": 105972,
+        "tab": 2,
+        "col": 3,
+        "row": 1,
+        "max": 3,
+        "name": "Improved Thunder Clap",
+        "icon": 132326,
+        "desc": "Reduces the Rage cost of your Thunder Clap ability by 6.",
+        "to": []
+      },
+      {
+        "id": 105970,
+        "tab": 2,
+        "col": 0,
+        "row": 2,
+        "max": 1,
+        "name": "Last Stand",
+        "icon": 135871,
+        "desc": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
+        "to": []
+      },
+      {
+        "id": 105971,
+        "tab": 2,
+        "col": 1,
+        "row": 2,
+        "max": 2,
+        "name": "Master of Defense",
+        "icon": 132359,
+        "desc": "",
+        "to": []
+      },
+      {
+        "id": 105967,
+        "tab": 2,
+        "col": 2,
+        "row": 2,
+        "max": 3,
+        "name": "Improved Disarm",
+        "icon": 132343,
+        "desc": "Reduces the cooldown of your Disarm ability by 20 secs.",
+        "to": []
+      },
+      {
+        "id": 110856,
+        "tab": 2,
+        "col": 3,
+        "row": 2,
+        "max": 3,
+        "name": "Defiance",
+        "icon": 132347,
+        "desc": "Increases all threat generated in Defensive stance by an additional 15% while a shield is equipped.",
+        "to": []
+      },
+      {
+        "id": 105968,
+        "tab": 2,
+        "col": 0,
+        "row": 3,
+        "max": 3,
+        "name": "Improved Sunder Armor",
+        "icon": 132363,
+        "desc": "Reduces the Rage cost of your Sunder Armor ability by 3.",
+        "to": []
+      },
+      {
+        "id": 105966,
+        "tab": 2,
+        "col": 1,
+        "row": 3,
+        "max": 1,
+        "name": "Vanguard",
+        "icon": 4667427,
+        "desc": "Your Charge ability is now usable while in Defensive Stance.",
+        "to": []
+      },
+      {
+        "id": 105963,
+        "tab": 2,
+        "col": 2,
+        "row": 3,
+        "max": 2,
+        "name": "Improved Shield Bash",
+        "icon": 132357,
+        "desc": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
+        "to": []
+      },
+      {
+        "id": 105964,
+        "tab": 2,
+        "col": 0,
+        "row": 4,
+        "max": 2,
+        "name": "Improved Shield Wall",
+        "icon": 132362,
+        "desc": "Reduces the cooldown of your Shield Wall ability by 11.1 min.",
+        "to": []
+      },
+      {
+        "id": 105965,
+        "tab": 2,
+        "col": 1,
+        "row": 4,
+        "max": 1,
+        "name": "Concussion Blow",
+        "icon": 132325,
+        "desc": "Stuns the target for 5 sec.",
+        "to": [
+          105959
+        ]
+      },
+      {
+        "id": 105961,
+        "tab": 2,
+        "col": 2,
+        "row": 4,
+        "max": 3,
+        "name": "Focused Rage",
+        "icon": 132345,
+        "desc": "Reduces the Rage cost of your offensive abilities by 3.",
+        "to": []
+      },
+      {
+        "id": 105962,
+        "tab": 2,
+        "col": 2,
+        "row": 5,
+        "max": 5,
+        "name": "Bastion",
+        "icon": 134950,
+        "desc": "Increases all damage you deal by 10% while a shield is equipped.",
+        "to": []
+      },
+      {
+        "id": 105959,
+        "tab": 2,
+        "col": 1,
+        "row": 6,
+        "max": 1,
+        "name": "Shield Slam",
+        "icon": 134951,
+        "desc": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
+        "to": []
+      }
+    ]
+  }
+}

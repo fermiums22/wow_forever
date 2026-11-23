@@ -1,0 +1,3333 @@
+{
+  "winner": 1,
+  "outcome": "victory",
+  "duration": 118,
+  "units": [
+    {
+      "class": "WARLOCK",
+      "spec": 1,
+      "hp": 0,
+      "maxHp": 2201.5863355249166,
+      "mana": 3.15625,
+      "petHp": 0,
+      "damage": 3316.0487125273826,
+      "healing": 2152.01291994838,
+      "absorbed": 0,
+      "casts": 39,
+      "interrupts": 0,
+      "ccSeconds": 15.5,
+      "manaSpent": 3165
+    },
+    {
+      "class": "PALADIN",
+      "spec": 2,
+      "hp": 710.5940545020583,
+      "maxHp": 2221.242767029442,
+      "mana": 38.1875,
+      "petHp": 0,
+      "damage": 4353.599255473296,
+      "healing": 1805.3999999999999,
+      "absorbed": 0,
+      "casts": 29,
+      "interrupts": 0,
+      "ccSeconds": 11.25,
+      "manaSpent": 2680
+    }
+  ],
+  "log": [
+    {
+      "t": 0,
+      "actor": 1,
+      "type": "cast",
+      "name": "Repentance",
+      "duration": 0,
+      "distance": 20
+    },
+    {
+      "t": 0,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Repentance"
+    },
+    {
+      "t": 0,
+      "actor": 1,
+      "type": "cc",
+      "name": "Repentance",
+      "duration": 6
+    },
+    {
+      "t": 0.5,
+      "actor": 0,
+      "type": "trinket",
+      "name": "PvP trinket"
+    },
+    {
+      "t": 0.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Corruption",
+      "duration": 0,
+      "distance": 18.3
+    },
+    {
+      "t": 0.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Corruption"
+    },
+    {
+      "t": 1.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 18.3
+    },
+    {
+      "t": 1.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 2,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 2.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Corruption",
+      "duration": 0,
+      "distance": 18.3
+    },
+    {
+      "t": 2.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Corruption"
+    },
+    {
+      "t": 3.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 18.3
+    },
+    {
+      "t": 3.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 3.5,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 69.4
+    },
+    {
+      "t": 3.5,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 161.9
+    },
+    {
+      "t": 4,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 4,
+      "actor": 0,
+      "type": "cast",
+      "name": "Curse of Agony",
+      "duration": 0,
+      "distance": 18.3
+    },
+    {
+      "t": 4,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Curse of Agony"
+    },
+    {
+      "t": 5.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 5.75,
+      "actor": 0,
+      "type": "cast",
+      "name": "Fear",
+      "duration": 1.5,
+      "distance": 18.3
+    },
+    {
+      "t": 6,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 7,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 7,
+      "actor": 1,
+      "type": "cast",
+      "name": "Hammer of Justice",
+      "duration": 0,
+      "distance": 9.5
+    },
+    {
+      "t": 7,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Hammer of Justice"
+    },
+    {
+      "t": 7,
+      "actor": 1,
+      "type": "cc",
+      "name": "Hammer of Justice",
+      "duration": 5
+    },
+    {
+      "t": 7.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 7.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 8,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 8.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 8.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 8.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 8.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Crusader Strike",
+      "amount": 50.8
+    },
+    {
+      "t": 8.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 118.6
+    },
+    {
+      "t": 9.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 9.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 10,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 10,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 10.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 10.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 11.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 11.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 12,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 12,
+      "actor": 0,
+      "type": "cast",
+      "name": "Corruption",
+      "duration": 0,
+      "distance": 4.3
+    },
+    {
+      "t": 12,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Corruption"
+    },
+    {
+      "t": 12.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 4.3
+    },
+    {
+      "t": 12.25,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 12.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 69.4
+    },
+    {
+      "t": 12.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 161.9
+    },
+    {
+      "t": 13,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 13.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 13.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 13.75,
+      "actor": 0,
+      "type": "cast",
+      "name": "Shadow Bolt",
+      "duration": 2.5,
+      "distance": 4.3
+    },
+    {
+      "t": 14,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 14.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 14.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 14.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Crusader Strike",
+      "amount": 50.8
+    },
+    {
+      "t": 14.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 118.6
+    },
+    {
+      "t": 14.75,
+      "actor": 0,
+      "type": "cc",
+      "name": "Seduction",
+      "duration": 6
+    },
+    {
+      "t": 15,
+      "actor": 1,
+      "type": "cc_break",
+      "name": "Seduction"
+    },
+    {
+      "t": 15,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 15.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 15.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 16,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 16.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Shadow Bolt"
+    },
+    {
+      "t": 16.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Shadow Bolt",
+      "target": 1,
+      "amount": 149.3
+    },
+    {
+      "t": 16.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 17.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 17.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 18,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 18.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 18.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 112
+    },
+    {
+      "t": 18.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 112
+    },
+    {
+      "t": 18.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Shadow Bolt",
+      "duration": 2.5,
+      "distance": 2.5
+    },
+    {
+      "t": 18.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 18.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 19.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 19.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 20,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 20.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 20.25,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 20.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 69.4
+    },
+    {
+      "t": 20.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 161.9
+    },
+    {
+      "t": 20.75,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Shadow Bolt"
+    },
+    {
+      "t": 20.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Shadow Bolt",
+      "target": 1,
+      "amount": 149.3
+    },
+    {
+      "t": 20.75,
+      "actor": 0,
+      "type": "cast",
+      "name": "Curse of Agony",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 20.75,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Curse of Agony"
+    },
+    {
+      "t": 21,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 21.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 21.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 22,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 22,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 4.3
+    },
+    {
+      "t": 22,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 22,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Crusader Strike",
+      "amount": 50.8
+    },
+    {
+      "t": 22,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 118.6
+    },
+    {
+      "t": 22.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Fear",
+      "duration": 1.5,
+      "distance": 4.3
+    },
+    {
+      "t": 23.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 23.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 23.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 24,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 24,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Fear"
+    },
+    {
+      "t": 24,
+      "actor": 0,
+      "type": "cc",
+      "name": "Fear",
+      "duration": 7
+    },
+    {
+      "t": 24,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 24.5,
+      "actor": 1,
+      "type": "trinket",
+      "name": "PvP trinket"
+    },
+    {
+      "t": 24.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 25.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 27.5
+    },
+    {
+      "t": 25.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 64.3
+    },
+    {
+      "t": 26,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 26.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 26.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 26.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 26.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 26.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Holy Light",
+      "duration": 2.5,
+      "distance": 2.5
+    },
+    {
+      "t": 26.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 27,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 27.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 27.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 28,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 28.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 28.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 28.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 28.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 29,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Holy Light"
+    },
+    {
+      "t": 29,
+      "actor": 1,
+      "type": "heal",
+      "name": "Holy Light",
+      "amount": 601.8
+    },
+    {
+      "t": 29,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 29,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 29.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 29.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 29.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 30,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 30.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 30.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 30.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 30.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Corruption",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 30.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Corruption"
+    },
+    {
+      "t": 30.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 4.3
+    },
+    {
+      "t": 30.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 30.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 104.1
+    },
+    {
+      "t": 30.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 242.9
+    },
+    {
+      "t": 31.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 27.5
+    },
+    {
+      "t": 31.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 64.3
+    },
+    {
+      "t": 32,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 32.8
+    },
+    {
+      "t": 32.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 32.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 32.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 32.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 33.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 33.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 33.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 34,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 34.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 34.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 34.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 34.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 35.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 36,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 36.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 36.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 112
+    },
+    {
+      "t": 36.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 112
+    },
+    {
+      "t": 36.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 36.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Holy Light",
+      "duration": 2.5,
+      "distance": 2.5
+    },
+    {
+      "t": 36.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 37.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 37.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 38,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 38.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 38.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 38.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 38.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 38.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Curse of Agony",
+      "target": 1,
+      "amount": 23.1
+    },
+    {
+      "t": 38.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Holy Light"
+    },
+    {
+      "t": 38.75,
+      "actor": 1,
+      "type": "heal",
+      "name": "Holy Light",
+      "amount": 601.8
+    },
+    {
+      "t": 38.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 38.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 39.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 39.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 39.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 40,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 40.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 40.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 40.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 40.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Fear",
+      "duration": 1.5,
+      "distance": 2.5
+    },
+    {
+      "t": 40.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 40.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 40.5,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 69.4
+    },
+    {
+      "t": 40.5,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 161.9
+    },
+    {
+      "t": 41.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 41.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 41.75,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Fear"
+    },
+    {
+      "t": 41.75,
+      "actor": 0,
+      "type": "cc",
+      "name": "Fear",
+      "duration": 3.5
+    },
+    {
+      "t": 42,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 42.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 44,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 45.25,
+      "actor": 0,
+      "type": "cc",
+      "name": "Seduction",
+      "duration": 6
+    },
+    {
+      "t": 45.5,
+      "actor": 1,
+      "type": "cc_break",
+      "name": "Seduction"
+    },
+    {
+      "t": 45.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Corruption",
+      "target": 1,
+      "amount": 25.8
+    },
+    {
+      "t": 45.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 21.8
+    },
+    {
+      "t": 46.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 13
+    },
+    {
+      "t": 46.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 47.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 47.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 47.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 47.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 7.8
+    },
+    {
+      "t": 48,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 48,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 48.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 48.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 48.5,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 69.4
+    },
+    {
+      "t": 48.5,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 161.9
+    },
+    {
+      "t": 49.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 49.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 49.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 49.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 50,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 50,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 50,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 32.8
+    },
+    {
+      "t": 50.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 50.25,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 50.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Crusader Strike",
+      "amount": 76.3
+    },
+    {
+      "t": 50.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 177.9
+    },
+    {
+      "t": 51.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 51.5,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 51.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 51.5,
+      "actor": 0,
+      "type": "cast",
+      "name": "Healthstone",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 51.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Healthstone"
+    },
+    {
+      "t": 51.5,
+      "actor": 0,
+      "type": "heal",
+      "name": "Healthstone",
+      "amount": 472
+    },
+    {
+      "t": 52,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 52,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 52,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 52,
+      "actor": 1,
+      "type": "cast",
+      "name": "Holy Light",
+      "duration": 2.5,
+      "distance": 4.3
+    },
+    {
+      "t": 53.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 13
+    },
+    {
+      "t": 54,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 54.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Holy Light"
+    },
+    {
+      "t": 54.5,
+      "actor": 1,
+      "type": "heal",
+      "name": "Holy Light",
+      "amount": 601.8
+    },
+    {
+      "t": 55.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 55.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 55.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 55.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Corruption",
+      "duration": 0,
+      "distance": 7.8
+    },
+    {
+      "t": 55.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Corruption"
+    },
+    {
+      "t": 55.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Cleanse",
+      "duration": 0,
+      "distance": 7.8
+    },
+    {
+      "t": 55.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Cleanse"
+    },
+    {
+      "t": 56,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 57,
+      "actor": 0,
+      "type": "cast",
+      "name": "Fear",
+      "duration": 1.5,
+      "distance": 7.8
+    },
+    {
+      "t": 57.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Judgement",
+      "duration": 0,
+      "distance": 6
+    },
+    {
+      "t": 57.25,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Judgement"
+    },
+    {
+      "t": 57.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Judgement",
+      "amount": 69.4
+    },
+    {
+      "t": 57.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Judgement",
+      "target": 0,
+      "amount": 161.9
+    },
+    {
+      "t": 57.5,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 27.5
+    },
+    {
+      "t": 57.5,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 64.3
+    },
+    {
+      "t": 58,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 58.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Fear"
+    },
+    {
+      "t": 58.5,
+      "actor": 0,
+      "type": "cc",
+      "name": "Fear",
+      "duration": 1.75
+    },
+    {
+      "t": 60,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 60.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 13
+    },
+    {
+      "t": 60.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Repentance",
+      "duration": 0,
+      "distance": 13
+    },
+    {
+      "t": 60.25,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Repentance"
+    },
+    {
+      "t": 60.25,
+      "actor": 1,
+      "type": "cc",
+      "name": "Repentance",
+      "duration": 6
+    },
+    {
+      "t": 64,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 66.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 66.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 66.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 66.75,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 66.75,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 66.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Crusader Strike",
+      "amount": 50.8
+    },
+    {
+      "t": 66.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 118.6
+    },
+    {
+      "t": 68,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 68.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 68.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 68.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 68.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 68.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 68.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 70,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 70.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 70.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 70.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 70.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 70.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 70.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 72,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 72.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 72.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 72.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 72.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 112
+    },
+    {
+      "t": 72.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 112
+    },
+    {
+      "t": 72.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 74,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 74.25,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 74.25,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 74.25,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 74.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Fear",
+      "duration": 1.5,
+      "distance": 2.5
+    },
+    {
+      "t": 74.25,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 74.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 75.25,
+      "actor": 0,
+      "type": "cc",
+      "name": "Seduction",
+      "duration": 6
+    },
+    {
+      "t": 75.75,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Fear"
+    },
+    {
+      "t": 75.75,
+      "actor": 0,
+      "type": "dr_immune",
+      "name": "Fear"
+    },
+    {
+      "t": 81.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 21.8
+    },
+    {
+      "t": 82,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 32.8
+    },
+    {
+      "t": 83,
+      "actor": 1,
+      "type": "cast",
+      "name": "Hammer of Justice",
+      "duration": 0,
+      "distance": 9.5
+    },
+    {
+      "t": 83,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Hammer of Justice"
+    },
+    {
+      "t": 83,
+      "actor": 1,
+      "type": "cc",
+      "name": "Hammer of Justice",
+      "duration": 5
+    },
+    {
+      "t": 83.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 83.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 84,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 85.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 85.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 86,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 87.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 18.4
+    },
+    {
+      "t": 87.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 42.8
+    },
+    {
+      "t": 88,
+      "actor": 0,
+      "type": "damage",
+      "name": "Pet attack",
+      "target": 1,
+      "amount": 21.8
+    },
+    {
+      "t": 88,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 89.75,
+      "actor": 0,
+      "type": "pet_transfer",
+      "name": "Auto attack",
+      "amount": 15.1
+    },
+    {
+      "t": 89.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 76.7
+    },
+    {
+      "t": 90,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 90,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 90,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 90,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 2.5
+    },
+    {
+      "t": 91.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 92,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 92,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 74.7
+    },
+    {
+      "t": 92,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 74.7
+    },
+    {
+      "t": 92,
+      "actor": 0,
+      "type": "cast",
+      "name": "Fear",
+      "duration": 1.5,
+      "distance": 2.5
+    },
+    {
+      "t": 93.5,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Fear"
+    },
+    {
+      "t": 93.5,
+      "actor": 0,
+      "type": "dr_immune",
+      "name": "Fear"
+    },
+    {
+      "t": 93.75,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 93.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 95.25,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 2.5
+    },
+    {
+      "t": 95.25,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 95.25,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 169.5
+    },
+    {
+      "t": 95.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 95.75,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 95.75,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 112
+    },
+    {
+      "t": 95.75,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 112
+    },
+    {
+      "t": 97.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 99.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 103.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 105,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 105.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 107,
+      "actor": 0,
+      "type": "resolve",
+      "name": "Drain Life"
+    },
+    {
+      "t": 107,
+      "actor": 0,
+      "type": "damage",
+      "name": "Drain Life",
+      "target": 1,
+      "amount": 112
+    },
+    {
+      "t": 107,
+      "actor": 0,
+      "type": "heal",
+      "name": "Drain Life",
+      "amount": 112
+    },
+    {
+      "t": 107.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 109.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 110.5,
+      "actor": 1,
+      "type": "cast",
+      "name": "Crusader Strike",
+      "duration": 0,
+      "distance": 4.3
+    },
+    {
+      "t": 110.5,
+      "actor": 1,
+      "type": "resolve",
+      "name": "Crusader Strike"
+    },
+    {
+      "t": 110.5,
+      "actor": 1,
+      "type": "damage",
+      "name": "Crusader Strike",
+      "target": 0,
+      "amount": 169.5
+    },
+    {
+      "t": 111.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 113.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 115.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 61.2
+    },
+    {
+      "t": 117.25,
+      "actor": 0,
+      "type": "cast",
+      "name": "Drain Life",
+      "duration": 2,
+      "distance": 4.3
+    },
+    {
+      "t": 117.75,
+      "actor": 1,
+      "type": "damage",
+      "name": "Auto attack",
+      "target": 0,
+      "amount": 30.4
+    }
+  ],
+  "curve": [
+    [
+      0,
+      2201.5863355249166,
+      2221.242767029442,
+      20
+    ],
+    [
+      1,
+      2201.5863355249166,
+      2221.242767029442,
+      18.25
+    ],
+    [
+      2,
+      2201.5863355249166,
+      2199.405848611544,
+      18.25
+    ],
+    [
+      3,
+      2201.5863355249166,
+      2199.405848611544,
+      18.25
+    ],
+    [
+      4,
+      2039.67931559535,
+      2177.5689301936463,
+      18.25
+    ],
+    [
+      5,
+      2039.67931559535,
+      2177.5689301936463,
+      18.25
+    ],
+    [
+      6,
+      2039.67931559535,
+      2129.937874014925,
+      16.5
+    ],
+    [
+      7,
+      2039.67931559535,
+      2106.8589086499774,
+      9.5
+    ],
+    [
+      8,
+      1996.8436007943733,
+      2085.0219902320796,
+      2.5
+    ],
+    [
+      9,
+      1878.2216213455142,
+      2059.227852471256,
+      2.5
+    ],
+    [
+      10,
+      1835.3859065445372,
+      2014.3119686884108,
+      2.5
+    ],
+    [
+      11,
+      1835.3859065445372,
+      2014.3119686884108,
+      2.5
+    ],
+    [
+      12,
+      1792.5501917435604,
+      1992.475050270513,
+      4.25
+    ],
+    [
+      13,
+      1630.6431718139938,
+      1969.3960849055657,
+      4.25
+    ],
+    [
+      14,
+      1587.807457013017,
+      1947.5591664876679,
+      2.5
+    ],
+    [
+      15,
+      1469.185477564158,
+      1921.7650287268443,
+      2.5
+    ],
+    [
+      16,
+      1426.349762763181,
+      1898.686063361897,
+      2.5
+    ],
+    [
+      17,
+      1426.349762763181,
+      1749.3515815887076,
+      2.5
+    ],
+    [
+      18,
+      1383.5140479622041,
+      1723.557443827884,
+      2.5
+    ],
+    [
+      19,
+      1495.514909292096,
+      1611.5565824979922,
+      2.5
+    ],
+    [
+      20,
+      1452.6791944911192,
+      1589.7196640800944,
+      2.5
+    ],
+    [
+      21,
+      1290.7721745615527,
+      1414.5910445460815,
+      4.25
+    ],
+    [
+      22,
+      1129.3144803117168,
+      1392.7541261281838,
+      4.25
+    ],
+    [
+      23,
+      1129.3144803117168,
+      1392.7541261281838,
+      2.5
+    ],
+    [
+      24,
+      1086.4787655107398,
+      1322.044104584515,
+      2.5
+    ],
+    [
+      25,
+      1086.4787655107398,
+      1322.044104584515,
+      2.5
+    ],
+    [
+      26,
+      1022.2251933092743,
+      1300.2071861666172,
+      2.5
+    ],
+    [
+      27,
+      1096.892434195869,
+      1176.6668421542515,
+      2.5
+    ],
+    [
+      28,
+      1054.0567193948923,
+      1154.8299237363537,
+      2.5
+    ],
+    [
+      29,
+      1128.723960281487,
+      1681.9626828497592,
+      2.5
+    ],
+    [
+      30,
+      1085.8882454805102,
+      1637.046799066914,
+      2.5
+    ],
+    [
+      31,
+      917.6949564727552,
+      1562.3795581803192,
+      4.25
+    ],
+    [
+      32,
+      853.4413842712897,
+      1529.6241805534728,
+      4.25
+    ],
+    [
+      33,
+      853.4413842712897,
+      1506.5452151885254,
+      2.5
+    ],
+    [
+      34,
+      810.6056694703128,
+      1458.914159009804,
+      2.5
+    ],
+    [
+      35,
+      885.2729103569075,
+      1384.2469181232095,
+      2.5
+    ],
+    [
+      36,
+      885.2729103569075,
+      1339.3310343403643,
+      2.5
+    ],
+    [
+      37,
+      997.2737716867994,
+      1201.5360352496489,
+      2.5
+    ],
+    [
+      38,
+      954.4380568858224,
+      1179.699116831751,
+      2.5
+    ],
+    [
+      39,
+      1029.105297772417,
+      1683.7529105802091,
+      2.5
+    ],
+    [
+      40,
+      986.2695829714402,
+      1636.1218544014878,
+      2.5
+    ],
+    [
+      41,
+      899.0298039284683,
+      1561.454613514893,
+      2.5
+    ],
+    [
+      42,
+      856.1940891274913,
+      1539.6176950969952,
+      4.25
+    ],
+    [
+      43,
+      856.1940891274913,
+      1513.8235573361717,
+      11.25
+    ],
+    [
+      44,
+      856.1940891274913,
+      1491.986638918274,
+      18.25
+    ],
+    [
+      45,
+      856.1940891274913,
+      1491.986638918274,
+      23.5
+    ],
+    [
+      46,
+      856.1940891274913,
+      1466.1925011574504,
+      18.25
+    ],
+    [
+      47,
+      856.1940891274913,
+      1466.1925011574504,
+      11.25
+    ],
+    [
+      48,
+      888.0256152131091,
+      1391.5252602708556,
+      4.25
+    ],
+    [
+      49,
+      726.1185952835424,
+      1391.5252602708556,
+      2.5
+    ],
+    [
+      50,
+      757.9501213691601,
+      1284.1026417574144,
+      2.5
+    ],
+    [
+      51,
+      580.0171521958714,
+      1284.1026417574144,
+      2.5
+    ],
+    [
+      52,
+      1083.8486782814894,
+      1187.5984824529219,
+      4.25
+    ],
+    [
+      53,
+      1083.8486782814894,
+      1187.5984824529219,
+      11.25
+    ],
+    [
+      54,
+      1083.8486782814894,
+      1165.761564035024,
+      13
+    ],
+    [
+      55,
+      1083.8486782814894,
+      1767.561564035024,
+      9.5
+    ],
+    [
+      56,
+      1158.515919168084,
+      1671.0574047305317,
+      7.75
+    ],
+    [
+      57,
+      1158.515919168084,
+      1671.0574047305317,
+      7.75
+    ],
+    [
+      58,
+      932.3553270370521,
+      1649.220486312634,
+      2.5
+    ],
+    [
+      59,
+      932.3553270370521,
+      1649.220486312634,
+      6
+    ],
+    [
+      60,
+      932.3553270370521,
+      1627.3835678947362,
+      13
+    ],
+    [
+      61,
+      932.3553270370521,
+      1627.3835678947362,
+      7.75
+    ],
+    [
+      62,
+      932.3553270370521,
+      1627.3835678947362,
+      2.5
+    ],
+    [
+      63,
+      932.3553270370521,
+      1627.3835678947362,
+      2.5
+    ],
+    [
+      64,
+      932.3553270370521,
+      1605.5466494768384,
+      2.5
+    ],
+    [
+      65,
+      932.3553270370521,
+      1605.5466494768384,
+      2.5
+    ],
+    [
+      66,
+      932.3553270370521,
+      1605.5466494768384,
+      2.5
+    ],
+    [
+      67,
+      770.897632787216,
+      1605.5466494768384,
+      2.5
+    ],
+    [
+      68,
+      770.897632787216,
+      1583.7097310589406,
+      2.5
+    ],
+    [
+      69,
+      802.7291588728338,
+      1509.0424901723459,
+      2.5
+    ],
+    [
+      70,
+      802.7291588728338,
+      1487.205571754448,
+      2.5
+    ],
+    [
+      71,
+      834.5606849584515,
+      1412.5383308678533,
+      2.5
+    ],
+    [
+      72,
+      834.5606849584515,
+      1390.7014124499556,
+      2.5
+    ],
+    [
+      73,
+      903.7258314873666,
+      1278.7005511200637,
+      2.5
+    ],
+    [
+      74,
+      903.7258314873666,
+      1256.863632702166,
+      2.5
+    ],
+    [
+      75,
+      935.5573575729843,
+      1182.1963918155711,
+      2.5
+    ],
+    [
+      76,
+      935.5573575729843,
+      1182.1963918155711,
+      4.25
+    ],
+    [
+      77,
+      935.5573575729843,
+      1182.1963918155711,
+      11.25
+    ],
+    [
+      78,
+      935.5573575729843,
+      1182.1963918155711,
+      18.25
+    ],
+    [
+      79,
+      935.5573575729843,
+      1182.1963918155711,
+      23.5
+    ],
+    [
+      80,
+      935.5573575729843,
+      1182.1963918155711,
+      23.5
+    ],
+    [
+      81,
+      935.5573575729843,
+      1182.1963918155711,
+      23.5
+    ],
+    [
+      82,
+      935.5573575729843,
+      1149.4410141887247,
+      16.5
+    ],
+    [
+      83,
+      935.5573575729843,
+      1149.4410141887247,
+      9.5
+    ],
+    [
+      84,
+      892.7216427720074,
+      1127.604095770827,
+      2.5
+    ],
+    [
+      85,
+      892.7216427720074,
+      1127.604095770827,
+      2.5
+    ],
+    [
+      86,
+      849.8859279710305,
+      1105.7671773529291,
+      2.5
+    ],
+    [
+      87,
+      849.8859279710305,
+      1105.7671773529291,
+      2.5
+    ],
+    [
+      88,
+      807.0502131700536,
+      1083.9302589350314,
+      4.25
+    ],
+    [
+      89,
+      807.0502131700536,
+      1083.9302589350314,
+      2.5
+    ],
+    [
+      90,
+      804.9782775387242,
+      1009.2630180484367,
+      2.5
+    ],
+    [
+      91,
+      804.9782775387242,
+      1009.2630180484367,
+      2.5
+    ],
+    [
+      92,
+      818.451640138209,
+      934.5957771618421,
+      2.5
+    ],
+    [
+      93,
+      818.451640138209,
+      934.5957771618421,
+      2.5
+    ],
+    [
+      94,
+      757.2577618510991,
+      934.5957771618421,
+      2.5
+    ],
+    [
+      95,
+      757.2577618510991,
+      934.5957771618421,
+      2.5
+    ],
+    [
+      96,
+      638.6047742526539,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      97,
+      638.6047742526539,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      98,
+      577.410895965544,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      99,
+      577.410895965544,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      100,
+      516.2170176784341,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      101,
+      516.2170176784341,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      102,
+      516.2170176784341,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      103,
+      516.2170176784341,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      104,
+      455.0231393913242,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      105,
+      455.0231393913242,
+      822.5949158319502,
+      4.25
+    ],
+    [
+      106,
+      393.8292611042143,
+      822.5949158319502,
+      2.5
+    ],
+    [
+      107,
+      505.8301224341063,
+      710.5940545020583,
+      2.5
+    ],
+    [
+      108,
+      444.6362441469964,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      109,
+      444.6362441469964,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      110,
+      383.4423658598865,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      111,
+      213.98239521865912,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      112,
+      152.78851693154922,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      113,
+      152.78851693154922,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      114,
+      91.59463864443934,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      115,
+      91.59463864443934,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      116,
+      30.40076035732946,
+      710.5940545020583,
+      4.25
+    ],
+    [
+      117,
+      30.40076035732946,
+      710.5940545020583,
+      4.25
+    ]
+  ]
+}

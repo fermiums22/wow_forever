@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#121212" />
+    <!-- Title, description, canonical URL, social previews and structured data: filled per page from scripts/lib/seoPages.ts. -->
+    <title>WoW Forever Warlock DPS Simulator · DPS Forever</title>
+    <meta name="description" content="Simulate Warlock DPS in WoW Forever: demons, Shadow Bolt, Corruption, Banes, Curses, Immolate, Conflagrate and Life Tap." />
+    <link rel="canonical" href="https://dpsforever.com/warlock" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DPS Forever" />
+    <meta property="og:title" content="WoW Forever Warlock DPS Simulator · DPS Forever" />
+    <meta property="og:description" content="Simulate Warlock DPS in WoW Forever: demons, Shadow Bolt, Corruption, Banes, Curses, Immolate, Conflagrate and Life Tap." />
+    <meta property="og:url" content="https://dpsforever.com/warlock" />
+    <meta property="og:image" content="https://dpsforever.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WoW Forever Warlock DPS Simulator · DPS Forever" />
+    <meta name="twitter:description" content="Simulate Warlock DPS in WoW Forever: demons, Shadow Bolt, Corruption, Banes, Curses, Immolate, Conflagrate and Life Tap." />
+    <meta name="twitter:image" content="https://dpsforever.com/og.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"DPS Forever","url":"https://dpsforever.com/warlock","description":"Simulate Warlock DPS in WoW Forever: demons, Shadow Bolt, Corruption, Banes, Curses, Immolate, Conflagrate and Life Tap.","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Cinzel:wght@600;700&display=swap" rel="stylesheet" />
+    <style>html,body{background:#121212;margin:0}.seo-fallback{box-sizing:border-box;color:#bdbdbd;overflow-wrap:break-word;max-width:46rem;margin:0 auto;padding:2rem 16px;font:15px/1.6 Open Sans,system-ui,sans-serif}.seo-fallback h1,.seo-fallback h2,.seo-brand{color:#ffd100;font-family:Cinzel,Georgia,serif}.seo-fallback h1{margin:.25rem 0 1rem;font-size:1.6rem;line-height:1.25}.seo-fallback h2{margin:1.5rem 0 .5rem;font-size:1.1rem}.seo-fallback p{margin:0 0 .75rem}.seo-fallback ol{margin:0;padding-left:1.5rem;list-style:decimal}.seo-fallback ol li{margin:.25rem 0}.seo-fallback ul{flex-wrap:wrap;gap:.25rem 1rem;padding:0;list-style:none;display:flex}.seo-fallback a{color:#ffd100}.seo-brand{margin:0;font-weight:700}.seo-brand a{text-decoration:none}.seo-note{color:#ff4d4d}</style>
+    <script type="module" crossorigin src="/assets/index-JCXATpe4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BCFgg0e9.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="seo-fallback">
+      <p class="seo-brand"><a href="/">DPS Forever</a></p>
+      <h1>WoW Forever Warlock DPS simulator</h1>
+      <p>Test your Warlock rotation in World of Warcraft: Forever. The simulator models your damage over time spells, Banes and Curses, Shadow Bolt, Conflagrate and Life Tap, plus your demon fighting beside you with its own abilities.</p>
+      <p>Compare demons, talent builds and spell priorities, including Demonic Sacrifice and Soul Link.</p>
+      <h2>Classes</h2>
+      <ul><li><a href="/warrior">Warrior</a></li><li><a href="/paladin">Paladin</a></li><li><a href="/mage">Mage</a></li><li><a href="/priest">Priest</a></li><li><a href="/rogue">Rogue</a></li><li><a href="/druid">Druid</a></li><li>Warlock</li><li><a href="/hunter">Hunter</a></li><li><a href="/shaman">Shaman</a></li></ul>
+      <h2>How it works</h2>
+      <ol>
+      <li>Set up your character: race, class, level, talents, weapons and gear bonuses.</li>
+      <li>Build a rotation: the abilities to use, in priority order, with conditions.</li>
+      <li>Choose the encounter: how many enemies, their level and the fight length.</li>
+      <li>Read the results: average DPS, damage by ability, charts and a combat log.</li>
+      </ol>
+      <noscript><p class="seo-note">The simulator needs JavaScript. Turn it on to start simulating.</p></noscript>
+      </div>
+    </div>
+  </body>
+</html>

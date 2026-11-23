@@ -1,0 +1,719 @@
+<!DOCTYPE html><html lang="en-US"><head><script type="text/javascript" src="https://assets-bwa.worldofwarcraft.blizzard.com/forge-components.47011773f39735ff4971.js"></script><title>WoW: Forever Hotfixes - November 11, 2026</title><script>var optimizelyEnabled = false;
+try {
+  optimizelyEnabled = JSON.parse('true');
+} catch (err) {
+  console.log(err);
+}
+</script><script>var optimizelyLoaded = (function () {
+  var OPTIMIZELY_AGENT_LOADED_EVENT = 'OptimizelyWebLoaded';
+  var OPTIMIZELY_FULLSTACK_DATAFILE_LOADED_EVENT = 'OptimizelyFullstackDataFileLoaded';
+
+  function initOptimizely() {
+    var agentScript = document.createElement('script');
+    agentScript.src = 'https://cdn.optimizely.com/js/8521175242.js';
+    agentScript.onload = function () {
+      optimizelyLoaded = true;
+      trigger(OPTIMIZELY_AGENT_LOADED_EVENT);
+    };
+    document.head.appendChild(agentScript);
+
+    var optimizelySdkKey = '';
+    var optimizelySdkEnabled = false;
+    try {
+      optimizelySdkEnabled = JSON.parse('true');
+    } catch (err) {
+      console.log(err);
+    }
+    if (optimizelySdkKey && optimizelySdkEnabled) {
+      var dataFileScript = document.createElement('script');
+      dataFileScript.src = 'https://cdn.optimizely.com/datafiles/' + optimizelySdkKey + '.json/tag.js';
+      dataFileScript.onload = function () {
+        trigger(OPTIMIZELY_FULLSTACK_DATAFILE_LOADED_EVENT);
+      };
+      document.head.appendChild(dataFileScript);
+    }
+  }
+
+  var optimizelyLoaded = false;
+  var COOKIE_CONSENT_EVENT = 'CookieConsentChange';
+  var cookieConsentChangeEventListener = window.addEventListener(COOKIE_CONSENT_EVENT, function () {
+    if (BlzCookieConsent.isPerformanceStorageAllowed()) {
+      initOptimizely();
+    }
+    window.removeEventListener(COOKIE_CONSENT_EVENT, cookieConsentChangeEventListener);
+  });
+
+  return function () {
+    return optimizelyLoaded;
+  };
+})();</script><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="referrer" content="no-referrer-when-downgrade"><meta name="description" content="Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever."/><meta property="fb:app_id" content="175314325675"/><meta property="og:site_name" content="World of Warcraft"/><meta property="og:title" content="WoW: Forever Hotfixes - November 11, 2026 - WoW"/><meta property="og:image" content="https://bnetcmsus-a.akamaihd.net/cms/blog_header/2o/2OT6OCC1ADEM1789963421279.png"/><meta property="og:description" content="Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever."/><meta property="og:url" content="https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-10-2026"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:site" content="@warcraft"/><link rel="icon" type="image/x-icon" href="https://assets-bwa.worldofwarcraft.blizzard.com/static/wow-icon-32x32.1a38d7c1c3d8df560d53f5c2ad5442c0401edf83.png"><script>var dataLayer = dataLayer || [];
+dataLayer.push({"blog":{"author":"Blizzard Entertainment","id":24315281,"publishDate":"2026-11-12","title":"WoW: Forever Hotfixes - November 11, 2026"}});
+</script><script>(function (w, d, s, l, i) {
+  w[l] = w[l] || [];
+  w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+  var f = d.getElementsByTagName(s)[0],
+    j = d.createElement(s),
+    dl = l != 'dataLayer' ? '&l=' + l : '';
+  j.async = true;
+  j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+  f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-TVHPB9J');
+</script><link rel="stylesheet" type="text/css" media="screen" href="https://assets-bwa.worldofwarcraft.blizzard.com/css/index.f721adc78471f31e88e0233a4b9f1d23eafa8a93.css"><script>window.__WOW_UI_PUBLIC_PATH__ = 'https://assets-bwa.worldofwarcraft.blizzard.com/';</script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/core.6a0e8895aca2226ce94e.js"></script><script id="init">//- defined in _pollyfills.js
+window.trigger('init');</script><script>var BlzCookieConsent = JSON.parse('{"host":".blizzard.com","cookieInfoUrlPattern":"/cookies/?$","onetrustScriptUrl":"https://cdn.cookielaw.org/scripttemplates/otSDKStub.js","onetrustDomainScript":"22011b0f-2c46-49a3-a7bf-5f98a4d4da65"}');</script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/cookie-consent-filter.df3d119618b1f2193781.js" defer></script><link href="https://assets-bwa.worldofwarcraft.blizzard.com/core.ca99066eb0b376d89abf.css" rel="stylesheet" type="text/css"/><link href="https://assets-bwa.worldofwarcraft.blizzard.com/static/izimodal.df3420266654fd7974759048907176f23513e765.css" rel="stylesheet"><link href="https://assets-bwa.worldofwarcraft.blizzard.com/static/simplebar.9d79d89318973e13b0ce47c1c4de660bcf0f049f.css" rel="stylesheet"><link href="https://assets-bwa.worldofwarcraft.blizzard.com/vendor.ce3baf243a52198ba6c0.css" rel="stylesheet" type="text/css"/><link href="https://assets-bwa.worldofwarcraft.blizzard.com/632.b1fd5ad04e2f9ae35db7.css" rel="stylesheet" type="text/css"/><link href="https://assets-bwa.worldofwarcraft.blizzard.com/news.1971374d6661c8e54e29.css" rel="stylesheet" type="text/css"/><link href="/opensearch/opensearch.xml" title="Search World of Warcraft" rel="search" type="application/opensearchdescription+xml"><link rel="canonical" href="http://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-november-11-2026"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/en-us/news/24315281" hreflang="en-us"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/en-gb/news/24315281" hreflang="en-gb"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/de-de/news/24315281" hreflang="de-de"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/es-es/news/24315281" hreflang="es-es"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/es-mx/news/24315281" hreflang="es-mx"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/fr-fr/news/24315281" hreflang="fr-fr"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/ja-jp/news/24315281" hreflang="ja-jp"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/it-it/news/24315281" hreflang="it-it"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/pl-pl/news/24315281" hreflang="pl-pl"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/pt-br/news/24315281" hreflang="pt-br"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/ru-ru/news/24315281" hreflang="ru-ru"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/th-th/news/24315281" hreflang="th-th"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/ko-kr/news/24315281" hreflang="ko-kr"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/zh-cn/news/24315281" hreflang="zh-cn"><link rel="alternate" href="http://worldofwarcraft.blizzard.com/zh-tw/news/24315281" hreflang="zh-tw"><script type="application/ld+json">{"@context":"http://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"http://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-november-11-2026"},"headline":"WoW: Forever Hotfixes - November 11, 2026","image":["https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/ji/JIBF1BNWRKSE1789963404849.png"],"datePublished":"2026-11-12T00:46:04+00:00","dateModified":"2026-11-12T00:46:04+00:00","author":{"@type":"Organization","name":"Blizzard Entertainment"},"publisher":{"@type":"Organization","name":"Blizzard Entertainment","logo":{"@type":"ImageObject","width":136,"url":"https://bnetcmsus-a.akamaihd.net/cms/template_resource/vv/VVJVJIDMCPSU1513896602867.png"},"url":"https://blizzard.com"},"description":"Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever."}</script></head><body class="en-us"><header class="sitenav"><blz-nav class="SiteNav" hidden="hidden" user-endpoint="/navbar/authenticate" content="wow-site-modern" theme="wow-site-modern" search-url="/worldsoul/us/armory?q={value}"><script src="https://navbar.blizzard.com/static/v1/nav.js" async="async"></script></blz-nav><script>(() => {
+  if (nav = document.querySelector('blz-nav, blz-nav-battlenet')) {
+    nav.addEventListener('blz-nav:cms-loaded', ({ detail }) => {
+      detail.cmsContent.filter((e) => ['/login', '/logout', '/?logout'].includes(e.href)).forEach((e) => {
+        e.setAttribute('href', `${e.href}?redirect=${window.location.pathname}`)
+      })
+    })
+  }
+})();</script></header><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVHPB9J" height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript><script>!(function (i, d, e, n) {
+  (i[e] = i[e] || {}),
+    i[e][n] ||
+      (i[e][n] = function (i, e, n) {
+        if (void 0 !== i) {
+          (e = void 0 === e ? 0 : e), (n = void 0 === n ? 0 : n);
+          var a = d.createElement('iframe');
+          (a.width = e), (a.height = n), (a.hidden = !0), (a.src = i), d.body.appendChild(a);
+        }
+      });
+})(window, document, 'analytics', 'appendFrame');</script><script>var dataLayer = dataLayer || [];
+dataLayer.push({"locale":"en-US","serverRegion":"us","region":"us","_localeRegion":"us","project":"wow","authenticated":"0","platform":"web"});
+</script><div class="body"><div class="page"><main id="main" role="main"><article><header><div class="Pane Pane--underSiteNav Pane--fadeBottom bordered" data-url="//bnetcmsus-a.akamaihd.net/cms/blog_header/2o/2OT6OCC1ADEM1789963421279.png"><div class="Pane-bg" style="background-color:#000000;background-image:url(&quot;//bnetcmsus-a.akamaihd.net/cms/blog_header/2o/2OT6OCC1ADEM1789963421279.png&quot;);"><div class="Pane-overlay"></div></div><div class="Pane-content"><div class="space-huge"></div><div class="space-large" media-large="!space-large"></div><div media-medium="space-medium" media-large="!space-medium space-huge"></div><div media-wide="space-huge"></div><div media-wide="space-huge"></div><div media-huge="space-huge"></div><div media-huge="space-huge"></div><div class="contain-max"><h1 class="margin-none font-title-large-onDark">WoW: Forever Hotfixes - November 11, 2026</h1><div class="space-small"></div><div class="List"><div class="font-bliz-light-small-beige" media-medium="List-item gutter-tiny"><div class="Content"><span class="LocalizedDateMount" data-props='{"format":"LL","iso8601":"2026-11-12T00:46:04.696Z"}'>November 12th</span> by <a href="/worldsoul/us/search/blog?a=Blizzard%20Entertainment">Blizzard Entertainment</a></div></div><div class="List-item gutter-tiny"></div></div><div class="space-medium" media-large="space-large"></div></div></div></div></header><div class="Pane Pane--dirtDark"><div class="Pane-bg"><div class="Pane-overlay"></div></div><div class="Pane-content"><div class="space-medium" media-large="space-large"></div><div class="contain-wide"><div class="flex flex-items-center margin-bottom-normal"><div class="SocialButtons font-none"><div class="SocialButtons-button"><a class="SocialButtons-link font-size-xSmall SocialButtons-link--facebook" href="javascript:void(0);" data-url="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fworldofwarcraft.blizzard.com%2Fen-us%2Fnews%2F24315281%2Fwow-forever-hotfixes-november-10-2026" data-popup-height="450" data-popup-width="550" data-analytics="sns-share" data-analytics-placement="News - facebook"><span class="Icon Icon--social-facebook-white SocialButtons-icon SocialButtons-icon--facebook"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/social-facebook-white.f68561886322327848a09343bf755edde2b557df.svg"/></span><span>Share</span></a></div><div class="SocialButtons-button"><a class="SocialButtons-link font-size-xSmall SocialButtons-link--twitter" href="javascript:void(0);" data-url="https://twitter.com/intent/tweet?text=WoW%3A%20Forever%20Hotfixes%20-%20November%2011%2C%202026&amp;url=https%3A%2F%2Fworldofwarcraft.blizzard.com%2Fen-us%2Fnews%2F24315281%2Fwow-forever-hotfixes-november-10-2026&amp;hashtags=Warcraft" data-popup-height="450" data-popup-width="550" data-analytics="sns-share" data-analytics-placement="News - twitter"><span class="Icon Icon--social-twitter-white SocialButtons-icon SocialButtons-icon--twitter"><img class="Icon-svg" src="https://assets-bwa.worldofwarcraft.blizzard.com/images/social-twitter-white.06e67f4c8c6b85c88da5014c935292615ce6b3ec.svg"/></span><span>Tweet</span></a></div></div></div><div id="blog"><div class="Blog margin-bottom-medium"><div class="detail"><p>Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.</p>
+
+<p>This list will be updated as additional hotfixes are applied.</p>
+
+<h2><strong style="font-size: 1.5em;">Hotfixes</strong></h2>
+
+<hr />
+<p><strong><span style="color: #daa520;">November 11, 2026</span></strong></p>
+
+<p><strong>Classes</strong></p>
+
+<ul>
+	<li><strong>Druid</strong>
+
+	<ul>
+		<li><strong>Feral</strong>
+
+		<ul>
+			<li>Rend and Tear now works on Pounce Bleed.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Hunter</strong>
+	<ul>
+		<li>Fixed an issue where Volley was activating procs.</li>
+		<li>Fixed an issue where Volley would continue to channel even when the Hunter had started moving.</li>
+	</ul>
+	</li>
+	<li><strong>Paladin</strong>
+	<ul>
+		<li>Judgement changed to now be considered a Ranged Attack. This means it no longer counts as a Melee attack for the purposes of item and effect procs and uses the Paladin's Ranged Hit chance.</li>
+		<li><strong>Retribution</strong>
+		<ul>
+			<li>With the fix to Windfury Totem activating from Holy Strike, we have changed Unsealed Fury. Unsealed Fury no longer generates echoes from Windfury Totem attacks.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Priest</strong>
+	<ul>
+		<li>Confounding Flash (Gnome) can now correctly be used while in Shadowform.</li>
+		<li><strong>Holy</strong>
+		<ul>
+			<li>The Twilight Focus talent will now correctly work while in Shadowform.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Shaman</strong>
+	<ul>
+		<li>Fixed a bug where Flametongue Totem Rank 2 was not working.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Customer Support</strong></p>
+
+<ul>
+	<li><strong>&#160;</strong>The Item Restoration service has been disabled while we investigate and address a critical bug.</li>
+</ul>
+
+<p><strong>Enemies and NPCs</strong></p>
+
+<ul>
+	<li>Riverglades - Significantly reduced the amount of damage dealt by the Twilight Enforcer's "Smash" ability.</li>
+	<li>Riverglades - Lowered the damage dealt by Executioner Morg.</li>
+	<li>Riverglades - Twilight Forgemaster's "Mark of Flames" now increases damage dealt by 50 (was 1000).</li>
+</ul>
+
+<p><strong>Items</strong></p>
+
+<ul>
+	<li>Bloody Claws of Attack now correctly add +1 Fist/Unarmed Weapon skill.</li>
+	<li>Earthen Silk Slippers no longer give more spell damage than intended.</li>
+</ul>
+
+<p><strong>Professions</strong></p>
+
+<ul>
+	<li><strong>Tailoring</strong>
+
+	<ul>
+		<li>Adjusted the required materials and slot size of several bags that were unintentionally smaller than intended.
+		<ul>
+			<li>Red Mageweave Bag now requires 5 bolts of mageweave (was 4 bolts) and is now 14 slots.</li>
+			<li>Green Silk Pack now requires 5 bolts of silk (was 4 bolts) and is now 12 slots.</li>
+			<li>Black Silk Pack now requires 6 bolts of silk (was 5 bolts) and is now 12 slots.</li>
+			<li>Green Woolen Bag now requires 5 bolts of wool (was 4 bolts) and is now 10 slots.</li>
+			<li>Red Woolen Bag now requires 5 bolts of wool (was 4 bolts) and is now 10 slots.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Quests</strong></p>
+
+<ul>
+	<li>Western Plaguelands - Players should now be able to properly interact with the Command Tent while on the quest "Scarlet Diversions".</li>
+	<li>Arathi Highlands - Fixed an issue where the Witherbark Mallet did not function, preventing players from proceeding to “The Giant in the Den”.</li>
+	<li>Feralas - Fixed an issue where the Cage Door for the quest "Freedom for All Creatures" would not reset. It feels wrong to close it, but...</li>
+</ul>
+
+<p><strong>World</strong></p>
+
+<ul>
+	<li>Fixed a bug that prevented the ability to mount in named areas of Shen'dralas.</li>
+</ul>
+
+<hr />
+<p><strong><span style="color: #daa520;">November 10, 2026</span></strong></p>
+
+<p><strong>Classes</strong></p>
+
+<ul>
+	<li><strong>Druid</strong>
+
+	<ul>
+		<li>Fixed an issue where Omen of Clarity could not activate after swapping specializations.</li>
+		<li><strong>Restoration</strong>
+		<ul>
+			<li>Nature's Swiftness now also makes Wild Growth instant.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Hunter</strong>
+	<ul>
+		<li>Fixed a bug where Pets erroneously had 150% of their normal health. This is now corrected to 115% of their normal health.</li>
+		<li>Arcane Shot mana cost changed to 11% of base Mana for all ranks of Arcane Shot.
+		<ul>
+			<li><em>Developers’ notes: This means the Mana cost on all ranks will always be the same and rise gradually with level. Overall Mana cost at levels 6 and 60 are nearly identical to before this change, and slightly lower for levels in-between.</em></li>
+		</ul>
+		</li>
+		<li><strong>Beast Mastery</strong>
+		<ul>
+			<li>Summon Hawk Mana cost changed to 11% of base Mana for all ranks of Summon Hawk, same as Arcane Shot.</li>
+			<li>Melee damage dealt by the Hawk pet increased by about 80%.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+</ul>
+
+<ul>
+	<li><strong>Paladin</strong>
+
+	<ul>
+		<li>Redoubt can now be tracked in the Cooldown Manager.</li>
+	</ul>
+	</li>
+	<li><strong>Priest</strong>
+	<ul>
+		<li>Fixed an issue where the Revelation enchant was activated by Vampiric Embrace healing.</li>
+		<li><strong>Holy</strong>
+		<ul>
+			<li>Fixed an issue where Holy Nova was not correctly unlearend when untalenting from the spell.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Shaman</strong>
+	<ul>
+		<li>Maelstrom Weapon can now be tracked in the Cooldown Manager.</li>
+		<li>Weapon imbues and Weapon totems can now be used at the same time.
+		<ul>
+			<li><em>Developers’ notes: For example, this means the Shaman can benefit from Windfury Weapon and Windfury Totem at the same time, granting their attacks a chance to activate both.</em></li>
+		</ul>
+		</li>
+		<li><strong>Enhancement</strong>
+		<ul>
+			<li>Stormstrike damage reduced to 100% weapon damage (was 150%), and cooldown increased to 8 seconds (was 6 seconds).</li>
+			<li>Mental Dexterity: Intellect to Attack Power conversion ratio reduced to 33/66/100% (was 50/100/150%).</li>
+			<li>Maelstrom Weapon now grants 20% reduced cast time and Mana cost per application at all ranks (was 4/8/12/16/20% reduced cast time and Mana cost), and chance to activate now increases with rank and activates 6/7/8/9/10 times per minute (was 20 times per minute regardless of rank).</li>
+			<li>Maelstrom Weapon tooltip updated to display the Shaman's % chance to activate it based on their Main Hand Weapon's speed. For example, if the Shaman has the 5 points into Maelstrom Weapon and has a 3.6 speed weapon it will display a 60% chance to activate on swing, compared to if the Shaman is wielding a 2.0 speed weapon it will display a 33% chance to activate on swing.</li>
+			<li><em>Developers’ notes: Beta changes to Enhancement Shaman, alongside the Shock and Lightning Bolt changes aimed at Elemental Shaman, caused Enhancement to favor Spell Power and Intellect gear too heavily. While that gearing direction is not inherently a problem, it also pushed Enhancement away from Windfury, which we believe should remain at the heart of the specialization’s fantasy and gameplay. We want to make this adjustment now because it has significant implications for gearing in the upcoming raid. Addressing it before the raid opens will help prevent players from pursuing and winning highly contested items that could become much less valuable after a later change. With that in mind, many of these changes reverse the Beta adjustments aimed specifically at Enhancement and move the specialization in a more Windfury-friendly direction. We believe this better serves both Enhancement’s core fantasy and its intended gearing.</em></li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Warlock</strong>
+	<ul>
+		<li>Fixed a bug causing the Succubus whip sound to play much too often.</li>
+		<li>Imp base damage of the first 4 Ranks of Imp's Firebolt increased, and base Imp Health increased by ~15%.</li>
+		<li>Voidwalker base Health increased by ~15%.</li>
+		<li>Incubus base Health increased by ~15%.</li>
+		<li>Succubus base Health increased by ~15%.</li>
+		<li><strong>Affliction</strong>
+		<ul>
+			<li>Soul Siphon now grants increased effect to your Drain Life, Drain Soul, and Wrack spells by 4/8/12% per each of your Corruption, Siphon Life, and Bane of Agony spells active on the target, up to a maximum of 36% (was any Affliction spell).</li>
+			<li>Wrack damage reduced by 30%.</li>
+			<li>Wrack no longer increases the damage of the Warlock's periodic effects on the target.</li>
+			<li>Wrack tears the target apart from within for 6 seconds, inflicting Shadow damage every 1 second. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.</li>
+			<li><em>Developers’ notes: Wrack speeds up how often your periodic effects deal damage, not how long they last. Bane of Agony still lasts its full 24 seconds, but while Wrack is channeled on the target, it deals damage twice as often. Why this change? Besides being unique, interesting, and more viscerally satisfying to see numbers pop up more often as Affliction - it fixes an issue that the previous design of Wrack had. Previously, Wrack increased periodic damage by a percentage, so if you stopped channeling just before a periodic effect dealt damage, that effect gained 0 benefit from the Wrack you just ended. Now Wrack speeds up your periodic effects while channeled, and the time it skips is kept after Wrack's channel ends or is interrupted. For example, if you channel Wrack for 1 second during a 3-second Corruption tick, Corruption advances 2 seconds instead of 1, so its next tick lands 1 second later instead of 2, even if you stopped channeling Wrack.</em></li>
+		</ul>
+		</li>
+		<li><strong>Destruction</strong>
+		<ul>
+			<li>Bane of Havoc - fixed a bug where this ability was not incurring a global cooldown.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Warrior</strong>
+	<ul>
+		<li><strong>Arms</strong>
+		<ul>
+			<li>Sweeping Strikes no longer loses charges if no second target is hit.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Enemies and NPCs</strong></p>
+
+<ul>
+	<li>Shatterspear Trolls no longer grant XP on kill. They're dancers, not fighters!</li>
+	<li>Innkeepers now provide better responses when asked “Tell me about the dungeons I can explore”.</li>
+</ul>
+
+<p><strong>Items</strong></p>
+
+<ul>
+	<li>All racial vendor mounts are now Bind-on-Pickup.</li>
+	<li>Sparklance Wand now does Arcane damage (was Nature damage).</li>
+	<li>Rage of the Storm (Shaman quest reward) now has 16 Strength (was 16 Intellect), and weapon speed decreased to 3.6 (was 3.2 seconds).</li>
+	<li>Reduced the price vendors pay for some crafted armor items from Leatherworking, Tailoring, and Blacksmithing.
+	<ul>
+		<li><em>Developers’ notes: The adjusted items were all bind-on-pickup items that a player was intended to craft only once for themselves.</em></li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Professions</strong></p>
+
+<ul>
+	<li><strong>Alchemy</strong>
+
+	<ul>
+		<li>Minor Arcane Elixir sell value reduced to 5 copper (was 25 copper).</li>
+		<li>Corrected the name of "Recipe: Elixir of Greater Firepower" to "Recipe: Elixir of Holy Power", and the elixir's aura is now called "Holy Power".</li>
+	</ul>
+	</li>
+	<li><strong>Blacksmithing</strong>
+	<ul>
+		<li>Coarse Grinding Stone now provides skill-ups to 90 (was 75).</li>
+	</ul>
+	</li>
+	<li><strong>Cooking</strong>
+	<ul>
+		<li>Journeyman Campfire Kit now requires Cooking 90 to place, matching its recipe skill requirement (was Cooking 140).</li>
+	</ul>
+	</li>
+	<li><strong>Enchanting</strong>
+	<ul>
+		<li>Arcane Salvager now requires the Runed Golden Rod tool to craft (was Runed Truesilver Rod).</li>
+		<li>Arcane Salvager now correctly applies its disenchanting bonus to lower-level enchanters.</li>
+		<li>Enchant Boots - Lesser Spirit and Enchant Bracer - Lesser Spirit now correctly give their stated bonus to Spirit (was Resist All).</li>
+	</ul>
+	</li>
+	<li><strong>Engineering</strong>
+	<ul>
+		<li>Iron Grenades vendor price reduced to 1 silver 25 copper (was 5 silver).</li>
+		<li>Swiftstrike Shot and Swiftfeather Arrow are no longer Bind-on-Pickup.
+		<ul>
+			<li><em>Developers’ notes: These are not available until raids unlock, but we want to make sure this change is known, because it may influence profession choice. These were not intended to be Bind-on-Pickup.</em></li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Fishing</strong>
+	<ul>
+		<li>Fixed a condition mismatch that sometimes caused Fishing Racks to fail to provide lures to eligible players.</li>
+		<li><em>Developers’ notes: We are aware there are other ongoing issues with the Fishing Rack, including other situations that result in "There is no loot" errors.</em></li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Quests</strong></p>
+
+<ul>
+	<li>Most quests level 48 and higher now additionally reward gold.
+	<ul>
+		<li><em>Developers’ notes: WoW Forever does not include the XP-to-gold conversion for level 60 quests that was added to original WoW just before the release of the original Burning Crusade. We felt that it would be inappropriate for WoW: Forever players to be compelled to save up quests as they approach level 60 and then not turn them in until they transformed into a great profit. This change brings high-level quests in-line with the rest of questing in WoW: Forever, with the goal of giving players a good reason to complete those quests while leveling up to 60 and thereafter. Quests that were not affected by this change include those that already reward valuable items, repeatable quests, and those that don’t provide significant rewards because they’re quick, easy, or trivial to complete.</em></li>
+	</ul>
+	</li>
+	<li>Fixed an issue for the "Call of Water" quests where the events of the final quests would not play out properly consistently.</li>
+	<li>Fixed an issue where Sovik would not offer the quest "Chief Engineer Scooty" after selecting his gossip option.</li>
+	<li>Fixed multiple issues with the quest "Helping Hands."</li>
+	<li>Zephras Isle - “Camping 101: Herbalism” now completes in Shen'dar Village instead of Valanaar.</li>
+	<li>The Broken Frond of Celastrus quest item dropped by “Celastrus the Bitter” should now properly drop for all eligible members of the party.</li>
+	<li>Feralas - Fixed an issue where players could not start the quest "Rescue OOX-22/FE!".</li>
+	<li>Riverglades - There are now significantly more Glade Vipers available for the quest "Poison Tips."</li>
+	<li>Duskwood - There are now more Nightbane Vile Fang and Nightbane Tainted Ones available for the quest "Worgen in the Woods."</li>
+	<li>Fixed an issue where Murloc Tideskimmers would not drop the Saltwater Murloc Eyes for the quest "A Taste of the Sea". Mmmmm, murloc eyes.</li>
+</ul>
+
+<p><strong>World</strong></p>
+
+<ul>
+	<li>Fixed issues causing players to be sent to an incorrect graveyard when they died.</li>
+	<li>Fixed an issue where the denizens of Pyrewood Village would not spawn around Dawn and Dusk for periods of time. Probably nothing to worry about; the villagers seem fine and love howling at night.</li>
+</ul>
+
+<hr />
+<p><strong><span style="color: #daa520;">November 9, 2026</span></strong></p>
+
+<p><strong>Classes</strong></p>
+
+<ul>
+	<li><strong>Druid</strong>
+
+	<ul>
+		<li>The Cooldown Manager no longer shows Berserk, and now correctly shows Lacerate when learned.</li>
+		<li>Idol of Ferocity no longer lists Mangle as an ability it discounts.</li>
+		<li><strong>Feral</strong>
+		<ul>
+			<li>Fixed an issue where Feral Charge (Cat) was not putting the Druid in combat right away.</li>
+			<li>Fixed an issue where Natural Instinct was not applying correctly to Lacerate or Pounce.</li>
+			<li>Fixed an issue where the Pounce Stun debuff was not showing in the enemy debuffs while active.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>Hunter</strong>
+	<ul>
+		<li>Vulgara the Insatiable and the Shrieklings of Zephras should now belong to the correct hunter pet families.</li>
+		<li>Fixed an issue causing Hunters to sometimes aggro enemies from very far away by targeting them.</li>
+	</ul>
+	</li>
+	<li><strong>Mage</strong>
+	<ul>
+		<li>Flamestirke's ticks on the ground no longer incorrectly consume clearcasting.</li>
+		<li>Arcane Concentration's activation chance now correctly splits across the cast and every bolt (was granting 10% on cast and per bolt).</li>
+	</ul>
+	</li>
+	<li><strong>Paladin</strong>
+	<ul>
+		<li>Fixed an issue where Consecration could stop dealing increased damage to enemies if targets inside of the Consecration despawned previously.</li>
+		<li>Fixed an issue where Cooldown Manager wasn't showing Seals correctly.</li>
+	</ul>
+	</li>
+	<li><strong>Priest</strong>
+	<ul>
+		<li>Shadowform no longer breaks when casting Fear Ward.</li>
+		<li>Power Infusion will now correctly persist when used on allies.</li>
+	</ul>
+	</li>
+	<li><strong>Shaman</strong>
+	<ul>
+		<li>Updated the visual effect for Lightning Mastery.</li>
+		<li>Lightning Overload now deals the correct amount of damage for Lightning Bolt.</li>
+		<li>Fixed an issue causing Improved Ghost Wolf to not hold the Night Watchman's Torch in its mouth.</li>
+	</ul>
+	</li>
+	<li><strong>Warlock</strong>
+	<ul>
+		<li>Completing “Summon Felsteed” will correctly grant the player the appropriate riding skill.
+		<ul>
+			<li><em>Developers’ notes: If a player completed the quest before this hotfix, summoning the Felsteed once will grant them the apprentice riding skill, allowing them to ride other mounts if desired.</em></li>
+		</ul>
+		</li>
+		<li>Fixed an issue allowing Incinerate to be available to non-Destruction specializations.</li>
+	</ul>
+	</li>
+	<li><strong>Warrior</strong>
+	<ul>
+		<li>Thunderclap no longer tracks its duration on the target via Cooldown Manager and now only shows its cooldown.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Dungeons</strong></p>
+
+<ul>
+	<li>Experience rewarded for all enemy kills in dungeons increased by 50%.</li>
+	<li><strong>Alcaz Prison</strong>
+	<ul>
+		<li>Defeating Zarla Ober will now drop loot.</li>
+	</ul>
+	</li>
+	<li><strong>Blackfathom Deeps</strong>
+	<ul>
+		<li>Fixed an issue that could cause players to become unable to release after dying in Blackfathom Deeps.</li>
+	</ul>
+	</li>
+	<li><strong>Blackrock Depths</strong>
+	<ul>
+		<li>Fixed an issue that prevented the throne room doors from opening if the party wiped while fighting Emperor Thaurissan.</li>
+		<li>Heart of the Mountain can now be looted more than once.</li>
+	</ul>
+	</li>
+	<li><strong>The Drowned City</strong>
+	<ul>
+		<li>Fixed an issue that was causing creatures inside the Drowned City to do about 30% more damage than intended.</li>
+		<li><strong>Deathless Marrow</strong>
+		<ul>
+			<li>Lowered the health of the creatures in the Deathless Marrow encounter by 25%.</li>
+			<li>Lowered the damage of the Deathless Sorcerer's Fireball by 25%.</li>
+			<li>Lowered the damage of the Deathless Watcher's Charge by 50%.</li>
+			<li>Reduced the cast frequency of the Deathless Guardian's Shield Slam ability by about 50%.</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li><strong>The Shaper’s Terrace</strong>
+	<ul>
+		<li>The Shaper's Terrace: Vitrix, Snowtalon, and Cinder now correctly drop loot and higher-level skinning materials.</li>
+		<li>Cinder should now correctly spawn after players use the Archival Panel.</li>
+	</ul>
+	</li>
+	<li><strong>Stratholme</strong>
+	<ul>
+		<li>Fixed an issue that allowed players to mount inside Stratholme.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Enemies and NPCs</strong></p>
+
+<ul>
+	<li>Silverpine Forest - Fixed an issue where Ivar the Foul was respawning more slowly than intended.</li>
+	<li>Teldrassil - Spawn time reduced for Ferocitas the Dream Eater.</li>
+	<li>Un’goro Crater - Fixed an issue that was causing Young Diemetradons to spawn at level 58 (rather than 51 to 52).</li>
+	<li>Zephras - Malduko Cloudcrush now respawns slightly more slowly.</li>
+</ul>
+
+<p><strong>Items</strong></p>
+
+<ul>
+	<li>Fixed an issue with the Pouch of Violet Dust preventing players from receiving an extra hour of duration of the Camp Benefits aura as intended.</li>
+	<li>Fixed a bug that prevented Waylaid Crates and Craftsman's Writs from dropping inside dungeons.</li>
+	<li>Berdun's Trusty Rifle no longer has random stats and is not Bind-on-Equip.</li>
+	<li>Fixed a bug causing Nifty Stopwatch to share a cooldown with Dash, Blink, Sprint, and other movement abilities.</li>
+	<li>Zephrali Greatstaff and Fallen Dragon's Scepter now appear correctly oriented when sheathed on the player's back.</li>
+	<li>Gloves of Holy Might now work as intended.</li>
+</ul>
+
+<p><strong>Player versus Player</strong></p>
+
+<ul>
+	<li>Removed an invisible wall that was incorrectly blocking the roof of the Alliance base in Warsong Gulch. Please be careful up there.</li>
+</ul>
+
+<p><strong>Quests</strong></p>
+
+<ul>
+	<li>"The Monster Surfaces" quest item is now available to all players in a party.</li>
+	<li>“Croaky's Head” is now available to all players in a party.</li>
+	<li>“Elmpaw's Head” is now available to all players in a party.</li>
+	<li>Mistreating Astor Hadren during the quest “The Deathstalkers” should now properly anger him, allowing you to fight him.</li>
+	<li>Fixed a bug preventing Jom-jom from continuing his escape on “Jom-jom’s Escape”.</li>
+	<li>The door available after the quest “Ever After” should now correctly teleport players who interact with the door.</li>
+	<li>Fixed a bug keeping Terry Longdrink alive during the quest "Unwelcome Guests".</li>
+	<li>Fixed an issue where the quest "Find Bingles" was incorrectly categorized in Ironforge, rather than Loch Modan.</li>
+	<li>Updated Skonk's list to be readable by everyone going on "A Quick Grocery Run".</li>
+	<li>Henrig Lonebrow’s Journal now respawns more quickly, so that more players can get started on “Lonebrow's Journal”. It has also moved slightly down the road. Look for a similar skeleton to mark the location.</li>
+	<li>Addressed an issue that could prevent players from looting Berard's Journal from Berard's Bookshelf for “A Recipe for Death”.</li>
+	<li>Resolved an issue preventing completion of “Fetch ‘n’ Fletch”.</li>
+	<li>Fixed an issue where restarting the Rogue quest “Mission: Possible not Probable” was much less possible than intended.</li>
+	<li>Resolved an issue where Jezap Jinglesprocket could fail to provide players a “Bloodmaster’s Ring”.</li>
+	<li>Fixed an issue during the quest "Feathers in Flight" where players below level 60 could not loot the Hyjal Owl Nests.</li>
+</ul>
+
+<p><strong>Races</strong></p>
+
+<ul>
+	<li><strong>Tauren</strong>
+
+	<ul>
+		<li>Cultivation now correctly only goes on cooldown after completing the cast.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>World</strong></p>
+
+<ul>
+	<li>Lowered the population of players in various zones where there was significant congestion.
+	<ul>
+		<li><em>Developers' notes: We've made this an even bigger change on the PvP ruleset, following feedback from players that they felt overcrowded in several places. We will continue to monitor how zones feel and make further adjustments as necessary.</em></li>
+	</ul>
+	</li>
+	<li>Resolved an issue where the flight path from Camp Taurajo to Thunder Bluff could unintentionally go through objects.</li>
+</ul>
+
+<hr />
+<p><strong><span style="color: #daa520;">November 6, 2026</span></strong></p>
+
+<p><strong>Classes</strong></p>
+
+<ul>
+	<li>Fixed an issue with the Quick and the Dead Legacy Talent where it sometimes did not work as intended.</li>
+	<li><strong>Cooldown Manager</strong>
+	<ul>
+		<li>The Cooldown Manager will now correctly display the duration of crowd control spells at all times, even when diminishing returns or mechanic reductions (like orc stun reduction) are factors.</li>
+	</ul>
+	</li>
+	<li><strong>Druid</strong>
+	<ul>
+		<li>Bloom will now correctly heal the target.</li>
+		<li>Fixed a bug where the tooltip of Bear Form claimed an incorrect health value increase. The functionality was correct, but the wrong value was reported.</li>
+		<li>The tooltip for Ravage reported an incorrect value for its damage, and the tooltip has been corrected. There was no change made to damage done.</li>
+		<li>Fixed the tooltip for Swiftmend to no longer incorrectly mention consuming the effect.</li>
+	</ul>
+	</li>
+	<li><strong>Mage</strong>
+	<ul>
+		<li>Fixed an issue where Mages were still learning the Research spell and then losing it upon relogging. This spell should not exist, and you should only have the Study spell after completing the relevant quest.</li>
+		<li>Fixed an issue with Arcane Blast where its duration was not properly 18 seconds.</li>
+	</ul>
+	</li>
+	<li><strong>Rogue</strong>
+	<ul>
+		<li>Shank will now display Rank 1 and Rank 2 in the tooltips.</li>
+		<li>While Boot Knife is talented, Shank will now correctly display the number of Combo Points it grants.</li>
+	</ul>
+	</li>
+	<li><strong>Warlock</strong>
+	<ul>
+		<li>Voidwalker base health increased by about 40 at all levels.</li>
+		<li>The Soul Siphon talent no longer incorrectly causes Wrack to increase its own damage.</li>
+	</ul>
+	</li>
+	<li><strong>Warrior</strong>
+	<ul>
+		<li>Fixed the tooltip for Reckless Swings to mention that it activates Gore Drinker.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Dungeons</strong></p>
+
+<ul>
+	<li>Fixed an issue that would prevent Zaetar's Spirit from spawning after defeating Princess Theradras in Maraudon.</li>
+	<li>Fixed an issue that could cause some creatures inside Blackmaw Hold and The Drowned City to erroneously disengage.</li>
+	<li>The instance portal should now correctly teleport you inside The Drowned City</li>
+</ul>
+
+<p><strong>Enemies and NPCs</strong></p>
+
+<ul>
+	<li>Dun Morogh - Fixed an issue where the troggs in Grol'bolar Quarry would respawn too quickly.</li>
+	<li>Durotar - Ridgeshade Lurkers now correctly have loot.</li>
+	<li>Riverglades - Krek the Noxious now has correct loot when defeated.</li>
+	<li>Swamp of Sorrows - Fixed an issue where Pelluk would sometimes not spawn.</li>
+	<li>Teldrassil - Fixed an issue where Lasher Sproutlings, Blooming Lashers, and Wrathvine were immune to nature damage.</li>
+</ul>
+
+<p><strong>Items</strong></p>
+
+<ul>
+	<li>Searing Dagger is now only activated by spells that have a damaging component.</li>
+</ul>
+
+<p><strong>Professions</strong></p>
+
+<ul>
+	<li><strong>Leatherworking</strong>
+
+	<ul>
+		<li>Tanning Rack skill requirement lowered to 125 (was 140). This prevents it from being an obstacle to crafting various Leatherworking patterns that require 125 skill. Tanning Rack skill-ups lowered by 15 skill points to account for this.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>Quests</strong></p>
+
+<ul>
+	<li>Resolved an issue with the quest “Vorsha the Lasher” rudely lashing everyone in the zone.</li>
+	<li>Brewed a fresh pot of Darnassus’s finest coffee for Kerlonian Evershade so he falls asleep less often during "The Sleeper Has Awakened". Players now also start with the Horn of Awakening item to wake him up when needed.</li>
+	<li>The quest "Rough Wolf Pelts" is now automatically cancelled if you unlearn the Skinning skill.</li>
+	<li>Resolved an issue with "Rediscovering the Light" where players were sometimes unable to heal NPCs.</li>
+	<li>Fixed an issue during the quest "Ammo for Rumbleshot" where players could not see loot if interacting immediately following another player.</li>
+	<li>Resolved an issue where some quest item drops in Riverglades were not shared by players in a party.</li>
+	<li>"Never Saddle on Quality" spawns and quest item drops should now be more plentiful.</li>
+	<li>The Abomimable Head dropped from The Baron in the Ruins of Lordaeron dungeon will now properly offer the quest "Unending Torment" for Horde players at level 15 (was level 16).</li>
+	<li>Damp Note drop rate increased. Eww.</li>
+</ul>
+
+<p><strong>Races</strong></p>
+
+<ul>
+	<li><strong>Night Elf</strong>
+
+	<ul>
+		<li>Fixed a bug granting Shadowmelded Druids access to Ravage and Pounce.</li>
+	</ul>
+	</li>
+	<li><strong>Orc</strong>
+	<ul>
+		<li>Fixes an issue where some Warlock pet abilities were benefitting too much from the Orc Command racial ability.</li>
+	</ul>
+	</li>
+</ul>
+
+<p><strong>World</strong></p>
+
+<ul>
+	<li>Deployed some improvements to the visibility of other players and their targets across relatively large distances.</li>
+	<li>Thunder Bluff - Fixed an issue where the Barbershop was darker than intended. We moooved the lights around.</li>
+</ul>
+
+<hr />
+<p><strong><span style="color: #daa520;">November 5, 2026</span></strong></p>
+
+<p><strong>Enemies and NPCs</strong></p>
+
+<ul>
+	<li>Durotar - Fixed an issue where Yarrog Baneshadow was respawning more slowly than intended.</li>
+	<li>Zephras - Lotheluum Starbreeze now offers training to Druids as expected.</li>
+	<li>Dustwallow Marsh - Fixed an issue where some murlocs in Dustwallow Marsh were respawning too quickly.</li>
+	<li>Swamp of Sorrows - Fixed an issue where Pelluk would sometimes not spawn.</li>
+</ul>
+
+<p><strong>Items</strong></p>
+
+<ul>
+	<li>Fixed an issue where trade supply vendors on Zephras Isle didn't sell apprentice tradeskill bags.</li>
+	<li>Mild Spices now sell to vendors for 1 copper each (was 2 copper).</li>
+</ul>
+
+<p><strong>Player versus Player</strong></p>
+
+<ul>
+	<li>Fixed an issue where Plainsrunning could be stacked in a battleground's preparation phase.</li>
+	<li>Plainsrunning can no longer stack and stacks will be cancelled when carrying a flag in a battleground.</li>
+</ul>
+
+<p><strong>Quests</strong></p>
+
+<ul>
+	<li>Fixed an issue with incorrect text in "The Sisterhood of Elune".</li>
+	<li>Deathstalker Erland respawns much more quickly for the quest "Escorting Erland".</li>
+</ul>
+</div></div></div><div class="space-medium"></div><div class="space-normal"></div></div></div></div></article></main><div class="Divider"></div><blz-social-section><blz-image slot="background" src="https://blz-contentstack-images.akamaized.net/v3/assets/blt3452e3b114fab0cd/bltc84f261fbf1df38b/66a95ecef86a4a0858e0ff5b/Pane-dirtLight.jpg"></blz-image><h2 slot="header">Follow Warcraft</h2><blz-icon-group variant="large" slot="icons"><a href="https://www.facebook.com/Warcraft" target="_blank"><blz-icon icon="facebook"></blz-icon></a><a href="https://x.com/warcraft" target="_blank"><blz-icon icon="twitter"></blz-icon></a><a href="https://www.youtube.com/user/WorldofWarcraft" target="_blank"><blz-icon icon="youtube"></blz-icon></a><a href="https://www.reddit.com/r/wow" target="_blank"><blz-icon icon="reddit"></blz-icon></a><a href="https://www.instagram.com/warcraft" target="_blank"><blz-icon icon="instagram"></blz-icon></a></blz-icon-group></blz-social-section><div class="Pane z-index-above" data-lazyload-modifier="Pane--dirtDark"><div class="Pane-bg"><div class="Pane-overlay"></div></div><div class="Pane-content"><blz-nav-footer legal-title-id="5730135" legal-subtitle-id="15" supported-locales='["en-us","en-gb","de-de","es-es","es-mx","fr-fr","it-it","pt-br","ru-ru","ko-kr","zh-tw"]' cookies-url="https://www.blizzard.com/cookies"><script src="https://navbar.blizzard.com/static/v1/footer.js" async="async" fetchpriority="low"></script></blz-nav-footer></div></div></div></div><div class="Photoswipe pswp Photoswipe--modal Photoswipe--wow" name="modal" tabindex="-1" role="dialog" aria-hidden="true"><div class="pswp__bg"></div><div class="pswp__scroll-wrap"><div class="pswp__container"><div class="pswp__item"></div><div class="pswp__item"></div><div class="pswp__item"></div></div><div class="pswp__ui pswp__ui--hidden"><div class="pswp__top-bar Photoswipe-top"><div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button><button class="pswp__button pswp__button--share" title="Share"></button><button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button><button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button><div class="pswp__preloader"><div class="pswp__preloader__icn"><div class="pswp__preloader__cut"><div class="pswp__preloader__donut"></div></div></div></div></div><div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"><div class="pswp__share-tooltip"></div></div><div class="pswp__caption"><div class="pswp__caption__center"></div></div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button><button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button><div class="Photoswipe-prev" title="Previous (arrow left)"><span class="Icon Icon--prev"></span></div><div class="Photoswipe-next" title="Next (arrow right)"><span class="Icon Icon--next"></span></div></div></div></div><div class="Photoswipe pswp Photoswipe--lightbox Photoswipe--wow" name="lightbox" tabindex="-1" role="dialog" aria-hidden="true"><div class="pswp__bg"></div><div class="pswp__scroll-wrap"><div class="pswp__container"><div class="pswp__item"></div><div class="pswp__item"></div><div class="pswp__item"></div></div><div class="pswp__ui pswp__ui--hidden"><div class="pswp__top-bar Photoswipe-top"><div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button><button class="pswp__button pswp__button--share" title="Share"></button><button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button><button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button><div class="pswp__preloader"><div class="pswp__preloader__icn"><div class="pswp__preloader__cut"><div class="pswp__preloader__donut"></div></div></div></div></div><div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"><div class="pswp__share-tooltip"></div></div><div class="pswp__caption"><div class="pswp__caption__center"></div></div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button><button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button><div class="Photoswipe-prev" title="Previous (arrow left)"><span class="Icon Icon--prev"></span></div><div class="Photoswipe-next" title="Next (arrow right)"><span class="Icon Icon--next"></span></div></div></div></div><script src="https://assets-bwa.worldofwarcraft.blizzard.com/runtime.56ec17f7c1f2c41dbb25.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/responsive-blogs.bbbdc9d3fa51917c64bc.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/vendor.20472479c3886ad3246b.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/632.2053b28d7a525bb5fd2b.js"></script><script src="https://assets-bwa.worldofwarcraft.blizzard.com/news.6a3ee7fc003dfc8a22da.js"></script><script id="model">model = {};</script><script id="settings">settings = {"x-powered-by":false,"etag":"weak","env":"production","query parser":"extended","subdomain offset":2,"trust proxy":true,"views":"/usr/src/app/templates","jsonp callback name":"callback","view cache":true,"view engine":"pug"};</script></body></html>

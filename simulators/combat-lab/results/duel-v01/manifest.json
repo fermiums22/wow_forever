@@ -1,0 +1,13 @@
+{
+  "version": "duel-scenarios-0.1",
+  "runs": 27000,
+  "files": {
+    "calculator/engine.js": "1e273b93c9cbbc3f67dea4264bc26d744e9aab65649691a83cdf8e6fd3e7037d",
+    "research/duel-opponent.cjs": "a428635554e51a979d7037363e0609602d12bd55d954d06f3b64ce2287478fac",
+    "tools/run_duels.cjs": "92d6777894ee3417f7e74953a1f4ba2825bb2f0555f7e1c8c44ab1ce7af84c79",
+    "data/duel-profiles.json": "08f5689a26e0ca0032c29c167b13d9165c7d6482cac7f34f88cf862ab2ec2aa8",
+    "data/model.json": "569ead7cc60df9e1981eee4a656251d9f03965c2b61eef16cd2e3e29560b0369",
+    "data/builds.json": "6568c65e3e431bf4ffd9913ff28ac8dc53d08c5a7f39158206c360afdc7077cf",
+    "calculator/data.json": "cc7e0a9fa431ca2208312305972a622d3b2812e4bdf85920c53eda611b77e219"
+  }
+}

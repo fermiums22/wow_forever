@@ -1,0 +1,17 @@
+[
+  {
+    "tree": "affliction",
+    "url": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/302.jpg",
+    "sha256": "0637f19248dd561319559231d3cf66970fd729b01624631a8a00fda4352b3a65"
+  },
+  {
+    "tree": "demonology",
+    "url": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/303.jpg",
+    "sha256": "43ca81c190df591ddf17941e9e47fcb7054a7729ed96ce2a2292609cd159c4bc"
+  },
+  {
+    "tree": "destruction",
+    "url": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/301.jpg",
+    "sha256": "54fb43659e1ab27d1fc44b79fa29cb890b4122fc3e6303788021ff3a05dced41"
+  }
+]

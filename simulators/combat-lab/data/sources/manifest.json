@@ -1,0 +1,80 @@
+[
+  {
+    "name": "gunba_readme",
+    "url": "https://raw.githubusercontent.com/gunba/wow-forever-sim/forever/README.md",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 29308,
+    "sha256": "efd27dab147870cd2d393dda26f15db460827d0927cb42eff42c9c9d858b1531"
+  },
+  {
+    "name": "gunba_tree",
+    "url": "https://api.github.com/repos/gunba/wow-forever-sim/git/trees/forever?recursive=1",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 1724296,
+    "sha256": "65ca55d09d1cd7db9e240fa362654f4b60bfa139102f896e5b7d89fc2897445e"
+  },
+  {
+    "name": "gunba_commit",
+    "url": "https://api.github.com/repos/gunba/wow-forever-sim/commits/forever",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 8824,
+    "sha256": "cbe9b29dc7105954a879b35c31c8cccdb125ab124a577757f24dbc1a24528b8e"
+  },
+  {
+    "name": "wowcamp",
+    "url": "https://wowcamp.fun/en/tools/talents/warlock/",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 89517,
+    "sha256": "da768ea7e5d891342a0429e7d51d002176c722a5d43bf1cb07060b31c864146e"
+  },
+  {
+    "name": "metammo",
+    "url": "https://metammo.com/wow-forever/talents/warlock",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 444478,
+    "sha256": "ecae32a872463a14b6c518758c24de02d0d025dc026ce89d7ff55f8614a65a5a"
+  },
+  {
+    "name": "icyveins",
+    "url": "https://www.icy-veins.com/wow-forever/warlock-talent-calculator",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 143568,
+    "sha256": "2eb20c8c2434e40f42025c62152fca9234b721cd6dfa39220eb7c18a0a1d7867"
+  },
+  {
+    "name": "dpsforever",
+    "url": "https://dpsforever.com/warlock",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 4955,
+    "sha256": "a73cb5b6ed7fa3a6ffcbe03734fe98e8079aa81f7721b3755a17218dfc1df423"
+  },
+  {
+    "name": "wowforeversim",
+    "url": "https://wowforeversim.com/",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 8963,
+    "sha256": "c8b9ae9eb24ce092170c4ba12a8c24c730e3939cfffffc10e649072234f2e68f"
+  },
+  {
+    "name": "skillcapped",
+    "url": "https://www.skill-capped.com/wowarticles/forever/guides/demonology-warlock-pvp-guide/talents/",
+    "retrieved_date": "2026-11-13",
+    "http_status": 200,
+    "bytes": 81947,
+    "sha256": "bf72640714acea6f4847bc2e4d08fd2014530e2192ec59bbd7f73b6d0dc1275f"
+  },
+  {
+    "name": "mobalytics",
+    "url": "https://mobalytics.gg/wow-forever/classes/destruction-warlock-pvp-guide",
+    "retrieved_date": "2026-11-13",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=HsSshS3h6wM",
+    "description": "Grand final dual POV compilation",
+    "watched": false,
+    "access": "Web fetch throttled",
+    "discovery_source": "https://wowforever.info/the-forever-open"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7yF5xPmHgYE&t=36300s",
+    "description": "Kragar Duels broadcast, grand final at 10:05:00",
+    "watched": false,
+    "selected_frames_visually_reviewed": true,
+    "access": "Metadata and selected original frames downloaded successfully with yt-dlp and ffmpeg; whole video not watched",
+    "discovery_source": "https://wowforeverclub.com/events/forever-open/finalists/"
+  }
+]

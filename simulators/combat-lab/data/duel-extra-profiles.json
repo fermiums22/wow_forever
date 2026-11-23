@@ -1,0 +1,16 @@
+{
+ "status":"Scenario assumptions, NOT full class implementations. Same provisional spell model as duel-v01.",
+ "sources":{
+  "mage":"https://forevercraft.ru/abilities/mage/",
+  "priest":"https://forevercraft.ru/abilities/priest/",
+  "hunter":"https://forevercraft.ru/abilities/hunter/",
+  "warlock":"https://forevercraft.ru/abilities/warlock/"
+ },
+ "profiles":{
+  "mage":{"hp":5000,"dps":225,"move":0.24,"los":0.12,"interrupt":0.5,"dispel":0,"pet_focus":0.06,"shieldDuration":10,"shieldThreshold":0.3,"shieldDamageMultiplier":0},
+  "priest":{"hp":5800,"dps":170,"move":0.1,"los":0.06,"interrupt":0.1,"dispel":0.15,"pet_focus":0.05,"mana":5500,"healAmount":1500,"healCost":650,"healCast":2.5,"healThreshold":0.5,"healPause":2,"absorbAmount":900,"absorbCost":400,"absorbCooldown":15},
+  "hunter":{"hp":5500,"dps":240,"move":0.3,"los":0.08,"interrupt":0.18,"dispel":0,"pet_focus":0.12,"burstAt":8,"burstCooldown":35,"burstDuration":5,"burstMultiplier":1.4,"retreatDuration":0,"retreatDamageFraction":1},
+  "warlock":{"hp":6000,"dps":210,"move":0.14,"los":0.06,"interrupt":0.3,"dispel":0,"pet_focus":0.1,"enemyPetHp":3000}
+ },
+ "limitations":["Mage immunity blocks outgoing damage but other mage spells/roots/blink/reset are abstracted","Priest absorb, mana and healing are scenario values; no full dispel/CC strategy","Hunter damage combines player and pet; no dead-zone simulation, trap or pet focus micro","Warlock opponent has finite 30% pet transfer but no explicit pet resummon or Life Tap","Shared 4-second interrupt lock and probabilities are assumptions, not class-specific verified cooldowns","Unsupported player talents may be sampled but receive no invented effects"]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-13",
+  "kind": "Mechanics matchup audit, not a win-rate experiment",
+  "source": "https://forevercraft.ru/abilities/{class}/",
+  "source_status": "Secondary client-derived reference, reported client 1.60.1.70888; unconfirmed ranks must not be promoted to facts",
+  "retracted_inferences": [
+    "The previous synthetic win-rate ranking does not establish which specialization wins real PvP.",
+    "A class DPS profile with random interrupts is not a complete implementation of that class.",
+    "An average across random legal talent builds does not rank optimized builds.",
+    "Pet crowd control alone must not be equated with pet death or automatic loss of Soul Link."
+  ],
+  "engine_critical_gaps": ["Mortal Strike healing reduction", "Tremor and Grounding Totems", "Class-specific school lockouts", "Full Fear/Seduction/rogue control and DR", "Enemy dispel choice and GCD opportunity cost", "Geometry and pursuit", "Engineering", "Multiple unsupported player talents"],
+  "matchups": [
+    {"class":"warrior","condition":"Arms with Mortal Strike; other specs must be tested separately","verified_tools":["Mortal Strike reduces healing 50% for 10 seconds","Pummel locks school 4 seconds","Berserker Rage fear immunity 10 seconds","Intercept stun"],"inference":"Healing-only defense loses value under Mortal Strike; Soul Link plus Molten Skin protects immediately. Intensity does not stop Pummel. Do not sacrifice pet while freely focused."},
+    {"class":"rogue","condition":"Opener and Kidney Shot; talent variants separately","verified_tools":["Kick locks school 5 seconds","Kidney Shot","Stealth and control"],"inference":"Passive protection covers inability to cast. Two damage schools preserve some options after a school lock, but neither works during stun or general silence.","uncertain":"Wound Poison rank in this source is explicitly unconfirmed; excluded from quantitative comparison."},
+    {"class":"paladin","condition":"Healer or damage build","verified_tools":["Cleanse removes one harmful magic effect","Divine Shield immunity 12 seconds"],"inference":"Immolate removal denies Conflagrate; immunity wastes an all-in. Affliction magic DoTs also face removal. Pressure must be coordinated with healer control."},
+    {"class":"shaman","condition":"All specs with baseline totems; healing build separately","verified_tools":["Earth Shock locks school 2 seconds","Tremor removes fear/charm/sleep","Grounding redirects a harmful spell"],"inference":"Both fear and succubus control need totem management; sacrifice removes a separate unit that can attack totems. Neither raw burst nor dots resolve this automatically."},
+    {"class":"mage","condition":"Frost with Ice Block; Improved Counterspell only if allocated","verified_tools":["Counterspell locks school 10 seconds","Blink removes stun/root","Ice Block immunity","Remove Lesser Curse removes a curse or Bane"],"inference":"Single-school affliction is more exposed to shadow lock; dual-school damage retains alternatives outside blanket silence. Havoc is removable; immunity can waste sacrifice burst."},
+    {"class":"priest","condition":"Healer; Silence only for a build taking that talent","verified_tools":["Dispel Magic removes two harmful magic effects from ally","Healing and absorption","Talent Silence"],"inference":"Repeated dispel can remove Immolate or affliction effects. Coordinate control/interrupt and reapplication; do not model the priest as only a healing health pool."},
+    {"class":"hunter","condition":"Player and pet treated as separate units","verified_tools":["Viper Sting drains mana","Freezing Trap crowd control breaks on damage","Pet pressure"],"inference":"Resource loss and simultaneous pet pressure matter. Soul Link needs pet survival; affliction can maintain applied dots while moving. No universal winner follows from the tool list."},
+    {"class":"druid","condition":"Feral and Restoration must be separate scenarios","verified_tools":["Remove Curse removes curse or Bane","Feral Charge talent interrupts","Bash stun","Healing"],"inference":"Havoc is not guaranteed uptime. Burst must coincide with unavailable healing/control answers; sustained pressure must account for cleansing and repositioning."},
+    {"class":"warlock","condition":"Pet and specialization explicitly selected","verified_tools":["Soul Link transfers damage while demon active","Fear","Damage over time and direct damage"],"inference":"Pet survival, opposing control and school lock determine available damage windows. A single enemy HP/DPS profile is insufficient."}
+  ],
+  "decision": {
+    "scope":"Rogue + Warlock 2v2, a defensible starting choice rather than a mathematically established global optimum",
+    "build":"0/21/30 Soul Link destruction",
+    "rationale":["Immediate mitigation under focus", "Both fire and shadow offense", "Coordinated direct damage with rogue control"],
+    "not_justified":["Always use succubus", "Always sacrifice pet before burst", "Havoc is mandatory against every healer", "Affliction is always worse"],
+    "havoc_policy":"Useful for pressure on two targets; inappropriate when copied damage breaks the intended control chain; removable by mage/druid.",
+    "sacrifice_policy":"Situational finishing attempt; exchanges pet damage, control and Soul Link for fire-only damage bonus."
+  },
+  "coverage":"Nine-class counterplay audit completed. Not all legal enemy talent combinations, racial abilities, equipment sets, partners, positioning or action sequences enumerated. No new win rates generated."
+}

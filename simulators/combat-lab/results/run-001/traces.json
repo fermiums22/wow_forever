@@ -1,0 +1,7590 @@
+{
+  "reference_b": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 4.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 501.45,
+      "tick": false
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 261.84,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 9.1,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 9.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 10.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 10.8,
+      "event": "decision_error"
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 261.84,
+      "tick": true
+    },
+    {
+      "t": 12.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 14.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 14.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 256.83,
+      "tick": true
+    },
+    {
+      "t": 18.2,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 18.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 20.1,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.1,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 501.45,
+      "tick": false
+    },
+    {
+      "t": 21.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 21.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 22.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 23.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 23.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 24.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 25.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 26.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 27.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 28.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 29.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 303.86,
+      "tick": false
+    },
+    {
+      "t": 29.8,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 30.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 31.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 31.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 33.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 261.84,
+      "tick": true
+    },
+    {
+      "t": 33.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 85.61,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 34.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 35.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 35.7,
+      "event": "healthstone"
+    },
+    {
+      "t": 35.7,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 35.7,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 501.45,
+      "tick": false
+    },
+    {
+      "t": 35.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 37.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 37.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 39.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 40.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 41.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 41.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 43.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 43.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 43.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 44.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 45.0,
+      "event": "interrupt",
+      "spell": "Searing Pain"
+    },
+    {
+      "t": 45.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 46.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 47.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 49.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 49.7,
+      "event": "decision_error"
+    },
+    {
+      "t": 49.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 51.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 52.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 55.6,
+      "event": "decision_error"
+    },
+    {
+      "t": 57.1,
+      "event": "summon_start"
+    },
+    {
+      "t": 57.6,
+      "event": "summon_complete"
+    }
+  ],
+  "published_0": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.23,
+      "tick": true
+    },
+    {
+      "t": 5.3,
+      "event": "decision_error"
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.23,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 6.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 7.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.23,
+      "tick": true
+    },
+    {
+      "t": 8.3,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.45,
+      "tick": true
+    },
+    {
+      "t": 9.8,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 430.74,
+      "tick": false
+    },
+    {
+      "t": 10.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 11.5,
+      "event": "failed_los",
+      "spell": "Searing Pain"
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.45,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 247.71,
+      "tick": true
+    },
+    {
+      "t": 12.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 15.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 17.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 18.1,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 19.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 20.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 21.1,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 23.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 23.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 24.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 24.1,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 24.6,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 26.1,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 287.16,
+      "tick": false
+    },
+    {
+      "t": 26.3,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 27.1,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 27.8,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 287.16,
+      "tick": false
+    },
+    {
+      "t": 28.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 29.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 30.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 30.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.23,
+      "tick": true
+    },
+    {
+      "t": 30.1,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 31.2,
+      "event": "healthstone"
+    },
+    {
+      "t": 31.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 32.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.23,
+      "tick": true
+    },
+    {
+      "t": 33.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 33.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 33.1,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.23,
+      "tick": true
+    },
+    {
+      "t": 34.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 35.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 36.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.45,
+      "tick": true
+    },
+    {
+      "t": 36.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 37.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 37.5,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 38.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.45,
+      "tick": true
+    },
+    {
+      "t": 39.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 40.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.45,
+      "tick": true
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 40.5,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 40.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 42.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.45,
+      "tick": true
+    },
+    {
+      "t": 43.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 43.5,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 44.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 46.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 46.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 46.5,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 165.14,
+      "tick": true
+    },
+    {
+      "t": 48.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.68,
+      "tick": true
+    },
+    {
+      "t": 49.5,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 141.66,
+      "tick": true
+    },
+    {
+      "t": 49.5,
+      "event": "summon_start"
+    },
+    {
+      "t": 50.0,
+      "event": "summon_complete"
+    },
+    {
+      "t": 50.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 157.94,
+      "tick": true
+    },
+    {
+      "t": 51.6,
+      "event": "decision_error"
+    },
+    {
+      "t": 52.5,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 160.33,
+      "tick": true
+    }
+  ],
+  "published_1": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Siphon Life",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 7.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 7.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 9.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 418.41,
+      "tick": false
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 9.8,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 10.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 10.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 88.59,
+      "tick": true
+    },
+    {
+      "t": 11.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 13.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 14.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 14.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 16.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 18.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 18.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 19.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 19.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 21.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 22.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 23.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 23.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 24.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 25.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 25.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 27.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 28.1,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 574.92,
+      "tick": false
+    },
+    {
+      "t": 28.3,
+      "event": "healthstone"
+    },
+    {
+      "t": 28.3,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 28.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 30.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 30.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 30.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 31.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 32.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 33.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 33.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 218.86,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 34.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 36.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 36.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 36.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 37.7,
+      "event": "cast_start",
+      "spell": "Siphon Life",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 38.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 39.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 39.4,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 40.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 40.7,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 42.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 42.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 42.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 43.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 43.7,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 44.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 44.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 45.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 218.86,
+      "tick": true
+    },
+    {
+      "t": 45.5,
+      "event": "decision_error"
+    },
+    {
+      "t": 46.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 46.7,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 48.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 48.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 49.7,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 59.06,
+      "tick": true
+    },
+    {
+      "t": 50.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 50.3,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 51.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    }
+  ],
+  "published_2": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 49.42,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Siphon Life",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 49.42,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 6.6,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 443.5,
+      "tick": false
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 49.42,
+      "tick": true
+    },
+    {
+      "t": 7.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 8.3,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 300.31,
+      "tick": true
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 98.84,
+      "tick": true
+    },
+    {
+      "t": 10.3,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 212.44,
+      "tick": false
+    },
+    {
+      "t": 10.5,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 10.5,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 426.38,
+      "tick": false
+    },
+    {
+      "t": 10.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 98.84,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 300.31,
+      "tick": true
+    },
+    {
+      "t": 12.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 197.69,
+      "tick": true
+    },
+    {
+      "t": 13.7,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 13.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 15.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 98.84,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 16.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 148.26,
+      "tick": true
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 212.44,
+      "tick": false
+    },
+    {
+      "t": 18.2,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 148.26,
+      "tick": true
+    },
+    {
+      "t": 19.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 19.9,
+      "event": "healthstone"
+    },
+    {
+      "t": 20.1,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 20.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 20.9,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 148.26,
+      "tick": true
+    },
+    {
+      "t": 20.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 97.76,
+      "tick": true
+    },
+    {
+      "t": 21.1,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 380.19,
+      "tick": true
+    },
+    {
+      "t": 21.5,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 21.9,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 148.26,
+      "tick": true
+    },
+    {
+      "t": 22.1,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 190.09,
+      "tick": true
+    },
+    {
+      "t": 22.15,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 22.9,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 296.53,
+      "tick": true
+    },
+    {
+      "t": 23.0,
+      "event": "interrupt",
+      "spell": "Wrack"
+    },
+    {
+      "t": 23.0,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 23.0,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 426.38,
+      "tick": false
+    },
+    {
+      "t": 23.05,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 24.35,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 24.7,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 24.85,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 148.26,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 26.05,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 26.2,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 27.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 27.35,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 27.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 29.05,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 29.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 29.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 49.42,
+      "tick": true
+    },
+    {
+      "t": 30.35,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 150.16,
+      "tick": true
+    },
+    {
+      "t": 30.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 30.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 443.5,
+      "tick": false
+    },
+    {
+      "t": 31.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 49.42,
+      "tick": true
+    },
+    {
+      "t": 32.05,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 60.78,
+      "tick": true
+    },
+    {
+      "t": 32.6,
+      "event": "decision_error"
+    }
+  ],
+  "published_3": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 2.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 3.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 460.23,
+      "tick": false
+    },
+    {
+      "t": 4.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 69.94,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 6.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 128.78,
+      "tick": true
+    },
+    {
+      "t": 7.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 8.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 93.25,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 9.6,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 420.63,
+      "tick": false
+    },
+    {
+      "t": 9.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 128.78,
+      "tick": true
+    },
+    {
+      "t": 9.8,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 9.8,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 1125.65,
+      "tick": false
+    },
+    {
+      "t": 10.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 111.9,
+      "tick": true
+    },
+    {
+      "t": 11.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 12.55,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 12.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 231.8,
+      "tick": true
+    },
+    {
+      "t": 13.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 14.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 111.9,
+      "tick": true
+    },
+    {
+      "t": 14.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 15.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 15.5,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 15.55,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 258.09,
+      "tick": true
+    },
+    {
+      "t": 15.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 154.54,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 17.0,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 357.47,
+      "tick": false
+    },
+    {
+      "t": 17.2,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 18.55,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 18.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 154.54,
+      "tick": true
+    },
+    {
+      "t": 18.7,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 357.47,
+      "tick": false
+    },
+    {
+      "t": 18.9,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 20.4,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 357.47,
+      "tick": false
+    },
+    {
+      "t": 20.6,
+      "event": "healthstone"
+    },
+    {
+      "t": 20.6,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.6,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 552.28,
+      "tick": false
+    },
+    {
+      "t": 21.55,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 21.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 154.54,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 22.3,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 23.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 23.8,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 23.8,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 1125.65,
+      "tick": false
+    },
+    {
+      "t": 24.55,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 25.5,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 27.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 29.4,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 29.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 55.95,
+      "tick": true
+    },
+    {
+      "t": 30.45,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 154.54,
+      "tick": true
+    },
+    {
+      "t": 30.9,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 420.63,
+      "tick": false
+    },
+    {
+      "t": 31.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 31.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 55.95,
+      "tick": true
+    },
+    {
+      "t": 32.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 32.6,
+      "event": "decision_error"
+    },
+    {
+      "t": 33.45,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 154.54,
+      "tick": true
+    },
+    {
+      "t": 33.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 55.95,
+      "tick": true
+    },
+    {
+      "t": 33.85,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 34.1,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 34.1,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 1125.65,
+      "tick": false
+    },
+    {
+      "t": 35.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 111.9,
+      "tick": true
+    }
+  ],
+  "published_4": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 2.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 3.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 460.23,
+      "tick": false
+    },
+    {
+      "t": 4.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 69.94,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 6.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 128.78,
+      "tick": true
+    },
+    {
+      "t": 7.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 8.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 93.25,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 9.6,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 271.07,
+      "tick": false
+    },
+    {
+      "t": 9.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 128.78,
+      "tick": true
+    },
+    {
+      "t": 9.8,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 9.8,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 1088.13,
+      "tick": false
+    },
+    {
+      "t": 10.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.17,
+      "tick": true
+    },
+    {
+      "t": 11.5,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.25,
+      "tick": true
+    },
+    {
+      "t": 12.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 149.38,
+      "tick": true
+    },
+    {
+      "t": 13.0,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 271.07,
+      "tick": false
+    },
+    {
+      "t": 13.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 14.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 14.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 108.17,
+      "tick": true
+    },
+    {
+      "t": 14.7,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 15.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 149.38,
+      "tick": true
+    },
+    {
+      "t": 15.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 124.74,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 16.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 162.25,
+      "tick": true
+    },
+    {
+      "t": 17.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 243.38,
+      "tick": true
+    },
+    {
+      "t": 18.5,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 345.56,
+      "tick": false
+    },
+    {
+      "t": 18.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 149.38,
+      "tick": true
+    },
+    {
+      "t": 18.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 18.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 124.74,
+      "tick": true
+    },
+    {
+      "t": 19.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 243.38,
+      "tick": true
+    },
+    {
+      "t": 20.2,
+      "event": "healthstone"
+    },
+    {
+      "t": 20.2,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.2,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 1067.74,
+      "tick": false
+    },
+    {
+      "t": 21.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 149.38,
+      "tick": true
+    },
+    {
+      "t": 21.9,
+      "event": "decision_error"
+    },
+    {
+      "t": 21.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 124.74,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 243.38,
+      "tick": true
+    },
+    {
+      "t": 23.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 24.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 124.74,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 25.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 26.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 27.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.08,
+      "tick": true
+    },
+    {
+      "t": 27.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 124.74,
+      "tick": true
+    },
+    {
+      "t": 28.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 29.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 54.08,
+      "tick": true
+    },
+    {
+      "t": 29.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 31.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 31.2,
+      "event": "decision_error"
+    }
+  ],
+  "published_5": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 2.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 3.9,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 4.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 4.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 5.6,
+      "event": "decision_error"
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 6.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 7.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 8.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 9.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 10.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 10.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 10.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 11.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 11.5,
+      "event": "decision_error"
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 12.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 13.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 14.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 14.5,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 455.79,
+      "tick": false
+    },
+    {
+      "t": 14.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 15.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 15.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 16.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 18.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 19.2,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 19.4,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 21.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 22.4,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 22.6,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 23.0,
+      "event": "interrupt",
+      "spell": "Corruption"
+    },
+    {
+      "t": 24.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 25.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 303.86,
+      "tick": false
+    },
+    {
+      "t": 25.8,
+      "event": "decision_error"
+    },
+    {
+      "t": 27.3,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 29.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 29.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 30.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 31.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 32.9,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 33.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 35.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 35.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 35.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 36.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 36.5,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 37.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 38.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 38.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 38.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 39.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 39.5,
+      "event": "healthstone"
+    },
+    {
+      "t": 39.5,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 40.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 41.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 41.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 41.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 42.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 43.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 44.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 44.0,
+      "event": "Life Tap"
+    },
+    {
+      "t": 44.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 45.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 46.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 47.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 47.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 47.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 49.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 49.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 3.0,
+      "channel": 0
+    },
+    {
+      "t": 50.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 50.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 51.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 256.83,
+      "tick": true
+    },
+    {
+      "t": 51.7,
+      "event": "decision_error"
+    },
+    {
+      "t": 55.0,
+      "event": "summon_start"
+    },
+    {
+      "t": 55.5,
+      "event": "summon_complete"
+    },
+    {
+      "t": 58.5,
+      "event": "decision_error"
+    }
+  ],
+  "published_6": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Siphon Life",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 7.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 7.35,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 7.55,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 8.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 8.75,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 9.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 126.15,
+      "tick": true
+    },
+    {
+      "t": 10.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 107.7,
+      "tick": true
+    },
+    {
+      "t": 10.8,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 11.0,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 11.75,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 215.4,
+      "tick": true
+    },
+    {
+      "t": 11.85,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 12.85,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 13.1,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 13.35,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 107.7,
+      "tick": true
+    },
+    {
+      "t": 13.95,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 126.15,
+      "tick": true
+    },
+    {
+      "t": 14.0,
+      "event": "interrupt",
+      "spell": "Wrack"
+    },
+    {
+      "t": 14.6,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 14.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 107.7,
+      "tick": true
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 16.1,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 270.81,
+      "tick": false
+    },
+    {
+      "t": 16.3,
+      "event": "decision_error"
+    },
+    {
+      "t": 16.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 107.7,
+      "tick": true
+    },
+    {
+      "t": 16.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 17.8,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 18.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 18.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 161.55,
+      "tick": true
+    },
+    {
+      "t": 19.3,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.9,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 20.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 161.55,
+      "tick": true
+    },
+    {
+      "t": 21.0,
+      "event": "healthstone"
+    },
+    {
+      "t": 21.0,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 21.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 21.85,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 323.1,
+      "tick": true
+    },
+    {
+      "t": 21.95,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 197.27,
+      "tick": true
+    },
+    {
+      "t": 22.85,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 323.1,
+      "tick": true
+    },
+    {
+      "t": 23.0,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 197.27,
+      "tick": true
+    },
+    {
+      "t": 23.15,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 23.45,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 23.85,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 161.55,
+      "tick": true
+    },
+    {
+      "t": 24.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 25.35,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 25.8,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 25.95,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 27.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 28.1,
+      "event": "decision_error"
+    },
+    {
+      "t": 28.35,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 28.95,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 29.6,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 29.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 30.5,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 30.6,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 394.53,
+      "tick": true
+    },
+    {
+      "t": 30.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 30.8,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 31.6,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 197.27,
+      "tick": true
+    },
+    {
+      "t": 31.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 32.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 32.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 32.6,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    },
+    {
+      "t": 33.0,
+      "event": "cast_start",
+      "spell": "Wrack",
+      "target": 0,
+      "cast": 0,
+      "channel": 6
+    },
+    {
+      "t": 33.25,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 53.85,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 155.82,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "damage",
+      "spell": "Wrack",
+      "target": 0,
+      "amount": 394.53,
+      "tick": true
+    },
+    {
+      "t": 34.25,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 107.7,
+      "tick": true
+    },
+    {
+      "t": 34.3,
+      "event": "damage",
+      "spell": "Siphon Life",
+      "target": 0,
+      "amount": 63.07,
+      "tick": true
+    }
+  ],
+  "published_7": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 1.6,
+      "channel": 0
+    },
+    {
+      "t": 2.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 3.5,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.5,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 460.23,
+      "tick": false
+    },
+    {
+      "t": 4.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 6.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 197.03,
+      "tick": true
+    },
+    {
+      "t": 7.5,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 280.42,
+      "tick": false
+    },
+    {
+      "t": 7.7,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 562.83,
+      "tick": false
+    },
+    {
+      "t": 8.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 111.9,
+      "tick": true
+    },
+    {
+      "t": 9.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 157.63,
+      "tick": true
+    },
+    {
+      "t": 9.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 10.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 111.9,
+      "tick": true
+    },
+    {
+      "t": 10.45,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 10.9,
+      "event": "cast_start",
+      "spell": "Incinerate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 11.0,
+      "event": "interrupt",
+      "spell": "Incinerate"
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 12.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 157.63,
+      "tick": true
+    },
+    {
+      "t": 12.4,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 13.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 13.45,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 14.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 111.9,
+      "tick": true
+    },
+    {
+      "t": 14.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 15.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 157.63,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 16.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 251.77,
+      "tick": true
+    },
+    {
+      "t": 16.45,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 17.0,
+      "event": "cast_start",
+      "spell": "Incinerate",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 18.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 236.44,
+      "tick": true
+    },
+    {
+      "t": 19.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 19.0,
+      "event": "healthstone"
+    },
+    {
+      "t": 19.0,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.0,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 552.28,
+      "tick": false
+    },
+    {
+      "t": 19.45,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 251.77,
+      "tick": true
+    },
+    {
+      "t": 20.7,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.7,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 1125.65,
+      "tick": false
+    },
+    {
+      "t": 21.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 157.63,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 22.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 1.6,
+      "channel": 0
+    },
+    {
+      "t": 22.45,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 23.0,
+      "event": "interrupt",
+      "spell": "Corruption"
+    },
+    {
+      "t": 23.9,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 24.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 26.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 27.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 27.5,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    }
+  ],
+  "published_8": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 2.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 3.9,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 4.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 4.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 5.6,
+      "event": "decision_error"
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 6.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 7.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 8.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 9.6,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 9.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 9.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 10.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 12.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 13.5,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 303.86,
+      "tick": false
+    },
+    {
+      "t": 13.7,
+      "event": "decision_error"
+    },
+    {
+      "t": 14.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 15.2,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 15.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 16.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 18.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 18.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 21.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 21.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 238.03,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 23.5,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 1374.34,
+      "tick": false
+    },
+    {
+      "t": 23.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 24.0,
+      "event": "interrupt",
+      "spell": "Corruption"
+    },
+    {
+      "t": 25.2,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 26.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 27.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 28.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 303.86,
+      "tick": false
+    },
+    {
+      "t": 28.8,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 29.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 30.3,
+      "event": "healthstone"
+    },
+    {
+      "t": 30.3,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 32.5,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 34.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 34.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 68.49,
+      "tick": true
+    },
+    {
+      "t": 35.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 190.43,
+      "tick": true
+    },
+    {
+      "t": 36.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 85.61,
+      "tick": true
+    },
+    {
+      "t": 36.7,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 1374.34,
+      "tick": false
+    },
+    {
+      "t": 36.9,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 38.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 190.43,
+      "tick": true
+    },
+    {
+      "t": 38.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 68.49,
+      "tick": true
+    },
+    {
+      "t": 39.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 39.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 40.5,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 303.86,
+      "tick": false
+    },
+    {
+      "t": 40.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 136.98,
+      "tick": true
+    },
+    {
+      "t": 40.7,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 41.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 190.43,
+      "tick": true
+    },
+    {
+      "t": 42.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 42.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 136.98,
+      "tick": true
+    },
+    {
+      "t": 43.0,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 44.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 190.43,
+      "tick": true
+    },
+    {
+      "t": 44.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 136.98,
+      "tick": true
+    },
+    {
+      "t": 45.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 46.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 46.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 205.47,
+      "tick": true
+    },
+    {
+      "t": 47.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 47.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 190.43,
+      "tick": true
+    },
+    {
+      "t": 48.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 205.47,
+      "tick": true
+    },
+    {
+      "t": 48.7,
+      "event": "decision_error"
+    },
+    {
+      "t": 50.25,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 50.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 52.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 53.2,
+      "event": "decision_error"
+    }
+  ],
+  "new_destro": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 141.66,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 4.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 460.23,
+      "tick": false
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 212.49,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 46.62,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 280.42,
+      "tick": false
+    },
+    {
+      "t": 8.3,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 8.3,
+      "event": "resist",
+      "spell": "Conflagrate"
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 141.66,
+      "tick": true
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 93.25,
+      "tick": true
+    },
+    {
+      "t": 10.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 11.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 11.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 93.25,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 141.66,
+      "tick": true
+    },
+    {
+      "t": 13.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 93.25,
+      "tick": true
+    },
+    {
+      "t": 14.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 141.66,
+      "tick": true
+    },
+    {
+      "t": 15.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 93.25,
+      "tick": true
+    },
+    {
+      "t": 16.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 714.95,
+      "tick": false
+    },
+    {
+      "t": 16.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 17.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 17.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 139.87,
+      "tick": true
+    },
+    {
+      "t": 18.3,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 209.81,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 20.0,
+      "event": "healthstone"
+    },
+    {
+      "t": 20.0,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 460.23,
+      "tick": false
+    },
+    {
+      "t": 20.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 21.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 212.49,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 139.87,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 562.83,
+      "tick": false
+    },
+    {
+      "t": 23.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 129.04,
+      "tick": true
+    },
+    {
+      "t": 23.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 167.85,
+      "tick": true
+    },
+    {
+      "t": 24.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 169.99,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 26.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 26.5,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 27.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 169.99,
+      "tick": true
+    },
+    {
+      "t": 28.2,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 28.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 55.95,
+      "tick": true
+    },
+    {
+      "t": 29.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 30.1,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 30.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 169.99,
+      "tick": true
+    },
+    {
+      "t": 30.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 55.95,
+      "tick": true
+    },
+    {
+      "t": 31.0,
+      "event": "interrupt",
+      "spell": "Immolate"
+    },
+    {
+      "t": 31.6,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 32.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 32.5,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 55.95,
+      "tick": true
+    },
+    {
+      "t": 33.1,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 33.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 254.98,
+      "tick": true
+    }
+  ],
+  "new_pact": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 4.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 501.45,
+      "tick": false
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 261.84,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 9.1,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 9.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 10.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 10.8,
+      "event": "decision_error"
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 261.84,
+      "tick": true
+    },
+    {
+      "t": 12.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 14.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 14.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 15.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 256.83,
+      "tick": true
+    },
+    {
+      "t": 18.2,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 18.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 20.1,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.1,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 501.45,
+      "tick": false
+    },
+    {
+      "t": 21.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 21.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 22.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 23.3,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 23.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 24.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 25.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 26.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 27.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 28.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 29.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 303.86,
+      "tick": false
+    },
+    {
+      "t": 29.8,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 30.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 31.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 31.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 33.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 261.84,
+      "tick": true
+    },
+    {
+      "t": 33.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 85.61,
+      "tick": true
+    },
+    {
+      "t": 34.0,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 34.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 35.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 35.7,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 35.7,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 501.45,
+      "tick": false
+    },
+    {
+      "t": 35.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 37.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 37.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 39.1,
+      "event": "healthstone"
+    },
+    {
+      "t": 39.1,
+      "event": "Life Tap"
+    },
+    {
+      "t": 39.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 40.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 40.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 41.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 43.3,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 687.17,
+      "tick": false
+    },
+    {
+      "t": 43.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 43.5,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 43.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 45.0,
+      "event": "interrupt",
+      "spell": "Searing Pain"
+    },
+    {
+      "t": 45.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 46.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 46.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 47.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 49.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 49.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 51.5,
+      "event": "decision_error"
+    },
+    {
+      "t": 51.8,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 52.4,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 174.56,
+      "tick": true
+    },
+    {
+      "t": 57.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 59.9,
+      "event": "decision_error"
+    }
+  ],
+  "new_sl_conflag": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 3.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 3.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 4.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 4.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 474.04,
+      "tick": false
+    },
+    {
+      "t": 5.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 218.86,
+      "tick": true
+    },
+    {
+      "t": 6.6,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 7.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 240.69,
+      "tick": false
+    },
+    {
+      "t": 8.3,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 8.3,
+      "event": "resist",
+      "spell": "Conflagrate"
+    },
+    {
+      "t": 9.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 9.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 10.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 11.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 110.76,
+      "tick": true
+    },
+    {
+      "t": 11.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 11.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 12.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 13.0,
+      "event": "decision_error"
+    },
+    {
+      "t": 13.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 14.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 110.76,
+      "tick": true
+    },
+    {
+      "t": 15.0,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 15.1,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 15.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 16.6,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 613.66,
+      "tick": false
+    },
+    {
+      "t": 16.8,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 17.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 17.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 110.76,
+      "tick": true
+    },
+    {
+      "t": 17.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 18.3,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 19.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 216.1,
+      "tick": true
+    },
+    {
+      "t": 20.0,
+      "event": "seduction",
+      "duration": 4.0
+    },
+    {
+      "t": 20.0,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 474.04,
+      "tick": false
+    },
+    {
+      "t": 20.05,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 110.76,
+      "tick": true
+    },
+    {
+      "t": 21.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 218.86,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 21.7,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 21.7,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 483.09,
+      "tick": false
+    },
+    {
+      "t": 23.7,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 216.1,
+      "tick": true
+    },
+    {
+      "t": 24.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 24.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "interrupt",
+      "spell": "Immolate"
+    },
+    {
+      "t": 25.5,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 27.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 28.0,
+      "event": "damage",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "amount": 1264.82,
+      "tick": false
+    },
+    {
+      "t": 28.2,
+      "event": "healthstone"
+    },
+    {
+      "t": 28.2,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 29.9,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 30.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 48.02,
+      "tick": true
+    },
+    {
+      "t": 30.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 31.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 32.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 32.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 72.03,
+      "tick": true
+    },
+    {
+      "t": 33.3,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 145.91,
+      "tick": true
+    },
+    {
+      "t": 33.5,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 240.69,
+      "tick": false
+    },
+    {
+      "t": 33.7,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 33.7,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 483.09,
+      "tick": false
+    },
+    {
+      "t": 34.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 72.03,
+      "tick": true
+    },
+    {
+      "t": 35.4,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 35.4,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 474.04,
+      "tick": false
+    },
+    {
+      "t": 36.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 38.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 40.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 42.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 96.05,
+      "tick": true
+    },
+    {
+      "t": 44.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    },
+    {
+      "t": 46.2,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 144.07,
+      "tick": true
+    }
+  ],
+  "new_pact_conflag": [
+    {
+      "t": 0.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 0.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 1.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 2.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 3.9,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 3.9,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 516.5,
+      "tick": false
+    },
+    {
+      "t": 4.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 85.61,
+      "tick": true
+    },
+    {
+      "t": 6.0,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 6.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 7.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 8.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 8.1,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 9.6,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 237.34,
+      "tick": false
+    },
+    {
+      "t": 9.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 9.8,
+      "event": "cast_start",
+      "spell": "Conflagrate",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 9.8,
+      "event": "damage",
+      "spell": "Conflagrate",
+      "target": 0,
+      "amount": 956.04,
+      "tick": false
+    },
+    {
+      "t": 10.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 11.5,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 12.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 12.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 13.0,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 237.34,
+      "tick": false
+    },
+    {
+      "t": 13.2,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 14.0,
+      "event": "interrupt",
+      "spell": "Shadow Bolt"
+    },
+    {
+      "t": 14.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 14.7,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 15.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 15.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 111.49,
+      "tick": true
+    },
+    {
+      "t": 16.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 16.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 17.0,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 18.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 256.83,
+      "tick": true
+    },
+    {
+      "t": 18.5,
+      "event": "damage",
+      "spell": "Searing Pain",
+      "target": 0,
+      "amount": 312.98,
+      "tick": false
+    },
+    {
+      "t": 18.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 18.7,
+      "event": "cast_start",
+      "spell": "Shadow Bolt",
+      "target": 0,
+      "cast": 2.5,
+      "channel": 0
+    },
+    {
+      "t": 18.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 111.49,
+      "tick": true
+    },
+    {
+      "t": 19.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 20.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 256.83,
+      "tick": true
+    },
+    {
+      "t": 20.2,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 20.2,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 1033.0,
+      "tick": false
+    },
+    {
+      "t": 21.65,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 21.9,
+      "event": "decision_error"
+    },
+    {
+      "t": 21.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 111.49,
+      "tick": true
+    },
+    {
+      "t": 22.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 256.83,
+      "tick": true
+    },
+    {
+      "t": 23.4,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 24.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 111.49,
+      "tick": true
+    },
+    {
+      "t": 25.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 25.0,
+      "event": "cast_start",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 26.7,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 27.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 27.95,
+      "event": "damage",
+      "spell": "Immolate",
+      "target": 0,
+      "amount": 111.49,
+      "tick": true
+    },
+    {
+      "t": 28.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 29.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 29.0,
+      "event": "cast_start",
+      "spell": "Corruption",
+      "target": 0,
+      "cast": 2.0,
+      "channel": 0
+    },
+    {
+      "t": 31.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 57.07,
+      "tick": true
+    },
+    {
+      "t": 31.2,
+      "event": "decision_error"
+    },
+    {
+      "t": 33.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 33.1,
+      "event": "decision_error"
+    },
+    {
+      "t": 33.95,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 34.6,
+      "event": "healthstone"
+    },
+    {
+      "t": 34.6,
+      "event": "cast_start",
+      "spell": "Immolate",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 35.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 35.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 36.1,
+      "event": "cast_start",
+      "spell": "Shadowburn",
+      "target": 0,
+      "cast": 0,
+      "channel": 0
+    },
+    {
+      "t": 36.1,
+      "event": "damage",
+      "spell": "Shadowburn",
+      "target": 0,
+      "amount": 516.5,
+      "tick": false
+    },
+    {
+      "t": 36.95,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 37.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 37.8,
+      "event": "cast_start",
+      "spell": "Searing Pain",
+      "target": 0,
+      "cast": 1.5,
+      "channel": 0
+    },
+    {
+      "t": 38.0,
+      "event": "movement_cancel"
+    },
+    {
+      "t": 39.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 114.15,
+      "tick": true
+    },
+    {
+      "t": 39.95,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 40.0,
+      "event": "seduction",
+      "duration": 8
+    },
+    {
+      "t": 41.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 42.95,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 43.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 43.3,
+      "event": "decision_error"
+    },
+    {
+      "t": 45.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 45.95,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 47.0,
+      "event": "damage",
+      "spell": "Bane of Agony",
+      "target": 0,
+      "amount": 171.22,
+      "tick": true
+    },
+    {
+      "t": 48.4,
+      "event": "decision_error"
+    },
+    {
+      "t": 48.95,
+      "event": "damage",
+      "spell": "Corruption",
+      "target": 0,
+      "amount": 158.69,
+      "tick": true
+    },
+    {
+      "t": 54.5,
+      "event": "decision_error"
+    },
+    {
+      "t": 57.2,
+      "event": "summon_start"
+    },
+    {
+      "t": 57.7,
+      "event": "summon_complete"
+    },
+    {
+      "t": 59.5,
+      "event": "decision_error"
+    }
+  ]
+}

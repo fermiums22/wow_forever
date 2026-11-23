@@ -1,0 +1,11 @@
+{
+  "version": "arena-0.1",
+  "files": {
+    "research/arena-engine.js": "f639c81e0bffeafde560025bab70f95222f44ab539f7a1c52a69059678fbaa9f",
+    "data/arena-training.json": "12c754ea0be590e443a7feb3f0898f6b1de8b47e2e69bd5e98aa5129ae2bd785",
+    "tools/calibrate_arena.cjs": "d82e1c9052bcf3d68cc50eadeafaeebbda56a8b687896aa4019532e91228cb97",
+    "results/arena-v01/parameters.json": "117a109f20fb0a7d535b176e357c53b16bfe80da87e98d1c49b354d3bd3a8b6f",
+    "results/arena-v01/calibration.json": "859fcbf27c0e82830d3b7c1b06a3c9563e9d461332ee5357e8b6b6b977ed6a3d",
+    "calculator/arena-lab.html": "adda7b32dfbe159e6bcf6a817efe5cb7ad48dd7301f2ea4931d65b23914c8304"
+  }
+}

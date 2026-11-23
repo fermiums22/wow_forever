@@ -1,0 +1,94 @@
+{
+  "n": 500,
+  "seedStart": 731003,
+  "rows": [
+    {
+      "id": "new_pact",
+      "scenario": "free_cast",
+      "policy": "pressure",
+      "preparation": "pact_heal",
+      "d5": 1182,
+      "d10": 2983,
+      "d20": 7932,
+      "total": 22486,
+      "life": 60
+    },
+    {
+      "id": "new_destro",
+      "scenario": "free_cast",
+      "policy": "pressure",
+      "preparation": "sac_fire",
+      "d5": 750,
+      "d10": 2761,
+      "d20": 7523,
+      "total": 21165,
+      "life": 60
+    },
+    {
+      "id": "new_pact",
+      "scenario": "free_cast",
+      "policy": "burst",
+      "preparation": "pact_heal",
+      "d5": 1335,
+      "d10": 2855,
+      "d20": 8018,
+      "total": 23408,
+      "life": 60
+    },
+    {
+      "id": "new_destro",
+      "scenario": "free_cast",
+      "policy": "burst",
+      "preparation": "sac_fire",
+      "d5": 1751,
+      "d10": 2514,
+      "d20": 7534,
+      "total": 21775,
+      "life": 60
+    },
+    {
+      "id": "new_pact",
+      "scenario": "melee_focus",
+      "policy": "pressure",
+      "preparation": "pact_heal",
+      "d5": 861,
+      "d10": 1809,
+      "d20": 4818,
+      "total": 13444,
+      "life": 59.2
+    },
+    {
+      "id": "new_destro",
+      "scenario": "melee_focus",
+      "policy": "pressure",
+      "preparation": "sac_fire",
+      "d5": 738,
+      "d10": 1999,
+      "d20": 4859,
+      "total": 7353,
+      "life": 27.9
+    },
+    {
+      "id": "new_pact",
+      "scenario": "melee_focus",
+      "policy": "burst",
+      "preparation": "pact_heal",
+      "d5": 825,
+      "d10": 1447,
+      "d20": 4948,
+      "total": 13571,
+      "life": 58.6
+    },
+    {
+      "id": "new_destro",
+      "scenario": "melee_focus",
+      "policy": "burst",
+      "preparation": "sac_fire",
+      "d5": 936,
+      "d10": 1808,
+      "d20": 5092,
+      "total": 7252,
+      "life": 27.7
+    }
+  ]
+}

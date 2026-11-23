@@ -1,0 +1,16 @@
+{
+  "files": {
+    "tools/sample_pair_builds.py": "03256e2804b9fe8d16d48deaeb884b6d21aead9b45f07f7cbffee9a96cc966e1",
+    "tools/run_pair_sweep.cjs": "e59d4cf03ca8ceb4f0b9c78e41cca56a1c56a9b5ba3927b1c9d8cbac63554dd0",
+    "calculator/engine.js": "1e273b93c9cbbc3f67dea4264bc26d744e9aab65649691a83cdf8e6fd3e7037d",
+    "research/duel-opponent.cjs": "5b60c7cf90bd3bb0f954e9ada33f6868c04fd60afde3702e221a2840cc39b755",
+    "data/talents.json": "1edfdf99267b7775363f5d83cda335e52b5af7871f443e1b5cd8548c6e6fe8cc",
+    "data/duel-profiles.json": "08f5689a26e0ca0032c29c167b13d9165c7d6482cac7f34f88cf862ab2ec2aa8",
+    "data/duel-extra-profiles.json": "7efaa53ce024288dfb91aca9e1306d3918b429415d7c94f7eb32ba9dc7ce74bb",
+    "calculator/data.json": "cc7e0a9fa431ca2208312305972a622d3b2812e4bdf85920c53eda611b77e219"
+  },
+  "builds": 2081,
+  "runs": 443952,
+  "generationSeed": 20261113,
+  "combatSeedStart": 951000
+}

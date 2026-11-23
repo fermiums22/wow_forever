@@ -1,0 +1,33 @@
+{
+  "archive_date": "2026-10-23T08:08:13Z",
+  "collection_date": "2026-11-16",
+  "announced_entrants": 1700,
+  "player_records": 1714,
+  "with_spec_and_point_split": 1689,
+  "with_exact_archived_ranks": 36,
+  "games_by_status": {
+    "decided": 4673,
+    "unresolved_in_archive": 207,
+    "tie": 34
+  },
+  "games_with_administrative_notes": 227,
+  "pod_archives_downloaded": 48,
+  "pod_archives_expected": 54,
+  "finals_series": 70,
+  "matrix_reproduced_exactly": true,
+  "official_raw_export_obtained": false,
+  "provenance": "Community archive and community tracker; official Raider.IO rules and bracket read separately. Direct Raider.IO downloads returned HTTP 403.",
+  "training_ready": false,
+  "gaps": [
+    "Exact qualifier talent ranks for all entrants unavailable in downloaded archive.",
+    "Finalist archived ranks require stage verification against POV/inspection recordings.",
+    "1,700 announced entrants versus 1,714 archive rows is unresolved; preserve both counts.",
+    "Round numbers include playoffs; do not label every row as Swiss round 1–6.",
+    "Missing pods 49–54 returned HTTP 502; absence of a note does not prove a played duel.",
+    "No combat event logs, match-time gear, actions or calibrated level-30 spell parameters.",
+    "Level-30 duels cannot identify unobserved level-60 talents or team arena interactions."
+  ],
+  "finals_tracker_disagreements": 0,
+  "video_tree_totals_verified_players": 24,
+  "video_full_rank_transcriptions": 3
+}

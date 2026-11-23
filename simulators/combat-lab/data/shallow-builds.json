@@ -1,0 +1,222 @@
+[
+  {
+    "id": "shallow_all",
+    "name": "Только первые 2 ряда · 17/15/19",
+    "policy": "pressure",
+    "ranks": {
+      "Improved Life Tap": 2,
+      "Suppression": 5,
+      "Improved Corruption": 5,
+      "Grim Reach": 2,
+      "Improved Drains": 3,
+      "Demonic Embrace": 5,
+      "Unholy Power": 5,
+      "Fel Vitality": 3,
+      "Demonic Energies": 2,
+      "Bane": 5,
+      "Destructive Reach": 2,
+      "Improved Shadow Bolt": 5,
+      "Molten Skin": 5,
+      "Cataclysm": 2
+    },
+    "distribution": [
+      17,
+      15,
+      19
+    ],
+    "unmodeled": []
+  },
+  {
+    "id": "shallow_link",
+    "name": "Верхи + Связка души · 17/21/13",
+    "policy": "pressure",
+    "ranks": {
+      "Demonic Embrace": 5,
+      "Demonic Aegis": 2,
+      "Fel Vitality": 3,
+      "Demonic Energies": 2,
+      "Improved Sayaad": 2,
+      "Demonic Sacrifice": 1,
+      "Master Summoner": 2,
+      "Decimation": 2,
+      "Fel Domination": 1,
+      "Soul Link": 1,
+      "Improved Life Tap": 2,
+      "Suppression": 5,
+      "Improved Corruption": 5,
+      "Grim Reach": 2,
+      "Improved Drains": 3,
+      "Bane": 5,
+      "Molten Skin": 5,
+      "Destructive Reach": 2,
+      "Shadowburn": 1
+    },
+    "distribution": [
+      17,
+      21,
+      13
+    ],
+    "unmodeled": [
+      "Demonic Aegis",
+      "Improved Sayaad",
+      "Decimation"
+    ]
+  },
+  {
+    "id": "shallow_dots",
+    "name": "Порча и Агония + защита · 19/21/11",
+    "policy": "pressure",
+    "ranks": {
+      "Demonic Embrace": 5,
+      "Demonic Aegis": 2,
+      "Fel Vitality": 3,
+      "Demonic Energies": 2,
+      "Improved Sayaad": 2,
+      "Demonic Sacrifice": 1,
+      "Master Summoner": 2,
+      "Decimation": 2,
+      "Fel Domination": 1,
+      "Soul Link": 1,
+      "Improved Life Tap": 2,
+      "Suppression": 5,
+      "Improved Corruption": 5,
+      "Grim Reach": 2,
+      "Improved Drains": 3,
+      "Improved Bane of Agony": 2,
+      "Bane": 5,
+      "Molten Skin": 5,
+      "Shadowburn": 1
+    },
+    "distribution": [
+      19,
+      21,
+      11
+    ],
+    "unmodeled": [
+      "Demonic Aegis",
+      "Improved Sayaad",
+      "Decimation"
+    ]
+  },
+  {
+    "id": "shallow_conflag",
+    "name": "Порча + Поджигание · 10/21/20",
+    "policy": "burst",
+    "ranks": {
+      "Demonic Embrace": 5,
+      "Demonic Aegis": 2,
+      "Fel Vitality": 3,
+      "Demonic Energies": 2,
+      "Improved Sayaad": 2,
+      "Demonic Sacrifice": 1,
+      "Master Summoner": 2,
+      "Decimation": 2,
+      "Fel Domination": 1,
+      "Soul Link": 1,
+      "Improved Life Tap": 2,
+      "Improved Corruption": 5,
+      "Suppression": 3,
+      "Bane": 5,
+      "Molten Skin": 5,
+      "Destructive Reach": 2,
+      "Cataclysm": 3,
+      "Agonizing Flames": 3,
+      "Conflagrate": 1,
+      "Shadowburn": 1
+    },
+    "distribution": [
+      10,
+      21,
+      20
+    ],
+    "unmodeled": [
+      "Demonic Aegis",
+      "Improved Sayaad",
+      "Decimation"
+    ]
+  },
+  {
+    "id": "shallow_5_21_25",
+    "name": "Мгновенная Порча · 5/21/25",
+    "policy": "burst",
+    "ranks": {
+      "Demonic Embrace": 5,
+      "Demonic Aegis": 2,
+      "Fel Vitality": 3,
+      "Demonic Energies": 2,
+      "Improved Sayaad": 2,
+      "Demonic Sacrifice": 1,
+      "Master Summoner": 2,
+      "Decimation": 2,
+      "Fel Domination": 1,
+      "Soul Link": 1,
+      "Destructive Reach": 2,
+      "Bane": 5,
+      "Molten Skin": 5,
+      "Ruin": 2,
+      "Shadowburn": 1,
+      "Intensity": 3,
+      "Agonizing Flames": 3,
+      "Conflagrate": 1,
+      "Pyroclasm": 0,
+      "Bane of Havoc": 1,
+      "Shadow and Flame": 0,
+      "Aftermath": 2,
+      "Improved Corruption": 5
+    },
+    "distribution": [
+      5,
+      21,
+      25
+    ],
+    "unmodeled": [
+      "Demonic Aegis",
+      "Improved Sayaad",
+      "Decimation",
+      "Intensity",
+      "Bane of Havoc"
+    ]
+  },
+  {
+    "id": "shallow_reference",
+    "name": "Наш огненный гибрид · 0/21/30",
+    "ranks": {
+      "Demonic Embrace": 5,
+      "Demonic Aegis": 2,
+      "Fel Vitality": 3,
+      "Demonic Energies": 2,
+      "Improved Sayaad": 2,
+      "Demonic Sacrifice": 1,
+      "Master Summoner": 2,
+      "Decimation": 2,
+      "Fel Domination": 1,
+      "Soul Link": 1,
+      "Destructive Reach": 2,
+      "Bane": 5,
+      "Molten Skin": 5,
+      "Ruin": 2,
+      "Shadowburn": 1,
+      "Intensity": 3,
+      "Agonizing Flames": 3,
+      "Conflagrate": 1,
+      "Pyroclasm": 0,
+      "Bane of Havoc": 1,
+      "Shadow and Flame": 5,
+      "Aftermath": 2
+    },
+    "url": "https://wowcamp.fun/ru/tools/talents/warlock/#wc20261103:v2-0050203221221001-205502213310105_t0",
+    "distribution": [
+      0,
+      21,
+      30
+    ],
+    "policy": "burst",
+    "unmodeled": [
+      "Demonic Aegis",
+      "Improved Sayaad",
+      "Decimation",
+      "Intensity",
+      "Bane of Havoc"
+    ]
+  }
+]

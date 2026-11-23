@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-13",
+  "scope_status": "Research prototype completed; full PvP study NOT completed",
+  "sources": [
+    {"name":"Blizzard: class design","url":"https://worldofwarcraft.blizzard.com/en-us/news/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock","version":"2026-10-07, overridden by later notes","confidence":"primary official","finding":"Confirms new talent milestones, sacrifice pairings and Pact restriction. Older range and Wrack descriptions are superseded."},
+    {"name":"Blizzard: November 2 notes","url":"https://us.forums.blizzard.com/en/wow/t/2360696/9","version":"2026-11-02 notes, post dated Nov 3","confidence":"primary official, Kaivax","finding":"Wrack base at 60 becomes 86 with coefficient .286; Shadow and Flame 4% per rank; pet stamina scaling reduced. Later Wrack hotfix overrides parts."},
+    {"name":"Blizzard: November 10 hotfix","url":"https://us.forums.blizzard.com/en/wow/t/2403040","version":"2026-11-10","confidence":"primary official","finding":"Wrack damage -30%; doubles tick progress of three DoTs without shortening duration; progress survives interruption. Soul Siphon counts three named DoTs. Havoc requires GCD."},
+    {"name":"gunba/wow-forever-sim","url":"https://github.com/gunba/wow-forever-sim/tree/8a956cdd4edb51560c02c3a330f93e4b9b2459f7","version":"8a956cdd4edb51560c02c3a330f93e4b9b2459f7 / client marker 1.60.1.70425","confidence":"implementation evidence, not live server proof","finding":"Downloaded and source-audited. PvE DPS engine. Soul Link uses damage multiplier /1.3 without health transfer in its handler. Wrack still 36+.143 SP and old 10% DoT modifier. Public rankings use hypothetical gear. Go unavailable; executable benchmark not run."},
+    {"name":"WowForeverSim","url":"https://wowforeversim.com/","version":"homepage labels pre-beta 2026-09-15","confidence":"site self-description","finding":"HTTP page reachable. Claims DPS simulation based on wowsims/classic via ElliotWood fork; no verified full PvP model. Browser simulation not exercised."},
+    {"name":"DPS Forever","url":"https://dpsforever.com/warlock","version":"retrieved 2026-11-13","confidence":"site self-description","finding":"HTML reachable. Describes rotation, targets, fight duration and DPS. JS bundle request returned 403; browser host unavailable. Runtime operation not verified."},
+    {"name":"WowCamp","url":"https://wowcamp.fun/en/tools/talents/warlock/","version":"wc20261103","confidence":"secondary talent dataset; structure cross-checked against official milestone changes","finding":"HTML, talent JSON and original decoder downloaded. 14 generated links independently decoded by the calculator's own functions with exact rank matches. No visual browser verification."},
+    {"name":"METAMMO","url":"https://metammo.com/wow-forever/talents/warlock","version":"site claims client 1.60.1.70938","confidence":"secondary, client claim not independently reproduced","finding":"Readable rank text and 52-talent structure; useful cross-check, not authority over Blizzard hotfixes."},
+    {"name":"Icy Veins calculator","url":"https://www.icy-veins.com/wow-forever/warlock-talent-calculator","version":"retrieved 2026-11-13","confidence":"secondary","finding":"HTML retrieved; interactive calculator execution not verified."},
+    {"name":"Mobalytics Destruction PvP","url":"https://mobalytics.gg/wow-forever/classes/destruction-warlock-pvp-guide","version":"2026-11-11","confidence":"author recommendation, not comparative match data","finding":"Web reader accessible, local archival request 403. Published 7/7/37 candidate; not used as proof of optimality."},
+    {"name":"Skill Capped Demonology PvP","url":"https://www.skill-capped.com/wowarticles/forever/guides/demonology-warlock-pvp-guide/","version":"2026-11-12","confidence":"author recommendation","finding":"Supports Demonology as practical PvP direction; covers BG, duels and world PvP. Does not supply a validated Rogue+Warlock arena matrix."},
+    {"name":"Wago client DB2","url":"https://wago.tools/db2/SpellEffect/csv?build=1.60.1.70938","version":"attempted 1.60.1.70938","confidence":"unavailable","finding":"Both web and local HTTP requests returned 403. Current spell coefficients, ranges and server-side DR could not be independently verified."}
+  ],
+  "missing": [
+    "Actual two allied actors and two enemy actors with class-specific rotations, resources, defenses and adaptive tactics",
+    "Confirmed Forever PvP DR categories, caps, reset windows, trinket sharing and immunity rules",
+    "Actual LoS geometry, movement trajectories, facing and pet pathfinding",
+    "Full Fear, Spell Lock, dispels, Death Coil, Curse of Tongues/Exhaustion, rogue CC and break-on-damage interactions",
+    "Health Funnel, Demon Armor, Demon Brand, Decimation/Soul Fire, Havoc and talent-specific pushback effects",
+    "Soul Shards, finite pet mana, attack-specific pet scaling and summon interruption by enemy kicks",
+    "Verified live coefficients and obtainable equipment profiles; model gear is a parameter set, not BiS",
+    "Full BG objectives, respawn cycles, allies, terrain and team-size changes",
+    "Calibration against real combat logs; proof of real-world optimality; reliable matchup win rates"
+  ],
+  "ranking_policy":"Show top-5 only within named stress tests and their explicit damage metric. Do not relabel as arena, duel, BG or partner rankings. No global winner or real match win rate is established."
+}

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "jsdom": "^29.1.1",
+    "plotly.js-dist-min": "^4.3.0"
+  }
+}
