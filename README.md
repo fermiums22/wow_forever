@@ -2,8 +2,11 @@
 
 Аддоны для игрового клиента и локальные симуляторы боёв.
 
+[Скачать Harry Advisor и Session Recorder одним архивом](https://github.com/fermiums22/wow_forever/raw/refs/heads/main/downloads/Forever-AddOns.zip). При закрытой игре скопируй из архива папки `HarryAdvisor` и `BGRecorder` в `Interface\AddOns` клиента Forever. Папку `SessionReview` оставь на компьютере для просмотра записей.
+
 | Каталог | Как использовать |
 | --- | --- |
+| [Harry Advisor](addons/HarryAdvisor/) | Выбери чернокнижником враждебную цель. Панель покажет следующую способность, причину выбора и расход маны. |
 | [Session Recorder](addons/session-recorder/) | Скопируй вложенную папку BGRecorder в Interface/AddOns. Для разбора записи открой review.html на своём компьютере. [Инструкция](addons/session-recorder/BGRecorder-guide.txt) |
 | [Combat Lab](simulators/combat-lab/) | После клонирования открой calculator/arena-lab.html для дуэлей или calculator/warlock-lab.html для талантов чернокнижника. [Модели, команды и ограничения](simulators/combat-lab/README.md) |
 

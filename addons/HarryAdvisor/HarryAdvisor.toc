@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Harry Advisor
+## Notes: Подсказки чернокнижнику по мане и здоровью цели
+## Version: 1.0.0
+Ranks.lua
+Advice.lua
+Display.lua
