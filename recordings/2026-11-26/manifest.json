@@ -1,0 +1,30 @@
+﻿{
+    "session_date":  "2026-11-26",
+    "archived_on":  "2026-11-27",
+    "time_range_as_written_in_combat_logs":  "20:41:37 - 23:58:08",
+    "client_build":  "1.60.1",
+    "advanced_combat_logging":  false,
+    "contents":  "Three combat logs and cumulative BGRecorder saved variables containing four closed sessions. No account configuration or credentials included.",
+    "files":  [
+                  {
+                      "name":  "WoWCombatLog-112626_204137.txt",
+                      "bytes":  811858,
+                      "sha256":  "271ca9e87823a2ad62150f44a0c5dc2006e347a1763789949969ffff58e2983e"
+                  },
+                  {
+                      "name":  "WoWCombatLog-112626_204822.txt",
+                      "bytes":  31032003,
+                      "sha256":  "60fe22381955f0ee126910a4d390436746e6d347978ffb8dd36a5f18d728ca43"
+                  },
+                  {
+                      "name":  "WoWCombatLog-112626_235313.txt",
+                      "bytes":  330686,
+                      "sha256":  "0b02db8e5f75cbaea20b170ffa94a76394c8a3ee55eac327395d37ef6c3e5a20"
+                  },
+                  {
+                      "name":  "BGRecorder.lua",
+                      "bytes":  361632,
+                      "sha256":  "9f023b3cda383061bf226498343bd5da009340a2e5dc71ffb66e9268e6d11eaa"
+                  }
+              ]
+}
