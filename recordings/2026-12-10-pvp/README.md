@@ -45,3 +45,13 @@
 | [01.12 15:04:18](duel-20261201-150418.txt) | Бесплодные земли | Æscølty-Gebetzugott-PvP-EU | WoWCombatLog-120126_135721.txt · 21525–22126 |
 | [06.12 13:22:46](duel-20261206-132246.txt) | Тлеющее ущелье | Керек-Светоносный-PvP-EU | WoWCombatLog-120626_091900.txt · 149436–149712 |
 | [07.12 22:32:58](duel-20261207-223258.txt) | Ясеневый лес | Ырога-Синяк-PvP-EU | WoWCombatLog-120726_191259.txt · 128580–128728 |
+
+## Дополнение за 10 декабря
+
+Эпизоды с наибольшим числом противников, до двух на зону. Время указано по журналу.
+
+| Время | Зона | Противники Harry | Строки в WoWCombatLog-121026_120617.txt |
+|---|---|---|---|
+| [12:15:10](pvp-20261210-121510.txt) | Танарис | Cosma-Joe-PvP-EU, Duplo-Der-PvP-EU | 1441–1627 |
+| [13:17:32](pvp-20261210-131732.txt) | Острова Черного Копья | Alopecias-Jhonson-PvP-EU, Azarion-Nyx-PvP-EU, Grandmaster-Dexter-PvP-EU, Khriz-Nyctumbra-PvP-EU, Mar-Ques-PvP-EU, Mistee-Forever-PvP-EU, Philippe-Gilbert-PvP-EU, Serthalas-Spellweaver-PvP-EU, Tiny-Dreamwalker-PvP-EU | 67457–75899 |
+| [13:43:23](pvp-20261210-134323.txt) | Острова Черного Копья | Griffon-Aegis-PvP-EU, Hale-Oo-PvP-EU, Jacques-Demølay-PvP-EU, Jinwyse-Nydmoraj-PvP-EU, Kvasir-Ferox-PvP-EU, Lelle-One-PvP-EU, Lesplaisirs-Xx-PvP-EU, Sun-Valor-PvP-EU, Teandora-Tea-PvP-EU | 112896–119990 |
