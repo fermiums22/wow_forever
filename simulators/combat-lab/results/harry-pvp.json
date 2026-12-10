@@ -1,0 +1,3230 @@
+{
+  "candidates": 2060,
+  "finalists": 60,
+  "screenSeeds": 4,
+  "finalSeeds": 128,
+  "simulations": 95520,
+  "winner": {
+    "id": "aff_destro-40-10",
+    "ranks": {
+      "Wrack": 1,
+      "Shadow Mastery": 3,
+      "Siphon Life": 1,
+      "Soul Siphon": 3,
+      "Malevolence": 5,
+      "Nightfall": 2,
+      "Curse of Exhaustion": 1,
+      "Improved Bane of Agony": 2,
+      "Fel Concentration": 3,
+      "Amplify Curse": 1,
+      "Pandemic": 3,
+      "Soul Harvest": 1,
+      "Improved Drains": 3,
+      "Improved Life Tap": 1,
+      "Suppression": 5,
+      "Improved Corruption": 5,
+      "Shadowburn": 1,
+      "Cataclysm": 1,
+      "Improved Shadow Bolt": 5,
+      "Bane": 4
+    },
+    "distribution": [
+      40,
+      0,
+      11
+    ],
+    "url": "https://wowcamp.fun/ru/tools/talents/warlock/#wc20261103:v215501323135211331--05401001_t0"
+  },
+  "results": [
+    {
+      "build": {
+        "id": "aff_destro-40-10",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 3,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Malevolence": 5,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Improved Bane of Agony": 2,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Soul Harvest": 1,
+          "Improved Drains": 3,
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Improved Corruption": 5,
+          "Shadowburn": 1,
+          "Cataclysm": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 4
+        },
+        "distribution": [
+          40,
+          0,
+          11
+        ],
+        "url": "https://wowcamp.fun/ru/tools/talents/warlock/#wc20261103:v215501323135211331--05401001_t0"
+      },
+      "score": 1.114570318188006,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4952.230591756252,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4952.230591756252,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5267.223787231002,
+          "survival": 18.978125
+        },
+        "duel_high_dps": {
+          "damage": 5181.889282536,
+          "survival": 18.765625
+        },
+        "bg_incoming_dps": {
+          "damage": 8419.229167159001,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8417.357803409,
+          "survival": 26.9921875
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-40-11",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 5,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Malevolence": 5,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Improved Bane of Agony": 1,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Grim Reach": 1,
+          "Soul Harvest": 1,
+          "Improved Drains": 1,
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Improved Corruption": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 1,
+          "Cataclysm": 2,
+          "Aftermath": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 1
+        }
+      },
+      "score": 1.1140507603185363,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 5005.88206501875,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 5005.88206501875,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5222.5862107875,
+          "survival": 18.9921875
+        },
+        "duel_high_dps": {
+          "damage": 5136.2700683124995,
+          "survival": 18.789062499999996
+        },
+        "bg_incoming_dps": {
+          "damage": 8375.351736549997,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8378.222702174997,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-6-2",
+        "ranks": {
+          "Suppression": 1,
+          "Improved Corruption": 5,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 2,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 3,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 4
+        }
+      },
+      "score": 1.1059283501536934,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4907.306850506248,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4907.306850506248,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5461.8849607875,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5370.859440787501,
+          "survival": 18.7421875
+        },
+        "bg_incoming_dps": {
+          "damage": 8028.973370750002,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7916.256321375003,
+          "survival": 26.664843750000003
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-36-11",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 5,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Malevolence": 2,
+          "Curse of Exhaustion": 1,
+          "Improved Bane of Agony": 2,
+          "Fel Concentration": 1,
+          "Amplify Curse": 1,
+          "Pandemic": 2,
+          "Grim Reach": 1,
+          "Soul Harvest": 2,
+          "Improved Drains": 3,
+          "Improved Life Tap": 2,
+          "Suppression": 4,
+          "Improved Corruption": 5,
+          "Ruin": 1,
+          "Shadowburn": 1,
+          "Molten Skin": 2,
+          "Cataclysm": 3,
+          "Aftermath": 2,
+          "Improved Shadow Bolt": 1,
+          "Bane": 5
+        }
+      },
+      "score": 1.1016769576121714,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4841.488333431251,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4841.488333431251,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5190.482708427064,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5153.810319427002,
+          "survival": 18.883593750000003
+        },
+        "bg_incoming_dps": {
+          "damage": 8228.307372547495,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8224.815145047494,
+          "survival": 26.99140625
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-9-6",
+        "ranks": {
+          "Grim Reach": 1,
+          "Improved Life Tap": 2,
+          "Suppression": 3,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 3,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0965368636289043,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4852.505259043751,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4852.505259043751,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5443.023764518752,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5376.366148893751,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7741.604953074998,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7721.119263699997,
+          "survival": 26.896093750000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "new_destro",
+        "ranks": {
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Fire and Brimstone": 3,
+          "Shadow and Flame": 5
+        }
+      },
+      "score": 1.0962042688480198,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4854.8677253125,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4854.8677253125,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5260.494939687499,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5252.8916515625,
+          "survival": 18.98984375
+        },
+        "bg_incoming_dps": {
+          "damage": 7901.879413750003,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7901.879413750003,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-32-4",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 5,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Improved Bane of Agony": 2,
+          "Fel Concentration": 1,
+          "Amplify Curse": 1,
+          "Grim Reach": 1,
+          "Soul Harvest": 2,
+          "Improved Drains": 1,
+          "Improved Life Tap": 2,
+          "Suppression": 4,
+          "Improved Corruption": 5,
+          "Intensity": 1,
+          "Agonizing Flames": 1,
+          "Ruin": 2,
+          "Shadowburn": 1,
+          "Cataclysm": 2,
+          "Aftermath": 5,
+          "Improved Shadow Bolt": 3,
+          "Bane": 4
+        }
+      },
+      "score": 1.0962008724139156,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4839.243144667187,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4839.243144667187,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5182.723781281247,
+          "survival": 18.96953125
+        },
+        "duel_high_dps": {
+          "damage": 5096.7945969124985,
+          "survival": 18.75078125
+        },
+        "bg_incoming_dps": {
+          "damage": 8118.402023307746,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8114.062373776497,
+          "survival": 26.989843750000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-40-1",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 4,
+          "Siphon Life": 1,
+          "Soul Siphon": 2,
+          "Malevolence": 5,
+          "Nightfall": 2,
+          "Improved Bane of Agony": 2,
+          "Fel Concentration": 2,
+          "Pandemic": 2,
+          "Grim Reach": 2,
+          "Soul Harvest": 2,
+          "Improved Drains": 3,
+          "Improved Life Tap": 2,
+          "Suppression": 5,
+          "Improved Corruption": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 3,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 1
+        }
+      },
+      "score": 1.093680423774422,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4842.935292615476,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4842.935292615476,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5056.366914346626,
+          "survival": 18.9953125
+        },
+        "duel_high_dps": {
+          "damage": 4992.311256652875,
+          "survival": 18.832031250000004
+        },
+        "bg_incoming_dps": {
+          "damage": 8173.740174855625,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8174.0115861962495,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-35-1",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 5,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Nightfall": 2,
+          "Improved Bane of Agony": 1,
+          "Fel Concentration": 3,
+          "Pandemic": 3,
+          "Soul Harvest": 1,
+          "Improved Drains": 3,
+          "Improved Life Tap": 2,
+          "Suppression": 5,
+          "Improved Corruption": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 1,
+          "Aftermath": 2,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 3,
+          "Bane": 2
+        }
+      },
+      "score": 1.0936787704750917,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4815.190926218749,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4815.190926218749,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5081.026426262501,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5027.198227600002,
+          "survival": 18.87109375
+        },
+        "bg_incoming_dps": {
+          "damage": 8171.381638287498,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8169.394904224999,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-31-1",
+        "ranks": {
+          "Wrack": 1,
+          "Shadow Mastery": 3,
+          "Siphon Life": 1,
+          "Soul Siphon": 2,
+          "Malevolence": 5,
+          "Nightfall": 2,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Improved Drains": 3,
+          "Improved Life Tap": 1,
+          "Suppression": 1,
+          "Improved Corruption": 5,
+          "Intensity": 2,
+          "Agonizing Flames": 1,
+          "Ruin": 2,
+          "Shadowburn": 1,
+          "Molten Skin": 3,
+          "Cataclysm": 3,
+          "Aftermath": 1,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 2,
+          "Bane": 4
+        }
+      },
+      "score": 1.0922701797670622,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4831.824702436249,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4831.824702436249,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5098.917802282598,
+          "survival": 18.97578125
+        },
+        "duel_high_dps": {
+          "damage": 5061.52063283135,
+          "survival": 18.832812500000003
+        },
+        "bg_incoming_dps": {
+          "damage": 8071.208809668897,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8071.208809668897,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-8-3",
+        "ranks": {
+          "Grim Reach": 1,
+          "Improved Drains": 1,
+          "Suppression": 3,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 2,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 2,
+          "Aftermath": 5,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0907337795654939,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4809.396991877501,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4809.396991877501,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5398.1369682375,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5331.4793526125,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7681.219159199995,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7660.733469824995,
+          "survival": 26.896093750000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-8-9",
+        "ranks": {
+          "Improved Drains": 1,
+          "Improved Life Tap": 2,
+          "Suppression": 2,
+          "Improved Corruption": 3,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 1,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 2,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 1,
+          "Aftermath": 5,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0831239349456094,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4762.2392353125015,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4762.2392353125015,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5434.530651437501,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5362.631383937501,
+          "survival": 18.852343750000003
+        },
+        "bg_incoming_dps": {
+          "damage": 7463.8430330000065,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7441.998559250006,
+          "survival": 26.875000000000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-18-11",
+        "ranks": {
+          "Malevolence": 1,
+          "Nightfall": 1,
+          "Improved Bane of Agony": 1,
+          "Pandemic": 1,
+          "Grim Reach": 2,
+          "Soul Harvest": 1,
+          "Improved Drains": 1,
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Improved Corruption": 4,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 1,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 2,
+          "Improved Shadow Bolt": 1,
+          "Bane": 4
+        }
+      },
+      "score": 1.0819908317666975,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4699.9706373535,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4699.9706373535,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5262.222745390998,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5195.226212740998,
+          "survival": 18.83203125
+        },
+        "bg_incoming_dps": {
+          "damage": 7757.327751828372,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7727.6303438471205,
+          "survival": 26.9046875
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-5-9",
+        "ranks": {
+          "Suppression": 2,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 1,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.081737388389932,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4754.9042493781235,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4754.9042493781235,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5373.512085871875,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5307.549617871876,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7509.531144874996,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7487.523111124998,
+          "survival": 26.875000000000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-3-11",
+        "ranks": {
+          "Improved Corruption": 3,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.08006762822309,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4771.527596562501,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4771.527596562501,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5346.957566187501,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5277.212249937501,
+          "survival": 18.852343750000003
+        },
+        "bg_incoming_dps": {
+          "damage": 7468.569783625005,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7446.725309875004,
+          "survival": 26.882812500000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-11-11",
+        "ranks": {
+          "Pandemic": 1,
+          "Grim Reach": 1,
+          "Soul Harvest": 1,
+          "Improved Drains": 3,
+          "Improved Life Tap": 2,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 2,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Aftermath": 3,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0795401345793962,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4758.535631542374,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4758.535631542374,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5340.149004154375,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5274.847632279374,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7478.770162351251,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7454.47355760125,
+          "survival": 26.882812500000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-3-12",
+        "ranks": {
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0770432606312137,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4745.425231658751,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4745.425231658751,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5318.46633790875,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5253.5255735337505,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7446.293353406246,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7424.448879656247,
+          "survival": 26.882812500000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-3-3",
+        "ranks": {
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 1,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0736379231776922,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4722.210430096873,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4722.210430096873,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5286.535081434371,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5222.28946468437,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7414.820810234371,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7393.031326484371,
+          "survival": 26.882812500000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-5-12",
+        "ranks": {
+          "Improved Life Tap": 2,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 1,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0731212074863814,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4717.836199581248,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4717.836199581248,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5290.519853206248,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5225.5790888312495,
+          "survival": 18.85234375
+        },
+        "bg_incoming_dps": {
+          "damage": 7399.87467290625,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7378.03019915625,
+          "survival": 26.882812500000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-4-8",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.071721859467969,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4722.210430096873,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4722.210430096873,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5272.51934712187,
+          "survival": 18.97734375
+        },
+        "duel_high_dps": {
+          "damage": 5200.19806112187,
+          "survival": 18.7796875
+        },
+        "bg_incoming_dps": {
+          "damage": 7414.820810234371,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7354.49346057812,
+          "survival": 26.793750000000003
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_6",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Soul Harvest": 2,
+          "Improved Drains": 3,
+          "Improved Bane of Agony": 1,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Malevolence": 5,
+          "Nightfall": 2,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Shadow Mastery": 5,
+          "Wrack": 1,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1
+        }
+      },
+      "score": 1.0712390568632975,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4616.9015670625,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4616.9015670625,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4735.424630824999,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4732.26348895,
+          "survival": 18.990625
+        },
+        "bg_incoming_dps": {
+          "damage": 8171.370813349998,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 8171.370813349998,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-11-12",
+        "ranks": {
+          "Pandemic": 1,
+          "Soul Harvest": 2,
+          "Improved Life Tap": 1,
+          "Suppression": 4,
+          "Improved Corruption": 3,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 3,
+          "Aftermath": 2,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 4,
+          "Bane": 4
+        }
+      },
+      "score": 1.069614931590829,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4640.037246399999,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4640.037246399999,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5289.908016831001,
+          "survival": 18.97734375
+        },
+        "duel_high_dps": {
+          "damage": 5181.100669793501,
+          "survival": 18.747656250000002
+        },
+        "bg_incoming_dps": {
+          "damage": 7472.314668243748,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7420.102716331248,
+          "survival": 26.794531250000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-18-7",
+        "ranks": {
+          "Malevolence": 3,
+          "Improved Bane of Agony": 2,
+          "Fel Concentration": 1,
+          "Pandemic": 2,
+          "Grim Reach": 2,
+          "Soul Harvest": 1,
+          "Improved Drains": 1,
+          "Suppression": 4,
+          "Improved Corruption": 2,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 1,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 3,
+          "Aftermath": 2,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 2,
+          "Bane": 5
+        }
+      },
+      "score": 1.0694846504215592,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4653.90939733,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4653.90939733,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5382.1752158925,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5235.86014639875,
+          "survival": 18.71171875
+        },
+        "bg_incoming_dps": {
+          "damage": 7376.117544956251,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7286.204887356254,
+          "survival": 26.682031250000005
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-10-10",
+        "ranks": {
+          "Soul Harvest": 2,
+          "Improved Drains": 1,
+          "Suppression": 4,
+          "Improved Corruption": 3,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Fire and Brimstone": 2,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 1,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 4
+        }
+      },
+      "score": 1.0634612229450076,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4607.3365698749985,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4607.3365698749985,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5231.108983587498,
+          "survival": 18.97734375
+        },
+        "duel_high_dps": {
+          "damage": 5128.303402306247,
+          "survival": 18.747656250000002
+        },
+        "bg_incoming_dps": {
+          "damage": 7398.953338499998,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7348.254550999996,
+          "survival": 26.794531250000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-4-7",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Suppression": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0576450557645016,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4747.523260625,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4747.523260625,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5162.145646375003,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5074.197759812501,
+          "survival": 18.79140625
+        },
+        "bg_incoming_dps": {
+          "damage": 7081.249845937504,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7023.623361875001,
+          "survival": 26.760937500000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-8-7",
+        "ranks": {
+          "Soul Harvest": 1,
+          "Suppression": 4,
+          "Improved Corruption": 3,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 1,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 2,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 4
+        }
+      },
+      "score": 1.0575814921204727,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4568.1230745625,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4568.1230745625,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5184.967364562498,
+          "survival": 18.97734375
+        },
+        "duel_high_dps": {
+          "damage": 5082.161783281249,
+          "survival": 18.747656250000002
+        },
+        "bg_incoming_dps": {
+          "damage": 7332.115037999995,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7280.979150499996,
+          "survival": 26.794531250000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-2-5",
+        "ranks": {
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0572639751249375,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4594.939705531249,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4594.939705531249,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5279.407770806251,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5222.015597681251,
+          "survival": 18.83203125
+        },
+        "bg_incoming_dps": {
+          "damage": 7091.164202500001,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7065.034915,
+          "survival": 26.865625
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-8-5",
+        "ranks": {
+          "Improved Drains": 3,
+          "Improved Life Tap": 2,
+          "Suppression": 1,
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 2,
+          "Bane": 5
+        }
+      },
+      "score": 1.0560651949698778,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4589.730463468751,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4589.730463468751,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5292.969857356251,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5186.69497641875,
+          "survival": 18.755468750000002
+        },
+        "bg_incoming_dps": {
+          "damage": 7105.462019375004,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7051.436395937504,
+          "survival": 26.770312500000003
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-3-2",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0533689481369894,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4566.934138656251,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4566.934138656251,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5250.3068101812505,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5192.91463705625,
+          "survival": 18.83203125
+        },
+        "bg_incoming_dps": {
+          "damage": 7047.8231231250065,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7021.693835625005,
+          "survival": 26.865625
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-3-9",
+        "ranks": {
+          "Suppression": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 2,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0527910584055458,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4707.949495625,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4707.949495625,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5100.038644350001,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5048.357226225001,
+          "survival": 18.86640625
+        },
+        "bg_incoming_dps": {
+          "damage": 7010.896485937503,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6986.293875937502,
+          "survival": 26.8734375
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-4-3",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Suppression": 1,
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 2,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0503311386999572,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4534.795309531247,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4534.795309531247,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5235.260473781249,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5177.868300656248,
+          "survival": 18.83203125
+        },
+        "bg_incoming_dps": {
+          "damage": 7019.218018125,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6993.088730624998,
+          "survival": 26.865625
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-6-8",
+        "ranks": {
+          "Grim Reach": 1,
+          "Suppression": 3,
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 1,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 1,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.050070898870613,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4522.211427271876,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4522.211427271876,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5190.280695115625,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5129.539389740625,
+          "survival": 18.83203125
+        },
+        "bg_incoming_dps": {
+          "damage": 7089.3857600625015,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7064.874538312501,
+          "survival": 26.907812500000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-10-8",
+        "ranks": {
+          "Soul Harvest": 1,
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 1,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 3,
+          "Bane": 4
+        }
+      },
+      "score": 1.0499402020166615,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4526.660653900627,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4526.660653900627,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5119.384706863748,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5063.03967555125,
+          "survival": 18.85703125
+        },
+        "bg_incoming_dps": {
+          "damage": 7169.674136109377,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7147.717111734377,
+          "survival": 26.886718750000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-5-11",
+        "ranks": {
+          "Improved Life Tap": 2,
+          "Suppression": 1,
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 2,
+          "Aftermath": 4,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0475459330142953,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4515.509321453126,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4515.509321453126,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5204.373308853127,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5147.373759040626,
+          "survival": 18.83203125
+        },
+        "bg_incoming_dps": {
+          "damage": 7000.484443812497,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6974.543021187498,
+          "survival": 26.865625
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-6-9",
+        "ranks": {
+          "Grim Reach": 1,
+          "Improved Life Tap": 2,
+          "Suppression": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 3,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 1,
+          "Aftermath": 5,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0440151414684355,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4628.617105812502,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4628.617105812502,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5042.999538937499,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4992.3991678124985,
+          "survival": 18.86640625
+        },
+        "bg_incoming_dps": {
+          "damage": 6925.517328749999,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6900.91471875,
+          "survival": 26.8734375
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_3",
+        "ranks": {
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Improved Sayaad": 3,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Aftermath": 5,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Pyroclasm": 2,
+          "Fire and Brimstone": 3,
+          "Shadow and Flame": 5
+        }
+      },
+      "score": 1.0424092837724368,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4561.589424062498,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4561.589424062498,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5062.208344062501,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5062.208344062501,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6880.469406249999,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6877.046856249998,
+          "survival": 26.982031250000002
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-7-10",
+        "ranks": {
+          "Grim Reach": 1,
+          "Soul Harvest": 1,
+          "Suppression": 5,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 4,
+          "Cataclysm": 3,
+          "Aftermath": 3,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0394593992142858,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4561.535496062499,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4561.535496062499,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5043.144189187499,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4949.7275085625,
+          "survival": 18.7875
+        },
+        "bg_incoming_dps": {
+          "damage": 6941.605010937505,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6887.814196562506,
+          "survival": 26.765625000000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-6-1",
+        "ranks": {
+          "Grim Reach": 1,
+          "Improved Life Tap": 1,
+          "Suppression": 2,
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 4,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 2,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0359045881704687,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4486.2828267093755,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4486.2828267093755,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5097.579258003123,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5040.945027440621,
+          "survival": 18.827343749999997
+        },
+        "bg_incoming_dps": {
+          "damage": 6815.607911187498,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6789.454976812498,
+          "survival": 26.866406250000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-8-11",
+        "ranks": {
+          "Grim Reach": 1,
+          "Improved Life Tap": 1,
+          "Suppression": 3,
+          "Improved Corruption": 3,
+          "Incinerate": 1,
+          "Shadow and Flame": 4,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 2,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 2
+        }
+      },
+      "score": 1.0348692666708383,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4444.424959018749,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4444.424959018749,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4913.425942112499,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4835.143353487498,
+          "survival": 18.782812500000002
+        },
+        "bg_incoming_dps": {
+          "damage": 7122.949492712501,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7086.273923337501,
+          "survival": 26.85390625
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_7",
+        "ranks": {
+          "Improved Life Tap": 2,
+          "Suppression": 5,
+          "Improved Corruption": 1,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5,
+          "Cataclysm": 3,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Bane of Havoc": 1,
+          "Shadow and Flame": 5,
+          "Incinerate": 1
+        }
+      },
+      "score": 1.0341510462471513,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4523.903268593749,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4523.903268593749,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5019.176800343748,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4993.912732843748,
+          "survival": 18.922656250000003
+        },
+        "bg_incoming_dps": {
+          "damage": 6782.094915468753,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6744.971160781252,
+          "survival": 26.867968750000003
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-2-10",
+        "ranks": {
+          "Improved Corruption": 2,
+          "Incinerate": 1,
+          "Shadow and Flame": 4,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5
+        }
+      },
+      "score": 1.0331391277409674,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4471.392870593749,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4471.392870593749,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 5074.285228681251,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 5017.553543618751,
+          "survival": 18.827343749999997
+        },
+        "bg_incoming_dps": {
+          "damage": 6780.911635750003,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6754.758701375003,
+          "survival": 26.866406250000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-6-3",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Incinerate": 1,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Molten Skin": 5,
+          "Cataclysm": 2,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 2
+        }
+      },
+      "score": 1.0246131944218984,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4415.142252512499,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4415.142252512499,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4848.8824359375,
+          "survival": 18.9828125
+        },
+        "duel_high_dps": {
+          "damage": 4772.1511775,
+          "survival": 18.801562500000003
+        },
+        "bg_incoming_dps": {
+          "damage": 6942.5439253125,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6874.63237125,
+          "survival": 26.812500000000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "new_pact",
+        "ranks": {
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Unholy Power": 1,
+          "Demonic Energies": 2,
+          "Improved Sayaad": 3,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Improved Felhunter": 1,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Shadowburn": 1
+        }
+      },
+      "score": 1.0240278654591481,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4179.632353402343,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4179.632353402343,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4440.220067337503,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4440.220067337503,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 7712.856110958597,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7712.856110958597,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "reference_b",
+        "ranks": {
+          "Improved Corruption": 5,
+          "Grim Reach": 2,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Decimation": 2,
+          "Fel Domination": 1,
+          "Demonic Brand": 2,
+          "Improved Felhunter": 1,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 2,
+          "Cataclysm": 3,
+          "Shadowburn": 1
+        }
+      },
+      "score": 1.0213843742439774,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4159.585978402343,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4159.585978402343,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4420.173692337499,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4420.173692337499,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 7685.422704708595,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7685.422704708595,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-21-4",
+        "ranks": {
+          "Siphon Life": 1,
+          "Malevolence": 2,
+          "Nightfall": 1,
+          "Improved Bane of Agony": 2,
+          "Fel Concentration": 1,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Improved Drains": 3,
+          "Suppression": 3,
+          "Improved Corruption": 4,
+          "Shadow and Flame": 5,
+          "Intensity": 1,
+          "Agonizing Flames": 1,
+          "Conflagrate": 1,
+          "Ruin": 4,
+          "Molten Skin": 1,
+          "Cataclysm": 1,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 1.0190151079900422,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4125.097415368751,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4125.097415368751,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4631.865886728125,
+          "survival": 18.9984375
+        },
+        "duel_high_dps": {
+          "damage": 4568.249608484375,
+          "survival": 18.8265625
+        },
+        "bg_incoming_dps": {
+          "damage": 7464.657447903126,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7428.289214465627,
+          "survival": 26.8671875
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-16-12",
+        "ranks": {
+          "Nightfall": 1,
+          "Improved Bane of Agony": 1,
+          "Fel Concentration": 3,
+          "Pandemic": 1,
+          "Grim Reach": 1,
+          "Suppression": 5,
+          "Improved Corruption": 4,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 2,
+          "Molten Skin": 4,
+          "Cataclysm": 3,
+          "Aftermath": 4,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 1,
+          "Bane": 4
+        }
+      },
+      "score": 1.0167541611282693,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4106.683455906498,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4106.683455906498,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4641.7130673745,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4558.445168212001,
+          "survival": 18.789062500000004
+        },
+        "bg_incoming_dps": {
+          "damage": 7451.338024673005,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7373.395042048005,
+          "survival": 26.782031250000006
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "recommended",
+        "ranks": {
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Improved Sayaad": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Decimation": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Ruin": 2,
+          "Shadowburn": 1,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Bane of Havoc": 1,
+          "Shadow and Flame": 5,
+          "Aftermath": 2
+        }
+      },
+      "score": 1.008363776319269,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4309.796861793438,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4309.796861793438,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4784.583888161562,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4784.583888161562,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6540.841630391877,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6540.841630391877,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "new_sl_conflag",
+        "ranks": {
+          "Improved Corruption": 5,
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Unholy Power": 1,
+          "Demonic Energies": 2,
+          "Improved Sayaad": 3,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Fire and Brimstone": 3
+        }
+      },
+      "score": 1.0033171022221539,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4365.920148984376,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4365.920148984376,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4558.3119676093775,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4558.3119676093775,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6601.55572535938,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6601.55572535938,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "harry_original",
+        "ranks": {
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Improved Sayaad": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Decimation": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Ruin": 2,
+          "Shadowburn": 1,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Shadow and Flame": 5
+        }
+      },
+      "score": 0.9999999999999999,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4246.554376663438,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4246.554376663438,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4726.937550621559,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4726.937550621559,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6445.887642251873,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6445.887642251873,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-7-3",
+        "ranks": {
+          "Improved Life Tap": 1,
+          "Suppression": 3,
+          "Improved Corruption": 3,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 3,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 4,
+          "Bane": 4
+        }
+      },
+      "score": 0.9869500560102775,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3869.1970554625,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3869.1970554625,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4492.9517023624985,
+          "survival": 18.9828125
+        },
+        "duel_high_dps": {
+          "damage": 4458.9351807875,
+          "survival": 18.86875
+        },
+        "bg_incoming_dps": {
+          "damage": 6983.594896762497,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6943.251639262497,
+          "survival": 26.921093750000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_4",
+        "ranks": {
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Shadow and Flame": 4
+        }
+      },
+      "score": 0.9806131631088053,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 4123.207718037499,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 4123.207718037499,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4604.9099851,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4604.9099851,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6175.6152553124975,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6174.6407103124975,
+          "survival": 26.99453125
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "aff_destro-18-10",
+        "ranks": {
+          "Malevolence": 3,
+          "Improved Bane of Agony": 1,
+          "Amplify Curse": 1,
+          "Pandemic": 2,
+          "Soul Harvest": 2,
+          "Improved Drains": 1,
+          "Improved Life Tap": 1,
+          "Suppression": 5,
+          "Improved Corruption": 2,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Intensity": 2,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 2,
+          "Molten Skin": 5,
+          "Aftermath": 5,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 4,
+          "Bane": 5
+        }
+      },
+      "score": 0.9561864885519141,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3722.3462517993753,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3722.3462517993753,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4250.449333840625,
+          "survival": 18.9828125
+        },
+        "duel_high_dps": {
+          "damage": 4212.260700533374,
+          "survival": 18.86875
+        },
+        "bg_incoming_dps": {
+          "damage": 6571.126127696376,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6502.400140027625,
+          "survival": 26.815625000000004
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_2",
+        "ranks": {
+          "Improved Life Tap": 2,
+          "Suppression": 3,
+          "Improved Corruption": 5,
+          "Improved Drains": 3,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Pandemic": 3,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Siphon Life": 1,
+          "Soul Siphon": 3,
+          "Shadow Mastery": 3,
+          "Wrack": 1,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 3,
+          "Molten Skin": 5,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Intensity": 3,
+          "Conflagrate": 1
+        }
+      },
+      "score": 0.9500026524379678,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3996.2111379225016,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3996.2111379225016,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4359.733386320002,
+          "survival": 18.99140625
+        },
+        "duel_high_dps": {
+          "damage": 4333.960889445002,
+          "survival": 18.904687499999998
+        },
+        "bg_incoming_dps": {
+          "damage": 5750.146737337501,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 5750.164615697502,
+          "survival": 26.9296875
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "new_pact_conflag",
+        "ranks": {
+          "Demonic Embrace": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Sacrifice": 1,
+          "Unholy Power": 1,
+          "Demonic Energies": 2,
+          "Improved Sayaad": 3,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Improved Felhunter": 1,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1,
+          "Destructive Reach": 2,
+          "Bane": 5,
+          "Molten Skin": 5,
+          "Ruin": 5,
+          "Shadowburn": 1,
+          "Agonizing Flames": 1,
+          "Conflagrate": 1
+        }
+      },
+      "score": 0.9485485976392163,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3906.4090102392497,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3906.4090102392497,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4339.316021058873,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4339.316021058873,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 5832.527962626125,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 5832.527962626125,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_0",
+        "ranks": {
+          "Improved Life Tap": 2,
+          "Suppression": 3,
+          "Improved Corruption": 5,
+          "Improved Drains": 3,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Demonic Embrace": 5,
+          "Unholy Power": 1,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Demonic Brand": 3,
+          "Improved Felhunter": 3,
+          "Soul Link": 1,
+          "Demonic Knowledge": 1,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1
+        }
+      },
+      "score": 0.9347982383617054,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3519.1641879442273,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3519.1641879442273,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 3581.7315215004774,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 3581.7315215004774,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 7010.244405251871,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 7010.244405251871,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "demo_destro-5-10",
+        "ranks": {
+          "Improved Imp": 1,
+          "Demonic Embrace": 4,
+          "Shadow and Flame": 5,
+          "Pyroclasm": 2,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 3,
+          "Intensity": 3,
+          "Agonizing Flames": 3,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Molten Skin": 5,
+          "Cataclysm": 3,
+          "Aftermath": 5,
+          "Destructive Reach": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 4
+        }
+      },
+      "score": 0.9274663049102102,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3502.631195,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3502.631195,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 4130.657170312499,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 4130.657170312499,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6054.110418125002,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6048.741774375003,
+          "survival": 26.98828125
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_1",
+        "ranks": {
+          "Improved Life Tap": 2,
+          "Suppression": 3,
+          "Improved Corruption": 5,
+          "Improved Drains": 3,
+          "Fel Concentration": 3,
+          "Amplify Curse": 1,
+          "Nightfall": 2,
+          "Curse of Exhaustion": 1,
+          "Siphon Life": 1,
+          "Demonic Embrace": 5,
+          "Unholy Power": 1,
+          "Demonic Aegis": 2,
+          "Improved Voidwalker": 3,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 3,
+          "Molten Skin": 4
+        }
+      },
+      "score": 0.9188661834133958,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3355.417787984372,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3355.417787984372,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 3560.20039758125,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 3560.20039758125,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 6774.676447521871,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 6774.676447521871,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "demo_destro-15-5",
+        "ranks": {
+          "Improved Sayaad": 1,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 1,
+          "Improved Voidwalker": 1,
+          "Fel Vitality": 2,
+          "Improved Imp": 2,
+          "Demonic Embrace": 4,
+          "Unholy Power": 3,
+          "Shadow and Flame": 5,
+          "Bane of Havoc": 1,
+          "Fire and Brimstone": 2,
+          "Intensity": 1,
+          "Agonizing Flames": 2,
+          "Conflagrate": 1,
+          "Ruin": 5,
+          "Molten Skin": 5,
+          "Aftermath": 5,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 5,
+          "Bane": 2
+        }
+      },
+      "score": 0.9000811737503698,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 3429.92265578125,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 3429.92265578125,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 3895.6789291999976,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 3895.6789291999976,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 5598.6792038437525,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 5598.6792038437525,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_8",
+        "ranks": {
+          "Suppression": 5,
+          "Unholy Power": 5,
+          "Demonic Aegis": 2,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Improved Sayaad": 3,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Decimation": 2,
+          "Fel Domination": 1,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1,
+          "Improved Shadow Bolt": 5,
+          "Bane": 5,
+          "Ruin": 5
+        }
+      },
+      "score": 0.8342356432305096,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 2958.0744882181243,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 2958.0744882181243,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 3270.1757761123467,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 3270.1757761123467,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 5045.705106174529,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 5045.705106174529,
+          "survival": 27
+        }
+      }
+    },
+    {
+      "build": {
+        "id": "published_5",
+        "ranks": {
+          "Improved Health Funnel": 2,
+          "Demonic Embrace": 5,
+          "Unholy Power": 4,
+          "Demonic Aegis": 2,
+          "Improved Voidwalker": 3,
+          "Fel Vitality": 3,
+          "Demonic Energies": 2,
+          "Demonic Sacrifice": 1,
+          "Master Summoner": 2,
+          "Fel Domination": 1,
+          "Demonic Brand": 3,
+          "Improved Felhunter": 3,
+          "Soul Link": 1,
+          "Demonic Knowledge": 3,
+          "Master Demonologist": 5,
+          "Demonic Pact": 1,
+          "Destructive Reach": 2,
+          "Improved Shadow Bolt": 3,
+          "Molten Skin": 5
+        }
+      },
+      "score": 0.7901270441078495,
+      "byMode": {
+        "world_incoming_dps": {
+          "damage": 2627.9715015140955,
+          "survival": 19
+        },
+        "world_high_dps": {
+          "damage": 2627.9715015140955,
+          "survival": 19
+        },
+        "duel_incoming_dps": {
+          "damage": 2862.423055109998,
+          "survival": 19
+        },
+        "duel_high_dps": {
+          "damage": 2862.423055109998,
+          "survival": 19
+        },
+        "bg_incoming_dps": {
+          "damage": 4681.208316544657,
+          "survival": 27
+        },
+        "bg_high_dps": {
+          "damage": 4681.208316544657,
+          "survival": 27
+        }
+      }
+    }
+  ]
+}

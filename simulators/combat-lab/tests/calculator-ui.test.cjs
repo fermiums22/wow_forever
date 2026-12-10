@@ -52,6 +52,17 @@ const remove=el=>el.dispatchEvent(new dom.window.MouseEvent('contextmenu',{bubbl
  assert.match($('#wl-points').textContent,/7 \/ 11 \/ 33/);assert.equal(d.querySelectorAll('#wl-stats .card').length,3);
  assert.ok($('#wl-log').textContent.includes('Начало'));
  assert.equal(errors.length,0,errors.join('\n'));
+ $('#wl-build').value='harry_best';change($('#wl-build'));await pause(600);
+ const profiles=require('../data/harry-pvp.json').profiles;
+ const winner=require('../results/harry-pvp.json').winner;
+ assert.ok($('#wl-points').textContent.includes(winner.distribution.join(' / ')));
+ assert.equal($('#wl-scenario').value,'harry_bg_incoming_dps');
+ assert.equal($('#wl-prep').value,'none');
+ assert.equal($('#wl-error').textContent,'');
+ assert.ok($('#wl-stats').textContent.includes('≤'+profiles.bg.horizon));
+ $('#wl-scenario').value='harry_duel_high_dps';change($('#wl-scenario'));await pause(600);
+ assert.equal($('#wl-error').textContent,'');
+ assert.ok($('#wl-stats').textContent.includes('≤'+profiles.duel.horizon));
  console.log('UI passed: 52 talents, initial run, SP recalculation, edited allocation, invalid prerequisites, preset switch and action log.');
  dom.window.close();
 })().catch(e=>{console.error(e);dom.window.close();process.exitCode=1;});

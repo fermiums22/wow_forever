@@ -1116,6 +1116,67 @@
       },
       "source": "Research candidate",
       "status": "legal candidate; Corruption has cast time"
+    },
+    {
+      "id": "harry_best",
+      "ranks": {
+        "Wrack": 1,
+        "Shadow Mastery": 3,
+        "Siphon Life": 1,
+        "Soul Siphon": 3,
+        "Malevolence": 5,
+        "Nightfall": 2,
+        "Curse of Exhaustion": 1,
+        "Improved Bane of Agony": 2,
+        "Fel Concentration": 3,
+        "Amplify Curse": 1,
+        "Pandemic": 3,
+        "Soul Harvest": 1,
+        "Improved Drains": 3,
+        "Improved Life Tap": 1,
+        "Suppression": 5,
+        "Improved Corruption": 5,
+        "Shadowburn": 1,
+        "Cataclysm": 1,
+        "Improved Shadow Bolt": 5,
+        "Bane": 4
+      },
+      "distribution": [
+        40,
+        0,
+        11
+      ],
+      "url": "https://wowcamp.fun/ru/tools/talents/warlock/#wc20261103:v215501323135211331--05401001_t0",
+      "name": "Harry · 40/0/11"
+    },
+    {
+      "name": "Harry · исходный 0/21/30",
+      "level": 60,
+      "source": "User screenshot, visually transcribed by tree coordinates",
+      "ranks": {
+        "Demonic Embrace": 5,
+        "Demonic Aegis": 2,
+        "Fel Vitality": 3,
+        "Demonic Energies": 2,
+        "Improved Sayaad": 2,
+        "Demonic Sacrifice": 1,
+        "Master Summoner": 2,
+        "Decimation": 2,
+        "Fel Domination": 1,
+        "Soul Link": 1,
+        "Destructive Reach": 2,
+        "Bane": 5,
+        "Molten Skin": 5,
+        "Ruin": 2,
+        "Shadowburn": 1,
+        "Intensity": 3,
+        "Agonizing Flames": 3,
+        "Conflagrate": 1,
+        "Pyroclasm": 2,
+        "Bane of Havoc": 1,
+        "Shadow and Flame": 5
+      },
+      "id": "harry_original"
     }
   ],
   "config": {
@@ -1364,6 +1425,72 @@
         "pet_focus": 0.1,
         "los": 0.12,
         "targets": 3
+      },
+      "harry_world_incoming_dps": {
+        "incoming_dps": 21.4,
+        "move": 0.2,
+        "interrupt": 0.55,
+        "dispel": 0.05,
+        "pet_focus": 0.05,
+        "los": 0.15,
+        "targets": 1,
+        "horizon": 19,
+        "base_health": 2476
+      },
+      "harry_world_high_dps": {
+        "incoming_dps": 80.5,
+        "move": 0.2,
+        "interrupt": 0.55,
+        "dispel": 0.05,
+        "pet_focus": 0.05,
+        "los": 0.15,
+        "targets": 1,
+        "horizon": 19,
+        "base_health": 2476
+      },
+      "harry_duel_incoming_dps": {
+        "incoming_dps": 171.0,
+        "move": 0.3,
+        "interrupt": 0.35,
+        "dispel": 0,
+        "pet_focus": 0.05,
+        "los": 0.03,
+        "targets": 1,
+        "horizon": 19,
+        "base_health": 1874
+      },
+      "harry_duel_high_dps": {
+        "incoming_dps": 198.6,
+        "move": 0.3,
+        "interrupt": 0.35,
+        "dispel": 0,
+        "pet_focus": 0.05,
+        "los": 0.03,
+        "targets": 1,
+        "horizon": 19,
+        "base_health": 1874
+      },
+      "harry_bg_incoming_dps": {
+        "incoming_dps": 97.6,
+        "move": 0.25,
+        "interrupt": 0.3,
+        "dispel": 0.08,
+        "pet_focus": 0.1,
+        "los": 0.12,
+        "targets": 2,
+        "horizon": 27,
+        "base_health": 2919
+      },
+      "harry_bg_high_dps": {
+        "incoming_dps": 200.2,
+        "move": 0.25,
+        "interrupt": 0.3,
+        "dispel": 0.08,
+        "pet_focus": 0.1,
+        "los": 0.12,
+        "targets": 2,
+        "horizon": 27,
+        "base_health": 2919
       }
     }
   },

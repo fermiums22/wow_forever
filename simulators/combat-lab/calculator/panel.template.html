@@ -17,7 +17,7 @@
   <details><summary>Характеристики и подготовка</summary>
     <div class="viz-controls">
       <label class="form-label">Сила заклинаний<input class="form-control" id="wl-sp" type="number" value="400" min="0" max="2000" step="25"></label>
-      <label class="form-label">HP до талантов<input class="form-control" id="wl-hp" type="number" value="5500" min="1000" max="15000" step="100"></label>
+      <label class="form-label">HP до талантов<input class="form-control" id="wl-hp" type="number" value="5500" min="1000" max="15000" step="1"></label>
       <label class="form-label">HP демона до талантов<input class="form-control" id="wl-pet-hp" type="number" value="3000" min="500" max="10000" step="100"></label>
       <label class="form-label">Дистанция, ярды<input class="form-control" id="wl-range" type="number" value="20" min="5" max="45"></label>
       <label class="form-label">Подготовка<select class="form-select" id="wl-prep"><option value="pact_heal">Pact: жертва Felhunter → суккуба</option><option value="none">Живая суккуба, без жертвы</option><option value="sac_fire">Жертва суккубы, без питомца</option></select></label>
@@ -82,9 +82,20 @@
 (function(){
 const root=document.getElementById('forever-warlock-lab'),data=/*DATA*/;
 const $=id=>root.querySelector('#wl-'+id),escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const wanted=['new_pact','new_sl_conflag','new_destro','new_pact_conflag','published_1','published_2','published_6'];
-const labels={new_pact:'Pact + Shadowburn · 7/31/13',new_sl_conflag:'Soul Link + Conflagrate · 5/21/25',new_destro:'DS / Destruction · 7/11/33',new_pact_conflag:'Pact + Conflagrate · 0/31/20',published_1:'SL/SL · 21/21/9',published_2:'Wrack / Ruin · 31/0/20',published_6:'Affliction · 40/11/0'};
+const wanted=['new_pact','harry_best','harry_original','new_sl_conflag','new_destro','new_pact_conflag','published_1','published_2','published_6'];
+const labels={harry_best:data.builds.find(b=>b.id==='harry_best').name,harry_original:'Harry · исходный 0/21/30',new_pact:'Pact + Shadowburn · 7/31/13',new_sl_conflag:'Soul Link + Conflagrate · 5/21/25',new_destro:'DS / Destruction · 7/11/33',new_pact_conflag:'Pact + Conflagrate · 0/31/20',published_1:'SL/SL · 21/21/9',published_2:'Wrack / Ruin · 31/0/20',published_6:'Affliction · 40/11/0'};
 $('build').innerHTML=wanted.map(id=>'<option value="'+id+'">'+labels[id]+'</option>').join('');
+const modeLabels={duel:'Дуэли',world:'Открытый мир',bg:'БГ'};
+for(const [id,sc] of Object.entries(data.config.scenarios)){
+ if(!id.startsWith('harry_'))continue;
+ const mode=id.split('_')[1], stress=id.endsWith('high_dps')?'сильное':'типичное';
+ $('scenario').add(new Option('Harry · '+modeLabels[mode]+' · '+stress+' давление · '+sc.horizon+' с',id));
+}
+$('scenario').addEventListener('change',()=>{
+ const sc=data.config.scenarios[$('scenario').value];
+ if(sc.base_health)$('hp').value=sc.base_health;
+ if(sc.base_health){$('prep').value='none';$('policy').value=ranks.Conflagrate?'burst':'pressure';}
+});
 let ranks={},base={},revision=0,timer=null,latest=null;
 const supported=new Set(data.supported);
 const allTalents=data.trees.flatMap(tr=>tr.talents);
@@ -132,7 +143,13 @@ function update(){
  $('limitations').textContent='* Эффекты выбранных талантов не моделируются: '+(Object.keys(ranks).filter(n=>!supported.has(n)).join(', ')||'нет из списка, но перечисленные ниже ограничения остаются')+'.';
  revision++;latest=null;root.dataset.stale='true';$('status').textContent='Показан предыдущий расчёт · требуется пересчёт';
 }
-function load(persist=true){let b=data.builds.find(b=>b.id===$('build').value);ranks={...b.ranks};base={...b.ranks};update();if(persist)saveState();queue();}
+function load(persist=true){let b=data.builds.find(b=>b.id===$('build').value);ranks={...b.ranks};base={...b.ranks};
+ if(persist && ['harry_best','harry_original'].includes(b.id)){
+  if(!$('scenario').value.startsWith('harry_'))$('scenario').value='harry_bg_incoming_dps';
+  $('hp').value=data.config.scenarios[$('scenario').value].base_health;
+  $('prep').value='none';$('policy').value=ranks.Conflagrate?'burst':'pressure';
+ }
+ update();if(persist)saveState();queue();}
 function saveState(){
  if(!window.openai?.setWidgetState)return;
  window.openai.setWidgetState({modelContent:{version:2,build:$('build').value,ranks,options:opts()},privateContent:{auto:$('auto').checked}}).catch(()=>{});
@@ -151,10 +168,11 @@ const fmt=x=>Math.round(x).toLocaleString('ru-RU');
 function show(res,original){
  latest=res;
  root.dataset.stale='false';
- let metrics=[['Урон за бой',res.damage,original.damage,''],['Выживание ≤60 сек',res.survival,original.survival,' сек'],['Своё лечение',res.healing,original.healing,'']];
+ const horizon=data.config.scenarios[$('scenario').value].horizon||60;
+ let metrics=[['Урон за бой',res.damage,original.damage,''],['Выживание ≤'+horizon+' сек',res.survival,original.survival,' сек'],['Своё лечение',res.healing,original.healing,'']];
  $('stats').innerHTML=metrics.map(([label,m,b,unit])=>'<div class="card viz-stat"><div>'+label+'</div><div class="viz-stat-value tabular-nums">'+(unit?m.mean.toFixed(1):fmt(m.mean))+unit+'</div><div class="text-small">±'+(unit?m.half.toFixed(1):fmt(m.half))+' · Δ '+(m.mean-b.mean>=0?'+':'')+(unit?(m.mean-b.mean).toFixed(1):fmt(m.mean-b.mean))+'</div></div>').join('');
  let max=Math.max(1,res.windows[60].mean,original.windows[60].mean);
- $('damage').innerHTML='<table class="table table-sm"><thead><tr><th>Окно</th><th>Текущий ±95%</th><th>Исходный</th><th>Доля от 60 сек</th></tr></thead><tbody>'+[3,5,10,20,60].map(sec=>'<tr><td>'+sec+' сек</td><td class="text-end">'+fmt(res.windows[sec].mean)+' ± '+fmt(res.windows[sec].half)+'</td><td class="text-end">'+fmt(original.windows[sec].mean)+'</td><td><div class="progress" role="progressbar" aria-label="Урон за '+sec+' секунд" aria-valuemin="0" aria-valuemax="'+Math.ceil(max)+'" aria-valuenow="'+Math.round(res.windows[sec].mean)+'"><div class="progress-bar" style="width:'+100*res.windows[sec].mean/max+'%"></div></div></td></tr>').join('')+'</tbody></table>';
+ $('damage').innerHTML='<table class="table table-sm"><thead><tr><th>Окно</th><th>Текущий ±95%</th><th>Исходный</th><th>Доля за бой</th></tr></thead><tbody>'+[...[3,5,10,20].filter(sec=>sec<horizon),horizon].map(sec=>'<tr><td>'+sec+' сек</td><td class="text-end">'+fmt((res.windows[sec]||res.damage).mean)+' ± '+fmt((res.windows[sec]||res.damage).half)+'</td><td class="text-end">'+fmt((original.windows[sec]||original.damage).mean)+'</td><td><div class="progress" role="progressbar" aria-label="Урон за '+sec+' секунд" aria-valuemin="0" aria-valuemax="'+Math.ceil(max)+'" aria-valuenow="'+Math.round((res.windows[sec]||res.damage).mean)+'"><div class="progress-bar" style="width:'+100*(res.windows[sec]||res.damage).mean/max+'%"></div></div></td></tr>').join('')+'</tbody></table>';
  $('log').innerHTML='<table class="table table-sm"><thead><tr><th>Сек</th><th>Действие</th><th>Способность</th><th>Урон</th></tr></thead><tbody>'+res.example.log.slice(0,180).map(x=>'<tr><td>'+x.t.toFixed(1)+'</td><td>'+escape(x.event)+'</td><td>'+escape(x.spell||'')+'</td><td class="text-end">'+(x.amount||'')+'</td></tr>').join('')+'</tbody></table>';
  $('status').textContent='100 прогонов · seed 731003–731102 · сравнение на тех же seed';
 }

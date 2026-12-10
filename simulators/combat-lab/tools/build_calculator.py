@@ -5,6 +5,17 @@ from research.builds import candidates,TREE,validate
 from research.engine import CONFIG
 from research.experiment import SUPPORTED
 builds=candidates()
+personal=json.loads((ROOT/'data/harry-pvp.json').read_text(encoding='utf-8'))
+winner=json.loads((ROOT/'results/harry-pvp.json').read_text(encoding='utf-8'))['winner']
+original=json.loads((ROOT/'data/user-planned-0-21-30.json').read_text(encoding='utf-8'))
+builds.extend([{**winner, 'id':'harry_best', 'name':'Harry · '+ '/'.join(map(str,winner['distribution']))},
+               {**original, 'id':'harry_original', 'name':'Harry · исходный 0/21/30'}])
+for mode, profile in personal['profiles'].items():
+    for pressure in ('incoming_dps','high_dps'):
+        CONFIG['scenarios'][f'harry_{mode}_{pressure}']={
+            **CONFIG['scenarios'][profile['base']], 'targets':profile['targets'],
+            'incoming_dps':profile[pressure], 'horizon':profile['horizon'],
+            'base_health':round(profile['observed_hp']-CONFIG['assumptions']['stamina']*.3*original['ranks']['Demonic Embrace'])}
 assert all(not validate(b['ranks']) for b in builds)
 data=dict(trees=TREE['trees'],builds=builds,config=CONFIG,supported=sorted(SUPPORTED))
 data['talentInfo']=json.loads((ROOT/'data/talent-display.json').read_text(encoding='utf-8'))

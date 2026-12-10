@@ -10,6 +10,8 @@
 | [Session Recorder](addons/session-recorder/) | Скопируй вложенную папку BGRecorder в Interface/AddOns. Для разбора записи открой review.html на своём компьютере. [Инструкция](addons/session-recorder/BGRecorder-guide.txt) |
 | [Combat Lab](simulators/combat-lab/) | После клонирования открой calculator/arena-lab.html для дуэлей или calculator/warlock-lab.html для талантов чернокнижника. [Модели, команды и ограничения](simulators/combat-lab/README.md) |
 
+[Расчёт PvP-талантов Harry по боевым журналам](simulators/combat-lab/results/harry-pvp.md)
+
 ## Как добавлять проекты
 
 Каждому аддону выделяй каталог в `addons/`. Внутри держи устанавливаемую папку с одноимённым файлом `.toc`, инструкцию и сопутствующие инструменты. Для самостоятельного симулятора создай каталог в `simulators/`. Новую модель, которая использует данные и движок Combat Lab, добавляй в существующий проект.

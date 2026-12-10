@@ -1,0 +1,87 @@
+{
+  "sources": {
+    "WoWCombatLog-112626_204137.txt": "271ca9e87823a2ad62150f44a0c5dc2006e347a1763789949969ffff58e2983e",
+    "WoWCombatLog-112626_204822.txt": "60fe22381955f0ee126910a4d390436746e6d347978ffb8dd36a5f18d728ca43",
+    "WoWCombatLog-112626_235313.txt": "0b02db8e5f75cbaea20b170ffa94a76394c8a3ee55eac327395d37ef6c3e5a20",
+    "WoWCombatLog-112726_191352.txt": "70236ae95236446c22db7e65ac00896f96dd6028bcc71de74a71dcbe6dde9f0c",
+    "WoWCombatLog-112726_213437.txt": "ba47c5aec40f58a7413aba9f8e30092eec793a021b824d99e594c90ef78e7324",
+    "WoWCombatLog-112826_033450.txt": "153b76443a67f39ce17642f9e892c88054ae641c241e8f7fd5a81b291ff183b2",
+    "WoWCombatLog-112826_113426.txt": "9f570f29c893c985fa0418926196823717bf8336b670b8514f3d8de88727edd9",
+    "WoWCombatLog-112826_150006.txt": "e6cc10492388d30d874604aa78da3e682bb34f3a28500273a542c1d56d7847c9",
+    "WoWCombatLog-112826_175536.txt": "649b43414ba57a8ee58cd0009993247addbd1b8d149f19b2f1bd5397c6030878",
+    "WoWCombatLog-112926_104001.txt": "6ba65eb19d21553def42fa8eb2d48f74f665b4a7c012bafdaa9cab9169c375ff",
+    "WoWCombatLog-112926_135943.txt": "ef491af4a4c5a16fa1cd4e815d69be1a101faaa4adef9b7bcdfc937dc2d87219",
+    "WoWCombatLog-112926_192013.txt": "3faf93c56973c28444dc8495d045fd77a34588b9afe7e019efffbdc0e8d0931c",
+    "WoWCombatLog-113026_123746.txt": "a946db286987ca8bd520e40c6582f2f91f910abf0fc776dc7c465e3bebf6d057",
+    "WoWCombatLog-113026_132710.txt": "3d8dec7f93ef989211033c14bdef624d31d41db3041a43ba47dd9d18fa9ef726",
+    "WoWCombatLog-113026_171008.txt": "e2b9c64e9a81bf1010b2c24331bdd5c46d6e5fadde22515e7507b9566956644a",
+    "WoWCombatLog-120126_135721.txt": "17ad5373c27cc7c83cc170714f907fca1c2b390fa80c3ea17161d0ed7fafb9e8",
+    "WoWCombatLog-120226_125602.txt": "ddeaaf844ccfbee991038bcd7a4ede4c8e477490243b1253bcad87ae051a7653",
+    "WoWCombatLog-120226_223923.txt": "ef6cd2fd0103117b2fcbf31a71cd3360325e712e5aab9743c63e6b96bf1f6a7d",
+    "WoWCombatLog-120326_115938.txt": "f839fe7a938effa59a623f0cdf468cb0aaac6dad262d585cc711b8b4397dd0fa",
+    "WoWCombatLog-120326_141842.txt": "1ae6b8acab88a18fffd0edfe275b4460d14f81d915a7ac2a32b1f252266d5a72",
+    "WoWCombatLog-120326_193203.txt": "9f26baba6a307065e7210a1e85de61cb9fb185b179b427703649bb386cd41b3f",
+    "WoWCombatLog-120426_080651.txt": "ca284b5ae538ea34f2934d21fbdb23d7fc9a6f1906d4b53ec1a5aad707291508",
+    "WoWCombatLog-120626_091204.txt": "e46bb9f9f501a86fac430ad51049211ea0a14689886023b2a8097a080fcf508b",
+    "WoWCombatLog-120626_091900.txt": "09d04105e0554cc386218787ca6adb32624c86e18a51bf9350b173fc43d527d0",
+    "WoWCombatLog-120726_191259.txt": "43688766e8ae11fb6fc7a8b50a253204eec611ef9fe21674eef51ac6aa57d659",
+    "WoWCombatLog-120826_160525.txt": "85878e58d33c7bb3ab59596d9d6e2b44c6dbb3ef63a3317f348fe383e75ed017",
+    "WoWCombatLog-120826_171411.txt": "135e5676c33006608874fa10ad616e8b1a4d7859f9ab959148cd54ba34395907",
+    "WoWCombatLog-120926_182542.txt": "86bf19cf12ce3dab3c04e2e816d7956a0a03278f4ef2339280f42549d73e44d5",
+    "WoWCombatLog-121026_120617.txt": "7b378383d77e3ee021fe7308761643f19f352e97083a13deb5a6a041c568204c"
+  },
+  "profiles": {
+    "world": {
+      "base": "caster_interrupt",
+      "encounters": 178,
+      "horizon": 19,
+      "incoming_dps": 21.4,
+      "high_dps": 80.5,
+      "targets": 1,
+      "observed_hp": 2926
+    },
+    "duel": {
+      "base": "melee_focus",
+      "encounters": 6,
+      "horizon": 19,
+      "incoming_dps": 171.0,
+      "high_dps": 198.6,
+      "targets": 1,
+      "observed_hp": 2324
+    },
+    "bg": {
+      "base": "bg_three_targets",
+      "encounters": 98,
+      "horizon": 27,
+      "incoming_dps": 97.6,
+      "high_dps": 200.2,
+      "targets": 2,
+      "observed_hp": 3369
+    }
+  },
+  "pet_events": {
+    "outdoor": {
+      "1863": 358,
+      "417": 126,
+      "1860": 6
+    },
+    "bg": {
+      "1863": 234,
+      "417": 51
+    }
+  },
+  "direct_damage_by_spell": {
+    "Жертвенный огонь": 154323,
+    "Ожог Тьмы": 108077,
+    "Поджигание": 104628,
+    "Бич агонии": 89719,
+    "Порча": 88464,
+    "Лик смерти": 66844,
+    "Могильное касание": 39932,
+    "Испепеление": 34153,
+    "Жгучая боль": 17078,
+    "Стрела Тьмы": 11367,
+    "Огненный ливень": 4890,
+    "Огненный щит": 4570
+  }
+}

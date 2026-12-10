@@ -22,7 +22,7 @@ function transfer(d,hp,active){let p=active?Math.min(hp,d*.3):0;return {owner:d-
 function advance(dot,dt,speed=1){dot.progress+=dt*speed;let n=Math.floor((dot.progress+1e-9)/dot.interval);dot.progress-=n*dot.interval;return n;}
 function one(r,config,options,seed,trace=false){
  const a={...config.assumptions,...options.stats},sc=config.scenarios[options.scenario],ex=config.execution[options.execution],rnd=random(seed),R=n=>r[n]||0;
- const opponent=options.opponent||null,horizon=options.horizon||60;
+ const opponent=options.opponent||null,horizon=options.horizon||sc.horizon||60;
  const dt=.1,maxHp=a.health+a.stamina*.03*R('Demonic Embrace')*10,maxMana=a.mana*(1+.05*R('Fel Vitality')),maxPet=a.pet_health*(1+.05*R('Fel Vitality'));
  let hp=maxHp,mana=maxMana,pet=maxPet,t=0,ready=0,gcd=0,cast=null,channel=null,damage=0,healing=0,petDamage=0,control=0,spent=0,failures=0,stone=false,nightfall=false;
  let sacrificed=null,petKind='succubus',sl=!!R('Soul Link'),petBusy=0,ccStart=0,ccEnd=0,nextPet=2,nextCC=0,nextEnv=0,moving=false,los=false,procReady=0,regen=4,summons=0,drCount=0,drEnd=-100;
