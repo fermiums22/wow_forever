@@ -1,0 +1,5 @@
+## Interface: 16001
+## Title: Guild Plates
+## Notes: PvP-индикаторы игроков, питомцев и цели группы
+## Version: 1.0.0
+GuildPlates.lua
